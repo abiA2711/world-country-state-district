@@ -1,0 +1,42 @@
+{
+  "isoCode": "DJ",
+  "iso3Code": "DJI",
+  "name": "Djibouti",
+  "officialName": "Djibouti",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Ali Sabieh",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Arta",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Dikhil",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Djibouti",
+      "type": "city",
+      "capital": null
+    },
+    {
+      "name": "Obock",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Tadjourah",
+      "type": "region",
+      "capital": null
+    }
+  ]
+}

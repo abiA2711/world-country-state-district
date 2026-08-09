@@ -1,0 +1,152 @@
+{
+  "isoCode": "BG",
+  "iso3Code": "BGR",
+  "name": "Bulgaria",
+  "officialName": "Bulgaria",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Blagoevgrad",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Burgas",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Dobrich",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Gabrovo",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Haskovo",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Kardzhali",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Kyustendil",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Lovech",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Montana",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Pazardzhik",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Pernik",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Pleven",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Plovdiv",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Razgrad",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Ruse",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Shumen",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Silistra",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Sliven",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Smolyan",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Sofia",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Sofia City",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Stara Zagora",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Targovishte",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Varna",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Veliko Tarnovo",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Vidin",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Vratsa",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Yambol",
+      "type": "district",
+      "capital": null
+    }
+  ]
+}

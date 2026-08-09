@@ -1,0 +1,167 @@
+{
+  "isoCode": "IR",
+  "iso3Code": "IRN",
+  "name": "Iran",
+  "officialName": "Iran",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Alborz",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Ardabil",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Bushehr",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Chaharmahal and Bakhtiari",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "East Azerbaijan",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Fars",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Gilan",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Golestan",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Hamadan",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Hormozgan",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Ilam",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Isfahan",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Kerman",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Kermanshah",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Khuzestan",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Kohgiluyeh and Boyer-Ahmad",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Kurdistan",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Lorestan",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Markazi",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Mazandaran",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "North Khorasan",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Qazvin",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Qom",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Razavi Khorasan",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Semnan",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Sistan and Baluchestan",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "South Khorasan",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Tehran",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "West Azarbaijan",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Yazd",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Zanjan",
+      "type": "province",
+      "capital": null
+    }
+  ]
+}

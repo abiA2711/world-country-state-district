@@ -1,0 +1,92 @@
+{
+  "isoCode": "MY",
+  "iso3Code": "MYS",
+  "name": "Malaysia",
+  "officialName": "Malaysia",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Johor",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Kedah",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Kelantan",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Kuala Lumpur",
+      "type": "federal territory",
+      "capital": null
+    },
+    {
+      "name": "Labuan",
+      "type": "federal territory",
+      "capital": null
+    },
+    {
+      "name": "Malacca",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Negeri Sembilan",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Pahang",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Penang",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Perak",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Perlis",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Putrajaya",
+      "type": "federal territory",
+      "capital": null
+    },
+    {
+      "name": "Sabah",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Sarawak",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Selangor",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Terengganu",
+      "type": "state",
+      "capital": null
+    }
+  ]
+}

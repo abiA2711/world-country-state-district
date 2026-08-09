@@ -1,0 +1,172 @@
+{
+  "isoCode": "RS",
+  "iso3Code": "SRB",
+  "name": "Serbia",
+  "officialName": "Serbia",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Belgrade",
+      "type": "city",
+      "capital": null
+    },
+    {
+      "name": "Bor",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Braničevo",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Central Banat",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Jablanica",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Kolubara",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Kosovo",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Kosovo-Metohija",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Kosovo-Pomoravlje",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Kosovska Mitrovica",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Mačva",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Moravica",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Nišava",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "North Bačka",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "North Banat",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Pčinja",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Peć",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Pirot",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Podunavlje",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Pomoravlje",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Prizren",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Rasina",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Raška",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "South Bačka",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "South Banat",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Srem",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Šumadija",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Toplica",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Vojvodina",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "West Bačka",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Zaječar",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Zlatibor",
+      "type": "district",
+      "capital": null
+    }
+  ]
+}

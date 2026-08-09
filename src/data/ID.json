@@ -1,0 +1,237 @@
+{
+  "isoCode": "ID",
+  "iso3Code": "IDN",
+  "name": "Indonesia",
+  "officialName": "Indonesia",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Aceh",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Bali",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Banten",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Bengkulu",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "DI Yogyakarta",
+      "type": "Special region",
+      "capital": null
+    },
+    {
+      "name": "DKI Jakarta",
+      "type": "capital district",
+      "capital": null
+    },
+    {
+      "name": "Gorontalo",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Jambi",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Jawa",
+      "type": "geographical unit",
+      "capital": null
+    },
+    {
+      "name": "Jawa Barat",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Jawa Tengah",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Jawa Timur",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Kalimantan",
+      "type": "geographical unit",
+      "capital": null
+    },
+    {
+      "name": "Kalimantan Barat",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Kalimantan Selatan",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Kalimantan Tengah",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Kalimantan Timur",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Kalimantan Utara",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Kepulauan Bangka Belitung",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Kepulauan Riau",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Lampung",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Maluku (Geographical unit)",
+      "type": "geographical unit",
+      "capital": null
+    },
+    {
+      "name": "Maluku (Province)",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Maluku Utara",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Nusa Tenggara",
+      "type": "geographical unit",
+      "capital": null
+    },
+    {
+      "name": "Nusa Tenggara Barat",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Nusa Tenggara Timur",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Papua (Province)",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Papua (Geographical unit)",
+      "type": "geographical unit",
+      "capital": null
+    },
+    {
+      "name": "Papua Barat",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Papua Barat Daya",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Papua Pegunungan",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Papua Selatan",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Papua Tengah",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Riau",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Sulawesi",
+      "type": "geographical unit",
+      "capital": null
+    },
+    {
+      "name": "Sulawesi Barat",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Sulawesi Selatan",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Sulawesi Tengah",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Sulawesi Tenggara",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Sulawesi Utara",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Sumatera",
+      "type": "geographical unit",
+      "capital": null
+    },
+    {
+      "name": "Sumatera Barat",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Sumatera Selatan",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Sumatera Utara",
+      "type": "province",
+      "capital": null
+    }
+  ]
+}

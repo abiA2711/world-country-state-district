@@ -1,0 +1,112 @@
+{
+  "isoCode": "PT",
+  "iso3Code": "PRT",
+  "name": "Portugal",
+  "officialName": "Portugal",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Açores",
+      "type": "autonomous region",
+      "capital": null
+    },
+    {
+      "name": "Aveiro",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Beja",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Braga",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Bragança",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Castelo Branco",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Coimbra",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Évora",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Faro",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Guarda",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Leiria",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Lisbon",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Madeira",
+      "type": "autonomous region",
+      "capital": null
+    },
+    {
+      "name": "Portalegre",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Porto",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Santarém",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Setúbal",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Viana do Castelo",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Vila Real",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Viseu",
+      "type": "district",
+      "capital": null
+    }
+  ]
+}

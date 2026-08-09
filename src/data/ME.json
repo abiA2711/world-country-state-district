@@ -1,0 +1,137 @@
+{
+  "isoCode": "ME",
+  "iso3Code": "MNE",
+  "name": "Montenegro",
+  "officialName": "Montenegro",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Andrijevica",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Bar",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Berane",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Bijelo Polje",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Budva",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Danilovgrad",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Gusinje",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Herceg-Novi",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Kolašin",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Kotor",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Mojkovac",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Nikšić",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Old Royal Capital Cetinje",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Petnjica",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Plav",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Pljevlja",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Plužine",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Podgorica",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Rožaje",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Šavnik",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Tivat",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Tuzi",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Ulcinj",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Žabljak",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Zeta",
+      "type": "municipality",
+      "capital": null
+    }
+  ]
+}

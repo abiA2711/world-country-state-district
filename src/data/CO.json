@@ -1,0 +1,177 @@
+{
+  "isoCode": "CO",
+  "iso3Code": "COL",
+  "name": "Colombia",
+  "officialName": "Colombia",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Amazonas",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Antioquia",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Arauca",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Atlántico",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Bogotá D.C.",
+      "type": "capital district",
+      "capital": null
+    },
+    {
+      "name": "Bolívar",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Boyacá",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Caldas",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Caquetá",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Casanare",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Cauca",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Cesar",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Chocó",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Córdoba",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Cundinamarca",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Guainía",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Guaviare",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Huila",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "La Guajira",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Magdalena",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Meta",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Nariño",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Norte de Santander",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Putumayo",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Quindío",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Risaralda",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "San Andrés, Providencia y Santa Catalina",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Santander",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Sucre",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Tolima",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Valle del Cauca",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Vaupés",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Vichada",
+      "type": "department",
+      "capital": null
+    }
+  ]
+}

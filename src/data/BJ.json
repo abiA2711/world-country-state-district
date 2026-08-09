@@ -1,0 +1,72 @@
+{
+  "isoCode": "BJ",
+  "iso3Code": "BEN",
+  "name": "Benin",
+  "officialName": "Benin",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Alibori",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Atakora",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Atlantique",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Borgou",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Collines",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Donga",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Kouffo",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Littoral",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Mono",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Ouémé",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Plateau",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Zou",
+      "type": "department",
+      "capital": null
+    }
+  ]
+}

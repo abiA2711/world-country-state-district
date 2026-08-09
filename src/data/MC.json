@@ -1,0 +1,97 @@
+{
+  "isoCode": "MC",
+  "iso3Code": "MCO",
+  "name": "Monaco",
+  "officialName": "Monaco",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Fontvieille",
+      "type": "quarter",
+      "capital": null
+    },
+    {
+      "name": "Jardin Exotique",
+      "type": "quarter",
+      "capital": null
+    },
+    {
+      "name": "La Colle",
+      "type": "quarter",
+      "capital": null
+    },
+    {
+      "name": "La Condamine",
+      "type": "quarter",
+      "capital": null
+    },
+    {
+      "name": "La Gare",
+      "type": "quarter",
+      "capital": null
+    },
+    {
+      "name": "La Source",
+      "type": "quarter",
+      "capital": null
+    },
+    {
+      "name": "Larvotto",
+      "type": "quarter",
+      "capital": null
+    },
+    {
+      "name": "Malbousquet",
+      "type": "quarter",
+      "capital": null
+    },
+    {
+      "name": "Monaco-Ville",
+      "type": "quarter",
+      "capital": null
+    },
+    {
+      "name": "Moneghetti",
+      "type": "quarter",
+      "capital": null
+    },
+    {
+      "name": "Monte-Carlo",
+      "type": "quarter",
+      "capital": null
+    },
+    {
+      "name": "Moulins",
+      "type": "quarter",
+      "capital": null
+    },
+    {
+      "name": "Port-Hercule",
+      "type": "quarter",
+      "capital": null
+    },
+    {
+      "name": "Saint-Roman",
+      "type": "quarter",
+      "capital": null
+    },
+    {
+      "name": "Sainte-Dévote",
+      "type": "quarter",
+      "capital": null
+    },
+    {
+      "name": "Spélugues",
+      "type": "quarter",
+      "capital": null
+    },
+    {
+      "name": "Vallon de la Rousse",
+      "type": "quarter",
+      "capital": null
+    }
+  ]
+}

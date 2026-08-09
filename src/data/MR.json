@@ -1,0 +1,87 @@
+{
+  "isoCode": "MR",
+  "iso3Code": "MRT",
+  "name": "Mauritania",
+  "officialName": "Mauritania",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Adrar",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Assaba",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Brakna",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Dakhlet Nouadhibou",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Gorgol",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Guidimaka",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Hodh Ech Chargui",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Hodh El Gharbi",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Inchiri",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Nouakchott-Nord",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Nouakchott-Ouest",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Nouakchott-Sud",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Tagant",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Tiris Zemmour",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Trarza",
+      "type": "region",
+      "capital": null
+    }
+  ]
+}

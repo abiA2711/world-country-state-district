@@ -1,0 +1,92 @@
+{
+  "isoCode": "CU",
+  "iso3Code": "CUB",
+  "name": "Cuba",
+  "officialName": "Cuba",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Artemisa",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Camagüey",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Ciego de Ávila",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Cienfuegos",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Granma",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Guantánamo",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Havana",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Holguín",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Isla de la Juventud",
+      "type": "special municipality",
+      "capital": null
+    },
+    {
+      "name": "Las Tunas",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Matanzas",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Mayabeque",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Pinar del Río",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Sancti Spíritus",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Santiago de Cuba",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Villa Clara",
+      "type": "province",
+      "capital": null
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "isoCode": "KP",
+  "iso3Code": "PRK",
+  "name": "North Korea",
+  "officialName": "North Korea",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Chagang",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Kaesong",
+      "type": "metropolitan city",
+      "capital": null
+    },
+    {
+      "name": "Kangwon",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Nampho",
+      "type": "metropolitan city",
+      "capital": null
+    },
+    {
+      "name": "North Hamgyong",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "North Hwanghae",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "North Pyongan",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Pyongyang",
+      "type": "capital city",
+      "capital": null
+    },
+    {
+      "name": "Rason",
+      "type": "special city",
+      "capital": null
+    },
+    {
+      "name": "Ryanggang",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "South Hamgyong",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "South Hwanghae",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "South Pyongan",
+      "type": "province",
+      "capital": null
+    }
+  ]
+}

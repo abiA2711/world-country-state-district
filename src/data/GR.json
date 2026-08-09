@@ -1,0 +1,87 @@
+{
+  "isoCode": "GR",
+  "iso3Code": "GRC",
+  "name": "Greece",
+  "officialName": "Greece",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Achaea",
+      "type": "regional unit",
+      "capital": null
+    },
+    {
+      "name": "Attica",
+      "type": "administrative region",
+      "capital": null
+    },
+    {
+      "name": "Central Greece",
+      "type": "administrative region",
+      "capital": null
+    },
+    {
+      "name": "Central Macedonia",
+      "type": "administrative region",
+      "capital": null
+    },
+    {
+      "name": "Crete",
+      "type": "administrative region",
+      "capital": null
+    },
+    {
+      "name": "East Attica",
+      "type": "regional unit",
+      "capital": null
+    },
+    {
+      "name": "East Macedonia and Thrace",
+      "type": "administrative region",
+      "capital": null
+    },
+    {
+      "name": "Epirus",
+      "type": "administrative region",
+      "capital": null
+    },
+    {
+      "name": "Ionian Islands",
+      "type": "administrative region",
+      "capital": null
+    },
+    {
+      "name": "North Aegean",
+      "type": "administrative region",
+      "capital": null
+    },
+    {
+      "name": "Peloponnese",
+      "type": "administrative region",
+      "capital": null
+    },
+    {
+      "name": "South Aegean",
+      "type": "administrative region",
+      "capital": null
+    },
+    {
+      "name": "Thessaly",
+      "type": "administrative region",
+      "capital": null
+    },
+    {
+      "name": "West Greece",
+      "type": "administrative region",
+      "capital": null
+    },
+    {
+      "name": "West Macedonia",
+      "type": "administrative region",
+      "capital": null
+    }
+  ]
+}

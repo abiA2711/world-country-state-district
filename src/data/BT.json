@@ -1,0 +1,112 @@
+{
+  "isoCode": "BT",
+  "iso3Code": "BTN",
+  "name": "Bhutan",
+  "officialName": "Bhutan",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Bumthang ",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Chukha ",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Dagana ",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Gasa ",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Haa ",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Lhuntse ",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Mongar ",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Paro ",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Pemagatshel ",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Punakha ",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Samdrup Jongkhar ",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Samtse ",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Sarpang ",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Thimphu ",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Trashi Yangtse\t",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Trashigang ",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Trongsa ",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Tsirang ",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Wangdue Phodrang ",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Zhemgang ",
+      "type": "district",
+      "capital": null
+    }
+  ]
+}

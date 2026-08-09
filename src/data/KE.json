@@ -1,0 +1,247 @@
+{
+  "isoCode": "KE",
+  "iso3Code": "KEN",
+  "name": "Kenya",
+  "officialName": "Kenya",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Baringo",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Bomet",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Bungoma",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Busia",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Elgeyo-Marakwet",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Embu",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Garissa",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Homa Bay",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Isiolo",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Kajiado",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Kakamega",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Kericho",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Kiambu",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Kilifi",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Kirinyaga",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Kisii",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Kisumu",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Kitui",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Kwale",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Laikipia",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Lamu",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Machakos",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Makueni",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Mandera",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Marsabit",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Meru",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Migori",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Mombasa",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Murang'a",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Nairobi City",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Nakuru",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Nandi",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Narok",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Nyamira",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Nyandarua",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Nyeri",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Samburu",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Siaya",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Taita–Taveta",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Tana River",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Tharaka-Nithi",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Trans Nzoia",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Turkana",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Uasin Gishu",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Vihiga",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Wajir",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "West Pokot",
+      "type": "county",
+      "capital": null
+    }
+  ]
+}

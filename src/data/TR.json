@@ -1,0 +1,417 @@
+{
+  "isoCode": "TR",
+  "iso3Code": "TUR",
+  "name": "Turkey",
+  "officialName": "Turkey",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Adana",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Adıyaman",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Afyonkarahisar",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Ağrı",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Aksaray",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Amasya",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Ankara",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Antalya",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Ardahan",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Artvin",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Aydın",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Balıkesir",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Bartın",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Batman",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Bayburt",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Bilecik",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Bingöl",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Bitlis",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Bolu",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Burdur",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Bursa",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Çanakkale",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Çankırı",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Çorum",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Denizli",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Diyarbakır",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Düzce",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Edirne",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Elazığ",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Erzincan",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Erzurum",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Eskişehir",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Gaziantep",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Giresun",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Gümüşhane",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Hakkâri",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Hatay",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Iğdır",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Isparta",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "İstanbul",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "İzmir",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Kahramanmaraş",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Karabük",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Karaman",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Kars",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Kastamonu",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Kayseri",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Kilis",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Kırıkkale",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Kırklareli",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Kırşehir",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Kocaeli",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Konya",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Kütahya",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Malatya",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Manisa",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Mardin",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Mersin",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Muğla",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Muş",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Nevşehir",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Niğde",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Ordu",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Osmaniye",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Rize",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Sakarya",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Samsun",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Şanlıurfa",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Siirt",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Sinop",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Sivas",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Şırnak",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Tekirdağ",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Tokat",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Trabzon",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Tunceli",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Uşak",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Van",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Yalova",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Yozgat",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Zonguldak",
+      "type": "province",
+      "capital": null
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "isoCode": "IE",
+  "iso3Code": "IRL",
+  "name": "Ireland",
+  "officialName": "Ireland",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Carlow",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Cavan",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Clare",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Connacht",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Cork",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Donegal",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Dublin",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Galway",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Kerry",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Kildare",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Kilkenny",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Laois",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Leinster",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Leitrim",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Limerick",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Longford",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Louth",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Mayo",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Meath",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Monaghan",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Munster",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Offaly",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Roscommon",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Sligo",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Tipperary",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Ulster",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Waterford",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Westmeath",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Wexford",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Wicklow",
+      "type": "county",
+      "capital": null
+    }
+  ]
+}

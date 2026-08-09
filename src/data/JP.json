@@ -1,0 +1,247 @@
+{
+  "isoCode": "JP",
+  "iso3Code": "JPN",
+  "name": "Japan",
+  "officialName": "Japan",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Aichi",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Akita",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Aomori",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Chiba",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Ehime",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Fukui",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Fukuoka",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Fukushima",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Gifu",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Gunma",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Hiroshima",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Hokkaidō",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Hyōgo",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Ibaraki",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Ishikawa",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Iwate",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Kagawa",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Kagoshima",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Kanagawa",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Kōchi",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Kumamoto",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Kyōto",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Mie",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Miyagi",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Miyazaki",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Nagano",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Nagasaki",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Nara",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Niigata",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Ōita",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Okayama",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Okinawa",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Ōsaka",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Saga",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Saitama",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Shiga",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Shimane",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Shizuoka",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Tochigi",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Tokushima",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Tokyo",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Tottori",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Toyama",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Wakayama",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Yamagata",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Yamaguchi",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Yamanashi",
+      "type": "prefecture",
+      "capital": null
+    }
+  ]
+}

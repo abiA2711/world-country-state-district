@@ -1,0 +1,72 @@
+{
+  "isoCode": "GE",
+  "iso3Code": "GEO",
+  "name": "Georgia",
+  "officialName": "Georgia",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Abkhazia",
+      "type": "autonomous republic",
+      "capital": null
+    },
+    {
+      "name": "Adjara",
+      "type": "autonomous republic",
+      "capital": null
+    },
+    {
+      "name": "Guria",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Imereti",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Kakheti",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Kvemo Kartli",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Mtskheta-Mtianeti",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Racha-Lechkhumi and Kvemo Svaneti",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Samegrelo-Zemo Svaneti",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Samtskhe-Javakheti",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Shida Kartli",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Tbilisi",
+      "type": "city",
+      "capital": null
+    }
+  ]
+}

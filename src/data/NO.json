@@ -1,0 +1,97 @@
+{
+  "isoCode": "NO",
+  "iso3Code": "NOR",
+  "name": "Norway",
+  "officialName": "Norway",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Agder",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Akershus",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Buskerud",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Finnmark",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Innlandet",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Jan Mayen",
+      "type": "arctic region",
+      "capital": null
+    },
+    {
+      "name": "Møre og Romsdal",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Nordland",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Oslo",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Østfold",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Rogaland",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Svalbard",
+      "type": "arctic region",
+      "capital": null
+    },
+    {
+      "name": "Telemark",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Troms",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Trøndelag",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Vestfold",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Vestland",
+      "type": "county",
+      "capital": null
+    }
+  ]
+}

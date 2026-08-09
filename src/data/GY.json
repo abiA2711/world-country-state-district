@@ -1,0 +1,62 @@
+{
+  "isoCode": "GY",
+  "iso3Code": "GUY",
+  "name": "Guyana",
+  "officialName": "Guyana",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Barima-Waini",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Cuyuni-Mazaruni",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Demerara-Mahaica",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "East Berbice-Corentyne",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Essequibo Islands-West Demerara",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Mahaica-Berbice",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Pomeroon-Supenaam",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Potaro-Siparuni",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Upper Demerara-Berbice",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Upper Takutu-Upper Essequibo",
+      "type": "region",
+      "capital": null
+    }
+  ]
+}

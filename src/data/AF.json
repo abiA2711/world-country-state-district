@@ -1,0 +1,182 @@
+{
+  "isoCode": "AF",
+  "iso3Code": "AFG",
+  "name": "Afghanistan",
+  "officialName": "Afghanistan",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Badakhshan",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Badghis",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Baghlan",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Balkh",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Bamyan",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Daykundi",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Farah",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Faryab",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Ghazni",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Ghōr",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Helmand",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Herat",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Jowzjan",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Kabul",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Kandahar",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Kapisa",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Khost",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Kunar",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Kunduz Province",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Laghman",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Logar",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Nangarhar",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Nimruz",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Nuristan",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Paktia",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Paktika",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Panjshir",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Parwan",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Samangan",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Sar-e Pol",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Takhar",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Urozgan",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Wardak",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Zabul",
+      "type": "province",
+      "capital": null
+    }
+  ]
+}

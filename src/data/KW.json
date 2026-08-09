@@ -1,0 +1,42 @@
+{
+  "isoCode": "KW",
+  "iso3Code": "KWT",
+  "name": "Kuwait",
+  "officialName": "Kuwait",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Al Ahmadi",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Al Asimah",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Al Farwaniyah",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Al Jahra",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Hawalli",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Mubarak Al-Kabeer",
+      "type": "governorate",
+      "capital": null
+    }
+  ]
+}

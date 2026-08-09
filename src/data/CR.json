@@ -1,0 +1,47 @@
+{
+  "isoCode": "CR",
+  "iso3Code": "CRI",
+  "name": "Costa Rica",
+  "officialName": "Costa Rica",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Alajuela",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Cartago",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Guanacaste",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Heredia",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Limón",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Puntarenas",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "San José",
+      "type": "province",
+      "capital": null
+    }
+  ]
+}

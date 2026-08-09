@@ -1,0 +1,352 @@
+{
+  "isoCode": "MT",
+  "iso3Code": "MLT",
+  "name": "Malta",
+  "officialName": "Malta",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Attard",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "Balzan",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "Birgu",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "Birkirkara",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "Birżebbuġa",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "Cospicua",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "Dingli",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "Fgura",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "Floriana",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "Fontana",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "Għajnsielem",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "Għarb",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "Għargħur",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "Għasri",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "Għaxaq",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "Gudja",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "Gżira",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "Ħamrun",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "Iklin",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "Kalkara",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "Kerċem",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "Kirkop",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "Lija",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "Luqa",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "Marsa",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "Marsaskala",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "Marsaxlokk",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "Mdina",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "Mellieħa",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "Mġarr",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "Mosta",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "Mqabba",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "Msida",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "Mtarfa",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "Munxar",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "Nadur",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "Naxxar",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "Paola",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "Pembroke",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "Pietà",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "Qala",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "Qormi",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "Qrendi",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "Rabat",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "Safi",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "San Ġwann",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "San Lawrenz",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "Sannat",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "Santa Luċija",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "Santa Venera",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "Senglea",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "Siġġiewi",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "Sliema",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "St. Julian's",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "St. Paul's Bay",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "Swieqi",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "Ta' Xbiex",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "Tarxien",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "Valletta",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "Victoria",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "Xagħra",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "Xewkija",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "Xgħajra",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "Żabbar",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "Żebbuġ Gozo",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "Żebbuġ Malta",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "Żejtun",
+      "type": "local council",
+      "capital": null
+    },
+    {
+      "name": "Żurrieq",
+      "type": "local council",
+      "capital": null
+    }
+  ]
+}

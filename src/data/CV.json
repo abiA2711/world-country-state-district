@@ -1,0 +1,132 @@
+{
+  "isoCode": "CV",
+  "iso3Code": "CPV",
+  "name": "Cabo Verde",
+  "officialName": "Cabo Verde",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Barlavento Islands",
+      "type": "geographical region",
+      "capital": null
+    },
+    {
+      "name": "Boa Vista",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Brava",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Maio",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Mosteiros",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Paul",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Porto Novo",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Praia",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Ribeira Brava",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Ribeira Grande",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Ribeira Grande de Santiago",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Sal",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Santa Catarina",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Santa Catarina do Fogo",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Santa Cruz",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "São Domingos",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "São Filipe",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "São Lourenço dos Órgãos",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "São Miguel",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "São Salvador do Mundo",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "São Vicente",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Sotavento Islands",
+      "type": "geographical region",
+      "capital": null
+    },
+    {
+      "name": "Tarrafal",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Tarrafal de São Nicolau",
+      "type": "municipality",
+      "capital": null
+    }
+  ]
+}

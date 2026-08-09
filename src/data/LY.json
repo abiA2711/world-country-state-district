@@ -1,0 +1,122 @@
+{
+  "isoCode": "LY",
+  "iso3Code": "LBY",
+  "name": "Libya",
+  "officialName": "Libya",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Al Butnan",
+      "type": "popularate",
+      "capital": null
+    },
+    {
+      "name": "Al Wahat",
+      "type": "popularate",
+      "capital": null
+    },
+    {
+      "name": "Benghazi",
+      "type": "popularate",
+      "capital": null
+    },
+    {
+      "name": "Derna",
+      "type": "popularate",
+      "capital": null
+    },
+    {
+      "name": "Ghat",
+      "type": "popularate",
+      "capital": null
+    },
+    {
+      "name": "Jabal al Akhdar",
+      "type": "popularate",
+      "capital": null
+    },
+    {
+      "name": "Jabal al Gharbi",
+      "type": "popularate",
+      "capital": null
+    },
+    {
+      "name": "Jafara",
+      "type": "popularate",
+      "capital": null
+    },
+    {
+      "name": "Jufra",
+      "type": "popularate",
+      "capital": null
+    },
+    {
+      "name": "Kufra",
+      "type": "popularate",
+      "capital": null
+    },
+    {
+      "name": "Marj",
+      "type": "popularate",
+      "capital": null
+    },
+    {
+      "name": "Misrata",
+      "type": "popularate",
+      "capital": null
+    },
+    {
+      "name": "Murqub",
+      "type": "popularate",
+      "capital": null
+    },
+    {
+      "name": "Murzuq",
+      "type": "popularate",
+      "capital": null
+    },
+    {
+      "name": "Nalut",
+      "type": "popularate",
+      "capital": null
+    },
+    {
+      "name": "Nuqat al Khams",
+      "type": "popularate",
+      "capital": null
+    },
+    {
+      "name": "Sabha",
+      "type": "popularate",
+      "capital": null
+    },
+    {
+      "name": "Sirte",
+      "type": "popularate",
+      "capital": null
+    },
+    {
+      "name": "Tripoli",
+      "type": "popularate",
+      "capital": null
+    },
+    {
+      "name": "Wadi al Hayaa",
+      "type": "popularate",
+      "capital": null
+    },
+    {
+      "name": "Wadi al Shatii",
+      "type": "popularate",
+      "capital": null
+    },
+    {
+      "name": "Zawiya",
+      "type": "popularate",
+      "capital": null
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "isoCode": "PS",
+  "iso3Code": "PSE",
+  "name": "Palestine",
+  "officialName": "Palestine",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Bethlehem",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Deir El Balah",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Gaza",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Hebron",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Jenin",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Jericho ",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Jerusalem (Quds)",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Khan Yunis",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Nablus",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "North Gaza",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Qalqilya",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Rafah",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Ramallah",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Salfit",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Tubas",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Tulkarm",
+      "type": "governorate",
+      "capital": null
+    }
+  ]
+}

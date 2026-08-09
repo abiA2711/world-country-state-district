@@ -1,0 +1,167 @@
+{
+  "isoCode": "TZ",
+  "iso3Code": "TZA",
+  "name": "Tanzania",
+  "officialName": "Tanzania",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Arusha",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Dar es Salaam",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Dodoma",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Geita",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Iringa",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Kagera",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Katavi",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Kigoma",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Kilimanjaro",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Lindi",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Manyara",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Mara",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Mbeya",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Morogoro",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Mtwara",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Mwanza",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Njombe",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Pemba North",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Pemba South",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Pwani",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Rukwa",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Ruvuma",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Shinyanga",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Simiyu",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Singida",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Songwe",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Tabora",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Tanga",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Zanzibar North",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Zanzibar South",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Zanzibar West",
+      "type": "region",
+      "capital": null
+    }
+  ]
+}

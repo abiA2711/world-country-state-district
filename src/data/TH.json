@@ -1,0 +1,402 @@
+{
+  "isoCode": "TH",
+  "iso3Code": "THA",
+  "name": "Thailand",
+  "officialName": "Thailand",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Amnat Charoen",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Ang Thong",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Bangkok",
+      "type": "metropolitan administration",
+      "capital": null
+    },
+    {
+      "name": "Bueng Kan",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Buri Ram",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Chachoengsao",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Chai Nat",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Chaiyaphum",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Chanthaburi",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Chiang Mai",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Chiang Rai",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Chon Buri",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Chumphon",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Kalasin",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Kamphaeng Phet",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Kanchanaburi",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Khon Kaen",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Krabi",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Lampang",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Lamphun",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Loei",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Lop Buri",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Mae Hong Son",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Maha Sarakham",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Mukdahan",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Nakhon Nayok",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Nakhon Pathom",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Nakhon Phanom",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Nakhon Ratchasima",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Nakhon Sawan",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Nakhon Si Thammarat",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Nan",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Narathiwat",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Nong Bua Lam Phu",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Nong Khai",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Nonthaburi",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Pathum Thani",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Pattani",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Pattaya",
+      "type": "metropolitan administration",
+      "capital": null
+    },
+    {
+      "name": "Phangnga",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Phatthalung",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Phayao",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Phetchabun",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Phetchaburi",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Phichit",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Phitsanulok",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Phra Nakhon Si Ayutthaya",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Phrae",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Phuket",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Prachin Buri",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Prachuap Khiri Khan",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Ranong",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Ratchaburi",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Rayong",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Roi Et",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Sa Kaeo",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Sakon Nakhon",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Samut Prakan",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Samut Sakhon",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Samut Songkhram",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Saraburi",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Satun",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Si Sa Ket",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Sing Buri",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Songkhla",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Sukhothai",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Suphan Buri",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Surat Thani",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Surin",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Tak",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Trang",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Trat",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Ubon Ratchathani",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Udon Thani",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Uthai Thani",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Uttaradit",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Yala",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Yasothon",
+      "type": "province",
+      "capital": null
+    }
+  ]
+}

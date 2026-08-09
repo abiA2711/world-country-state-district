@@ -1,0 +1,122 @@
+{
+  "isoCode": "PG",
+  "iso3Code": "PNG",
+  "name": "Papua New Guinea",
+  "officialName": "Papua New Guinea",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Bougainville",
+      "type": "autonomous region",
+      "capital": null
+    },
+    {
+      "name": "Central",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Chimbu",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "East New Britain",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "East Sepik",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Eastern Highlands",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Enga",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Gulf",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Hela",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Jiwaka",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Madang",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Manus",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Milne Bay",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Morobe",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "New Ireland",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Oro",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Port Moresby",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Sandaun",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Southern Highlands",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "West New Britain",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Western",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Western Highlands",
+      "type": "province",
+      "capital": null
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "isoCode": "MH",
+  "iso3Code": "MHL",
+  "name": "Marshall Islands",
+  "officialName": "Marshall Islands",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Ailinglaplap",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Ailuk",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Arno",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Aur",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Bikini & Kili",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Ebon",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Enewetak & Ujelang",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Jabat",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Jaluit",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Kwajalein",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Lae",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Lib",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Likiep",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Majuro",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Maloelap",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Mejit",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Mili",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Namdrik",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Namu",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Ralik",
+      "type": "chain",
+      "capital": null
+    },
+    {
+      "name": "Ratak",
+      "type": "chain",
+      "capital": null
+    },
+    {
+      "name": "Rongelap",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Ujae",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Utrik",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Wotho",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Wotje",
+      "type": "municipality",
+      "capital": null
+    }
+  ]
+}

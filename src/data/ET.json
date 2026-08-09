@@ -1,0 +1,77 @@
+{
+  "isoCode": "ET",
+  "iso3Code": "ETH",
+  "name": "Ethiopia",
+  "officialName": "Ethiopia",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Addis Ababa",
+      "type": "administration",
+      "capital": null
+    },
+    {
+      "name": "Afar",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Amhara",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Benishangul-Gumuz",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Dire Dawa",
+      "type": "administration",
+      "capital": null
+    },
+    {
+      "name": "Gambela",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Harari",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Oromia",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Sidama",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Somali",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Southern Nations, Nationalities, and Peoples",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Southwest Ethiopia Peoples",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Tigray",
+      "type": "region",
+      "capital": null
+    }
+  ]
+}

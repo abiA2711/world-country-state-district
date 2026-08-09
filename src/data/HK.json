@@ -1,0 +1,102 @@
+{
+  "isoCode": "HK",
+  "iso3Code": "HKG",
+  "name": "Hong Kong",
+  "officialName": "Hong Kong",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Central and Western",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Eastern",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Islands",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Kowloon City",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Kwai Tsing",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Kwun Tong",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "North",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Sai Kung",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Sha Tin",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Sham Shui Po",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Southern",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Tai Po",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Tsuen Wan",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Tuen Mun",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Wan Chai",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Wong Tai Sin",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Yau Tsim Mong",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Yuen Long",
+      "type": "district",
+      "capital": null
+    }
+  ]
+}

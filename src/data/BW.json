@@ -1,0 +1,92 @@
+{
+  "isoCode": "BW",
+  "iso3Code": "BWA",
+  "name": "Botswana",
+  "officialName": "Botswana",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Central",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Chobe",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Francistown",
+      "type": "city",
+      "capital": null
+    },
+    {
+      "name": "Gaborone",
+      "type": "city",
+      "capital": null
+    },
+    {
+      "name": "Ghanzi",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Jwaneng",
+      "type": "town",
+      "capital": null
+    },
+    {
+      "name": "Kgalagadi",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Kgatleng",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Kweneng",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Lobatse",
+      "type": "town",
+      "capital": null
+    },
+    {
+      "name": "North-East",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "North-West",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Selibe Phikwe",
+      "type": "town",
+      "capital": null
+    },
+    {
+      "name": "South-East",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Southern",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Sowa Town",
+      "type": "town",
+      "capital": null
+    }
+  ]
+}

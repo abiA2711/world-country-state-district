@@ -1,0 +1,227 @@
+{
+  "isoCode": "HU",
+  "iso3Code": "HUN",
+  "name": "Hungary",
+  "officialName": "Hungary",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Bács-Kiskun",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Baranya",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Békés",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Békéscsaba",
+      "type": "city with county rights",
+      "capital": null
+    },
+    {
+      "name": "Borsod-Abaúj-Zemplén",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Budapest",
+      "type": "capital city",
+      "capital": null
+    },
+    {
+      "name": "Csongrád County",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Debrecen",
+      "type": "city with county rights",
+      "capital": null
+    },
+    {
+      "name": "Dunaújváros",
+      "type": "city with county rights",
+      "capital": null
+    },
+    {
+      "name": "Eger",
+      "type": "city with county rights",
+      "capital": null
+    },
+    {
+      "name": "Érd",
+      "type": "city with county rights",
+      "capital": null
+    },
+    {
+      "name": "Fejér County",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Győr",
+      "type": "city with county rights",
+      "capital": null
+    },
+    {
+      "name": "Győr-Moson-Sopron County",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Hajdú-Bihar County",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Heves County",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Hódmezővásárhely",
+      "type": "city with county rights",
+      "capital": null
+    },
+    {
+      "name": "Jász-Nagykun-Szolnok County",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Kaposvár",
+      "type": "city with county rights",
+      "capital": null
+    },
+    {
+      "name": "Kecskemét",
+      "type": "city with county rights",
+      "capital": null
+    },
+    {
+      "name": "Komárom-Esztergom",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Miskolc",
+      "type": "city with county rights",
+      "capital": null
+    },
+    {
+      "name": "Nagykanizsa",
+      "type": "city with county rights",
+      "capital": null
+    },
+    {
+      "name": "Nógrád County",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Nyíregyháza",
+      "type": "city with county rights",
+      "capital": null
+    },
+    {
+      "name": "Pécs",
+      "type": "city with county rights",
+      "capital": null
+    },
+    {
+      "name": "Pest County",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Salgótarján",
+      "type": "city with county rights",
+      "capital": null
+    },
+    {
+      "name": "Somogy County",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Sopron",
+      "type": "city with county rights",
+      "capital": null
+    },
+    {
+      "name": "Szabolcs-Szatmár-Bereg County",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Szeged",
+      "type": "city with county rights",
+      "capital": null
+    },
+    {
+      "name": "Székesfehérvár",
+      "type": "city with county rights",
+      "capital": null
+    },
+    {
+      "name": "Szekszárd",
+      "type": "city with county rights",
+      "capital": null
+    },
+    {
+      "name": "Szolnok",
+      "type": "city with county rights",
+      "capital": null
+    },
+    {
+      "name": "Szombathely",
+      "type": "city with county rights",
+      "capital": null
+    },
+    {
+      "name": "Tatabánya",
+      "type": "city with county rights",
+      "capital": null
+    },
+    {
+      "name": "Tolna County",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Vas County",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Veszprém",
+      "type": "city with county rights",
+      "capital": null
+    },
+    {
+      "name": "Veszprém County",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Zala County",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Zalaegerszeg",
+      "type": "county",
+      "capital": null
+    }
+  ]
+}

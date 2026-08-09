@@ -1,0 +1,102 @@
+{
+  "isoCode": "AO",
+  "iso3Code": "AGO",
+  "name": "Angola",
+  "officialName": "Angola",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Bengo",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Benguela",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Bié",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Cabinda",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Cuando Cubango",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Cuanza",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Cuanza Norte",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Cunene",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Huambo",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Huíla",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Luanda",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Lunda Norte",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Lunda Sul",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Malanje",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Moxico",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Namibe",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Uíge",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Zaire",
+      "type": "province",
+      "capital": null
+    }
+  ]
+}

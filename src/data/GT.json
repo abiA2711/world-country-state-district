@@ -1,0 +1,122 @@
+{
+  "isoCode": "GT",
+  "iso3Code": "GTM",
+  "name": "Guatemala",
+  "officialName": "Guatemala",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Alta Verapaz ",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Baja Verapaz ",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Chimaltenango ",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Chiquimula ",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "El Progreso ",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Escuintla ",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Guatemala ",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Huehuetenango ",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Izabal ",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Jalapa ",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Jutiapa ",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Petén ",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Quetzaltenango ",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Quiché ",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Retalhuleu ",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Sacatepéquez ",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "San Marcos ",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Santa Rosa ",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Sololá ",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Suchitepéquez ",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Totonicapán ",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Zacapa",
+      "type": "department",
+      "capital": null
+    }
+  ]
+}

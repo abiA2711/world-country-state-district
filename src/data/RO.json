@@ -1,0 +1,222 @@
+{
+  "isoCode": "RO",
+  "iso3Code": "ROU",
+  "name": "Romania",
+  "officialName": "Romania",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Alba",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Arad",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Arges",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Bacău",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Bihor",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Bistrița-Năsăud",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Botoșani",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Braila",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Brașov",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Bucharest",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Buzău",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Călărași",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Caraș-Severin",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Cluj",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Constanța",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Covasna",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Dâmbovița",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Dolj",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Galați",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Giurgiu",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Gorj",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Harghita",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Hunedoara",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Ialomița",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Iași",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Ilfov",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Maramureș",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Mehedinți",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Mureș",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Neamț",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Olt",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Prahova",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Sălaj",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Satu Mare",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Sibiu",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Suceava",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Teleorman",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Timiș",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Tulcea",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Vâlcea",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Vaslui",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Vrancea",
+      "type": "department",
+      "capital": null
+    }
+  ]
+}

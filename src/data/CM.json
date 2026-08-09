@@ -1,0 +1,62 @@
+{
+  "isoCode": "CM",
+  "iso3Code": "CMR",
+  "name": "Cameroon",
+  "officialName": "Cameroon",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Adamawa",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Centre",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "East",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Far North",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Littoral",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "North",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Northwest",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "South",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Southwest",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "West",
+      "type": "region",
+      "capital": null
+    }
+  ]
+}

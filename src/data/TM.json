@@ -1,0 +1,42 @@
+{
+  "isoCode": "TM",
+  "iso3Code": "TKM",
+  "name": "Turkmenistan",
+  "officialName": "Turkmenistan",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Ahal",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Ashgabat",
+      "type": "city",
+      "capital": null
+    },
+    {
+      "name": "Balkan",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Daşoguz",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Lebap",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Mary",
+      "type": "region",
+      "capital": null
+    }
+  ]
+}

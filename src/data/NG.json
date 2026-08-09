@@ -1,0 +1,197 @@
+{
+  "isoCode": "NG",
+  "iso3Code": "NGA",
+  "name": "Nigeria",
+  "officialName": "Nigeria",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Abia",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Abuja Federal Capital Territory",
+      "type": "capital territory",
+      "capital": null
+    },
+    {
+      "name": "Adamawa",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Akwa Ibom",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Anambra",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Bauchi",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Bayelsa",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Benue",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Borno",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Cross River",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Delta",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Ebonyi",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Edo",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Ekiti",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Enugu",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Gombe",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Imo",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Jigawa",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Kaduna",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Kano",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Katsina",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Kebbi",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Kogi",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Kwara",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Lagos",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Nasarawa",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Niger",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Ogun",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Ondo",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Osun",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Oyo",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Plateau",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Rivers",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Sokoto",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Taraba",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Yobe",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Zamfara",
+      "type": "state",
+      "capital": null
+    }
+  ]
+}

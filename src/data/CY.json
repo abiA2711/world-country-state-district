@@ -1,0 +1,42 @@
+{
+  "isoCode": "CY",
+  "iso3Code": "CYP",
+  "name": "Cyprus",
+  "officialName": "Cyprus",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Famagusta (Mağusa)",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Kyrenia (Keryneia)",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Larnaca (Larnaka)",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Limassol (Leymasun)",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Nicosia (Lefkoşa)",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Paphos (Pafos)",
+      "type": "district",
+      "capital": null
+    }
+  ]
+}

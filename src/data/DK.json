@@ -1,0 +1,37 @@
+{
+  "isoCode": "DK",
+  "iso3Code": "DNK",
+  "name": "Denmark",
+  "officialName": "Denmark",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Central Denmark",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Denmark",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "North Denmark",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Southern Denmark",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Zealand",
+      "type": "region",
+      "capital": null
+    }
+  ]
+}

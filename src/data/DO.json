@@ -1,0 +1,222 @@
+{
+  "isoCode": "DO",
+  "iso3Code": "DOM",
+  "name": "Dominican Republic",
+  "officialName": "Dominican Republic",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Azua",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Baoruco",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Barahona",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Cibao Nordeste",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Cibao Noroeste",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Cibao Norte",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Cibao Sur",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Dajabón",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Distrito Nacional",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Duarte",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "El Seibo",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "El Valle",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Elías Piña",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Enriquillo",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Espaillat",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Hato Mayor",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Hermanas Mirabal",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Higuamo",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Independencia",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "La Altagracia",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "La Romana",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "La Vega",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "María Trinidad Sánchez",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Monseñor Nouel",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Monte Cristi",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Monte Plata",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Ozama",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Pedernales",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Peravia",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Puerto Plata",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Samaná",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "San Cristóbal",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "San José de Ocoa",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "San Juan",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "San Pedro de Macorís",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Sánchez Ramírez",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Santiago",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Santiago Rodríguez",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Santo Domingo",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Valdesia",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Valverde",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Yuma",
+      "type": "region",
+      "capital": null
+    }
+  ]
+}

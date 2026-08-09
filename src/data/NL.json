@@ -1,0 +1,72 @@
+{
+  "isoCode": "NL",
+  "iso3Code": "NLD",
+  "name": "Netherlands",
+  "officialName": "Netherlands",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Drenthe",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Flevoland",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Friesland",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Gelderland",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Groningen",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Limburg",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "North Brabant",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "North Holland",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Overijssel",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "South Holland",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Utrecht",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Zeeland",
+      "type": "province",
+      "capital": null
+    }
+  ]
+}

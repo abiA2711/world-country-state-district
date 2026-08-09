@@ -1,0 +1,67 @@
+{
+  "isoCode": "ML",
+  "iso3Code": "MLI",
+  "name": "Mali",
+  "officialName": "Mali",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Bamako",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Gao",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Kayes",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Kidal",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Koulikoro",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Ménaka",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Mopti",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Ségou",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Sikasso",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Taoudénit",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Tombouctou",
+      "type": "region",
+      "capital": null
+    }
+  ]
+}

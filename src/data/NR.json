@@ -1,0 +1,82 @@
+{
+  "isoCode": "NR",
+  "iso3Code": "NRU",
+  "name": "Nauru",
+  "officialName": "Nauru",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Aiwo",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Anabar",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Anetan",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Anibare",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Baiti",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Boe",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Buada",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Denigomodu",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Ewa",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Ijuw",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Meneng",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Nibok",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Uaboe",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Yaren",
+      "type": "district",
+      "capital": null
+    }
+  ]
+}

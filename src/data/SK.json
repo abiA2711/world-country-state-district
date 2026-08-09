@@ -1,0 +1,52 @@
+{
+  "isoCode": "SK",
+  "iso3Code": "SVK",
+  "name": "Slovakia",
+  "officialName": "Slovakia",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Banská Bystrica",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Bratislava",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Košice",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Nitra",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Prešov",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Trenčín",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Trnava",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Žilina",
+      "type": "region",
+      "capital": null
+    }
+  ]
+}

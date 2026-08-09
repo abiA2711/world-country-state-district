@@ -1,0 +1,107 @@
+{
+  "isoCode": "UY",
+  "iso3Code": "URY",
+  "name": "Uruguay",
+  "officialName": "Uruguay",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Artigas",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Canelones",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Cerro Largo",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Colonia",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Durazno",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Flores",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Florida",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Lavalleja",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Maldonado",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Montevideo",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Paysandú",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Río Negro",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Rivera",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Rocha",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Salto",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "San José",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Soriano",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Tacuarembó",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Treinta y Tres",
+      "type": "department",
+      "capital": null
+    }
+  ]
+}

@@ -1,0 +1,357 @@
+{
+  "isoCode": "ES",
+  "iso3Code": "ESP",
+  "name": "Spain",
+  "officialName": "Spain",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "A Coruña",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Albacete",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Alicante",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Almeria",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Andalusia",
+      "type": "autonomous community",
+      "capital": null
+    },
+    {
+      "name": "Araba",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Aragon",
+      "type": "autonomous community",
+      "capital": null
+    },
+    {
+      "name": "Asturias",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Asturias, Principality of",
+      "type": "autonomous community",
+      "capital": null
+    },
+    {
+      "name": "Ávila",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Badajoz",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Balearic Islands",
+      "type": "autonomous community",
+      "capital": null
+    },
+    {
+      "name": "Barcelona",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Basque Country",
+      "type": "autonomous community",
+      "capital": null
+    },
+    {
+      "name": "Bizkaia",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Burgos",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Caceres",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Cádiz",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Canary Islands",
+      "type": "autonomous community",
+      "capital": null
+    },
+    {
+      "name": "Cantabria (Province)",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Cantabria (Autonomous community)",
+      "type": "autonomous community",
+      "capital": null
+    },
+    {
+      "name": "Castellón",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Castile and Leon",
+      "type": "autonomous community",
+      "capital": null
+    },
+    {
+      "name": "Castilla-La Mancha",
+      "type": "autonomous community",
+      "capital": null
+    },
+    {
+      "name": "Catalonia",
+      "type": "autonomous community",
+      "capital": null
+    },
+    {
+      "name": "Ceuta",
+      "type": "autonomous city",
+      "capital": null
+    },
+    {
+      "name": "Ciudad Real",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Community of Madrid",
+      "type": "autonomous community",
+      "capital": null
+    },
+    {
+      "name": "Córdoba",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Cuenca",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Estremadura",
+      "type": "autonomous community",
+      "capital": null
+    },
+    {
+      "name": "Galicia",
+      "type": "autonomous community",
+      "capital": null
+    },
+    {
+      "name": "Gipuzkoa",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Girona",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Granada",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Guadalajara",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Huelva",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Huesca",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Islas Baleares",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Jaén",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "La Rioja (Autonomous community)",
+      "type": "autonomous community",
+      "capital": null
+    },
+    {
+      "name": "La Rioja (Province)",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Las Palmas",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "León",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Lleida",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Lugo",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Madrid",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Málaga",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Melilla",
+      "type": "autonomous city",
+      "capital": null
+    },
+    {
+      "name": "Murcia",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Navarra",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Navarre",
+      "type": "autonomous community",
+      "capital": null
+    },
+    {
+      "name": "Ourense",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Palencia",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Pontevedra",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Region of Murcia",
+      "type": "autonomous community",
+      "capital": null
+    },
+    {
+      "name": "Salamanca",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Santa Cruz de Tenerife",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Segovia",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Sevilla",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Soria",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Tarragona",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Teruel",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Toledo",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Valencia",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Valencian Community",
+      "type": "autonomous community",
+      "capital": null
+    },
+    {
+      "name": "Valladolid",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Zamora",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Zaragoza",
+      "type": "province",
+      "capital": null
+    }
+  ]
+}

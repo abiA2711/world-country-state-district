@@ -1,0 +1,147 @@
+{
+  "isoCode": "UA",
+  "iso3Code": "UKR",
+  "name": "Ukraine",
+  "officialName": "Ukraine",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Autonomous Republic of Crimea",
+      "type": "republic",
+      "capital": null
+    },
+    {
+      "name": "Cherkaska",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Chernihivska",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Chernivetska",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Dnipropetrovska",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Donetska",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Ivano-Frankivska",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Kharkivska",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Khersonska",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Khmelnytska",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Kirovohradska",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Kyiv",
+      "type": "city",
+      "capital": null
+    },
+    {
+      "name": "Kyivska",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Luhanska",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Lvivska",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Mykolaivska",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Odeska",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Poltavska",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Rivnenska",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Sevastopol",
+      "type": "city",
+      "capital": null
+    },
+    {
+      "name": "Sumska",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Ternopilska",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Vinnytska",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Volynska",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Zakarpatska",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Zaporizka",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Zhytomyrska",
+      "type": "region",
+      "capital": null
+    }
+  ]
+}

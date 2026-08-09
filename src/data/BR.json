@@ -1,0 +1,147 @@
+{
+  "isoCode": "BR",
+  "iso3Code": "BRA",
+  "name": "Brazil",
+  "officialName": "Brazil",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Acre",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Alagoas",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Amapá",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Amazonas",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Bahia",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Ceará",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Distrito Federal",
+      "type": "federal district",
+      "capital": null
+    },
+    {
+      "name": "Espírito Santo",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Goiás",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Maranhão",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Mato Grosso",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Mato Grosso do Sul",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Minas Gerais",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Pará",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Paraíba",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Paraná",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Pernambuco",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Piauí",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Rio de Janeiro",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Rio Grande do Norte",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Rio Grande do Sul",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Rondônia",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Roraima",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Santa Catarina",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "São Paulo",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Sergipe",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Tocantins",
+      "type": "state",
+      "capital": null
+    }
+  ]
+}

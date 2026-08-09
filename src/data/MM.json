@@ -1,0 +1,87 @@
+{
+  "isoCode": "MM",
+  "iso3Code": "MMR",
+  "name": "Myanmar",
+  "officialName": "Myanmar",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Ayeyarwady",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Bago",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Chin",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Kachin",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Kayah",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Kayin",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Magway",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Mandalay",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Mon State",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Naypyidaw",
+      "type": "union territory",
+      "capital": null
+    },
+    {
+      "name": "Rakhine",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Sagaing",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Shan",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Tanintharyi",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Yangon",
+      "type": "region",
+      "capital": null
+    }
+  ]
+}

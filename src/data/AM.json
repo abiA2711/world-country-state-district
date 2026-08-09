@@ -1,0 +1,67 @@
+{
+  "isoCode": "AM",
+  "iso3Code": "ARM",
+  "name": "Armenia",
+  "officialName": "Armenia",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Aragatsotn",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Ararat",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Armavir",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Gegharkunik",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Kotayk",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Lori",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Shirak",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Syunik",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Tavush",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Vayots Dzor",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Yerevan",
+      "type": "city",
+      "capital": null
+    }
+  ]
+}

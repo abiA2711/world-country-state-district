@@ -1,0 +1,42 @@
+{
+  "isoCode": "VU",
+  "iso3Code": "VUT",
+  "name": "Vanuatu",
+  "officialName": "Vanuatu",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Malampa",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Penama",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Sanma",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Shefa",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Tafea",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Torba",
+      "type": "province",
+      "capital": null
+    }
+  ]
+}

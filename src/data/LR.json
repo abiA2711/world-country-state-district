@@ -1,0 +1,87 @@
+{
+  "isoCode": "LR",
+  "iso3Code": "LBR",
+  "name": "Liberia",
+  "officialName": "Liberia",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Bomi",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Bong",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Gbarpolu",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Grand Bassa",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Grand Cape Mount",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Grand Gedeh",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Grand Kru",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Lofa",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Margibi",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Maryland",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Montserrado",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Nimba",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "River Cess",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "River Gee",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Sinoe",
+      "type": "county",
+      "capital": null
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "isoCode": "MX",
+  "iso3Code": "MEX",
+  "name": "Mexico",
+  "officialName": "Mexico",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Aguascalientes",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Baja California",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Baja California Sur",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Campeche",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Chiapas",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Chihuahua",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Ciudad de México",
+      "type": "federal district",
+      "capital": null
+    },
+    {
+      "name": "Coahuila de Zaragoza",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Colima",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Durango",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Estado de México",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Guanajuato",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Guerrero",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Hidalgo",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Jalisco",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Michoacán de Ocampo",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Morelos",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Nayarit",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Nuevo León",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Oaxaca",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Puebla",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Querétaro",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Quintana Roo",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "San Luis Potosí",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Sinaloa",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Sonora",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Tabasco",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Tamaulipas",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Tlaxcala",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Veracruz de Ignacio de la Llave",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Yucatán",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Zacatecas",
+      "type": "state",
+      "capital": null
+    }
+  ]
+}

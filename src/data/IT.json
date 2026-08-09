@@ -1,0 +1,642 @@
+{
+  "isoCode": "IT",
+  "iso3Code": "ITA",
+  "name": "Italy",
+  "officialName": "Italy",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Abruzzo",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Agrigento",
+      "type": "free municipal consortium",
+      "capital": null
+    },
+    {
+      "name": "Alessandria",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Ancona",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Aosta Valley",
+      "type": "autonomous region",
+      "capital": null
+    },
+    {
+      "name": "Apulia",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Arezzo",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Ascoli Piceno",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Asti",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Avellino",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Bari",
+      "type": "metropolitan city",
+      "capital": null
+    },
+    {
+      "name": "Barletta-Andria-Trani",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Basilicata",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Belluno",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Benevento",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Bergamo",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Biella",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Bologna",
+      "type": "metropolitan city",
+      "capital": null
+    },
+    {
+      "name": "Brescia",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Brindisi",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Cagliari",
+      "type": "metropolitan city",
+      "capital": null
+    },
+    {
+      "name": "Calabria",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Caltanissetta",
+      "type": "free municipal consortium",
+      "capital": null
+    },
+    {
+      "name": "Campania",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Campobasso",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Caserta",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Catania",
+      "type": "metropolitan city",
+      "capital": null
+    },
+    {
+      "name": "Catanzaro",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Chieti",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Como",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Cosenza",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Cremona",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Crotone",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Cuneo",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Emilia-Romagna",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Enna",
+      "type": "free municipal consortium",
+      "capital": null
+    },
+    {
+      "name": "Fermo",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Ferrara",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Florence",
+      "type": "metropolitan city",
+      "capital": null
+    },
+    {
+      "name": "Foggia",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Forlì-Cesena",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Friuli–Venezia Giulia",
+      "type": "autonomous region",
+      "capital": null
+    },
+    {
+      "name": "Frosinone",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Genoa",
+      "type": "metropolitan city",
+      "capital": null
+    },
+    {
+      "name": "Gorizia",
+      "type": "decentralized regional entity",
+      "capital": null
+    },
+    {
+      "name": "Grosseto",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Imperia",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Isernia",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "L'Aquila",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "La Spezia",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Latina",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Lazio",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Lecce",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Lecco",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Liguria",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Livorno",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Lodi",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Lombardy",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Lucca",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Macerata",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Mantua",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Marche",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Massa and Carrara",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Matera",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Messina",
+      "type": "metropolitan city",
+      "capital": null
+    },
+    {
+      "name": "Milan",
+      "type": "metropolitan city",
+      "capital": null
+    },
+    {
+      "name": "Modena",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Molise",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Monza and Brianza",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Naples",
+      "type": "metropolitan city",
+      "capital": null
+    },
+    {
+      "name": "Novara",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Nuoro",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Oristano",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Padua",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Palermo",
+      "type": "metropolitan city",
+      "capital": null
+    },
+    {
+      "name": "Parma",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Pavia",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Perugia",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Pesaro and Urbino",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Pescara",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Piacenza",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Piedmont",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Pisa",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Pistoia",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Pordenone",
+      "type": "decentralized regional entity",
+      "capital": null
+    },
+    {
+      "name": "Potenza",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Prato",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Ragusa",
+      "type": "free municipal consortium",
+      "capital": null
+    },
+    {
+      "name": "Ravenna",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Reggio Calabria",
+      "type": "metropolitan city",
+      "capital": null
+    },
+    {
+      "name": "Reggio Emilia",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Rieti",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Rimini",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Rome",
+      "type": "metropolitan city",
+      "capital": null
+    },
+    {
+      "name": "Rovigo",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Salerno",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Sardinia",
+      "type": "autonomous region",
+      "capital": null
+    },
+    {
+      "name": "Sassari",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Savona",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Sicily",
+      "type": "autonomous region",
+      "capital": null
+    },
+    {
+      "name": "Siena",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Siracusa",
+      "type": "free municipal consortium",
+      "capital": null
+    },
+    {
+      "name": "Sondrio",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "South Sardinia",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "South Tyrol",
+      "type": "autonomous province",
+      "capital": null
+    },
+    {
+      "name": "Taranto",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Teramo",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Terni",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Trapani",
+      "type": "free municipal consortium",
+      "capital": null
+    },
+    {
+      "name": "Trentino",
+      "type": "autonomous province",
+      "capital": null
+    },
+    {
+      "name": "Trentino-South Tyrol",
+      "type": "autonomous region",
+      "capital": null
+    },
+    {
+      "name": "Treviso",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Trieste",
+      "type": "decentralized regional entity",
+      "capital": null
+    },
+    {
+      "name": "Turin",
+      "type": "metropolitan city",
+      "capital": null
+    },
+    {
+      "name": "Tuscany",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Udine",
+      "type": "decentralized regional entity",
+      "capital": null
+    },
+    {
+      "name": "Umbria",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Varese",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Veneto",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Venice",
+      "type": "metropolitan city",
+      "capital": null
+    },
+    {
+      "name": "Verbano-Cusio-Ossola",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Vercelli",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Verona",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Vibo Valentia",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Vicenza",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Viterbo",
+      "type": "province",
+      "capital": null
+    }
+  ]
+}

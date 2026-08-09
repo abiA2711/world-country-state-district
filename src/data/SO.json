@@ -1,0 +1,102 @@
+{
+  "isoCode": "SO",
+  "iso3Code": "SOM",
+  "name": "Somalia",
+  "officialName": "Somalia",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Awdal",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Bakool",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Banaadir",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Bari",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Bay",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Galguduud",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Gedo",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Hiran",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Lower Juba",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Lower Shebelle",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Middle Juba",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Middle Shebelle",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Mudug",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Nugal",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Sanaag",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Sool",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Togdheer",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Woqooyi Galbeed",
+      "type": "region",
+      "capital": null
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "isoCode": "SM",
+  "iso3Code": "SMR",
+  "name": "San Marino",
+  "officialName": "San Marino",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Acquaviva",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Borgo Maggiore",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Chiesanuova",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Domagnano",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Faetano",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Fiorentino",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Montegiardino",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "San Marino",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Serravalle",
+      "type": "municipality",
+      "capital": null
+    }
+  ]
+}

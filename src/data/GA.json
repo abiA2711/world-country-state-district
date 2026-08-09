@@ -1,0 +1,57 @@
+{
+  "isoCode": "GA",
+  "iso3Code": "GAB",
+  "name": "Gabon",
+  "officialName": "Gabon",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Estuaire",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Haut-Ogooué",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Moyen-Ogooué",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Ngounié",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Nyanga",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Ogooué-Ivindo",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Ogooué-Lolo",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Ogooué-Maritime",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Woleu-Ntem",
+      "type": "province",
+      "capital": null
+    }
+  ]
+}

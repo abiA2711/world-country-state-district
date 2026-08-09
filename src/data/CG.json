@@ -1,0 +1,72 @@
+{
+  "isoCode": "CG",
+  "iso3Code": "COG",
+  "name": "Congo",
+  "officialName": "Congo",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Bouenza",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Brazzaville",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Cuvette",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Cuvette-Ouest",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Kouilou",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Lékoumou",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Likouala",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Niari",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Plateaux",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Pointe-Noire",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Pool",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Sangha",
+      "type": "department",
+      "capital": null
+    }
+  ]
+}

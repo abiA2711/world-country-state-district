@@ -1,0 +1,102 @@
+{
+  "isoCode": "BI",
+  "iso3Code": "BDI",
+  "name": "Burundi",
+  "officialName": "Burundi",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Bubanza",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Bujumbura Mairie",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Bujumbura Rural",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Bururi",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Cankuzo",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Cibitoke",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Gitega",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Karuzi",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Kayanza",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Kirundo",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Makamba",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Muramvya",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Muyinga",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Mwaro",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Ngozi",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Rumonge",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Rutana",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Ruyigi",
+      "type": "province",
+      "capital": null
+    }
+  ]
+}

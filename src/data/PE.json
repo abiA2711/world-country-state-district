@@ -1,0 +1,142 @@
+{
+  "isoCode": "PE",
+  "iso3Code": "PER",
+  "name": "Peru",
+  "officialName": "Peru",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Amazonas",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Áncash",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Apurímac",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Arequipa",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Ayacucho",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Cajamarca",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Callao",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Cusco",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Huancavelica",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Huanuco",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Ica",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Junín",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "La Libertad",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Lambayeque",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Lima",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Loreto",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Madre de Dios",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Moquegua",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Municipalidad Metropolitana de Lima",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Pasco",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Piura",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Puno",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "San Martín",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Tacna",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Tumbes",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Ucayali",
+      "type": "region",
+      "capital": null
+    }
+  ]
+}

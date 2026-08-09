@@ -1,0 +1,132 @@
+{
+  "isoCode": "EC",
+  "iso3Code": "ECU",
+  "name": "Ecuador",
+  "officialName": "Ecuador",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Azuay",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Bolívar",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Cañar",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Carchi",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Chimborazo",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Cotopaxi",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "El Oro",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Esmeraldas",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Galápagos",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Guayas",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Imbabura",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Loja",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Los Ríos",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Manabí",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Morona-Santiago",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Napo",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Orellana",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Pastaza",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Pichincha",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Santa Elena",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Santo Domingo de los Tsáchilas",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Sucumbíos",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Tungurahua",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Zamora Chinchipe",
+      "type": "province",
+      "capital": null
+    }
+  ]
+}

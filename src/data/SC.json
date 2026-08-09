@@ -1,0 +1,147 @@
+{
+  "isoCode": "SC",
+  "iso3Code": "SYC",
+  "name": "Seychelles",
+  "officialName": "Seychelles",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Anse Boileau",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Anse Etoile",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Anse Royale",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Anse-aux-Pins",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Au Cap",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Baie Lazare",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Baie Sainte Anne",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Beau Vallon",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Bel Air",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Bel Ombre",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Cascade",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Glacis",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Grand'Anse Mahé",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Grand'Anse Praslin",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Ile Perseverance I",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Ile Perseverance II",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "La Digue",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "La Rivière Anglaise",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Les Mamelles",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Mont Buxton",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Mont Fleuri",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Plaisance",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Pointe La Rue",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Port Glaud",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Roche Caiman",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Saint Louis",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Takamaka",
+      "type": "district",
+      "capital": null
+    }
+  ]
+}

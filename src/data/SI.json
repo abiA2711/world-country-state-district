@@ -1,0 +1,1072 @@
+{
+  "isoCode": "SI",
+  "iso3Code": "SVN",
+  "name": "Slovenia",
+  "officialName": "Slovenia",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Ajdovščina",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Ankaran",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Apače",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Beltinci",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Benedikt",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Bistrica ob Sotli",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Bled",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Bloke",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Bohinj",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Borovnica",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Bovec",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Braslovče",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Brda",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Brežice",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Brezovica",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Cankova",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Celje",
+      "type": "urban municipality",
+      "capital": null
+    },
+    {
+      "name": "Cerklje na Gorenjskem",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Cerknica",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Cerkno",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Cerkvenjak",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Cirkulane",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Črenšovci",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Črna na Koroškem",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Črnomelj",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Destrnik",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Divača",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Dobje",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Dobrepolje",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Dobrna",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Dobrova–Polhov Gradec",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Dobrovnik",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Dol pri Ljubljani",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Dolenjske Toplice",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Domžale",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Dornava",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Dravograd",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Duplek",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Gorenja Vas–Poljane",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Gorišnica",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Gorje",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Gornja Radgona",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Gornji Grad",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Gornji Petrovci",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Grad",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Grosuplje",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Hajdina",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Hoče–Slivnica",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Hodoš",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Horjul",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Hrastnik",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Hrpelje–Kozina",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Idrija",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Ig",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Ilirska Bistrica",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Ivančna Gorica",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Izola",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Jesenice",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Jezersko",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Juršinci",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Kamnik",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Kanal ob Soči",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Kidričevo",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Kobarid",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Kobilje",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Kočevje",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Komen",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Komenda",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Koper",
+      "type": "urban municipality",
+      "capital": null
+    },
+    {
+      "name": "Kostanjevica na Krki",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Kostel",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Kozje",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Kranj",
+      "type": "urban municipality",
+      "capital": null
+    },
+    {
+      "name": "Kranjska Gora",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Križevci",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Krško",
+      "type": "urban municipality",
+      "capital": null
+    },
+    {
+      "name": "Kungota",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Kuzma",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Laško",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Lenart",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Lendava",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Litija",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Ljubljana",
+      "type": "urban municipality",
+      "capital": null
+    },
+    {
+      "name": "Ljubno",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Ljutomer",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Log–Dragomer",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Logatec",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Loška Dolina",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Loški Potok",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Lovrenc na Pohorju",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Luče",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Lukovica",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Majšperk",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Makole",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Maribor",
+      "type": "urban municipality",
+      "capital": null
+    },
+    {
+      "name": "Markovci",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Medvode",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Mengeš",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Metlika",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Mežica",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Miklavž na Dravskem Polju",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Miren–Kostanjevica",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Mirna",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Mirna Peč",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Mislinja",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Mokronog–Trebelno",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Moravče",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Moravske Toplice",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Mozirje",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Murska Sobota",
+      "type": "urban municipality",
+      "capital": null
+    },
+    {
+      "name": "Muta",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Naklo",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Nazarje",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Nova Gorica",
+      "type": "urban municipality",
+      "capital": null
+    },
+    {
+      "name": "Novo Mesto",
+      "type": "urban municipality",
+      "capital": null
+    },
+    {
+      "name": "Odranci",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Oplotnica",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Ormož",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Osilnica",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Pesnica",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Piran",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Pivka",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Podčetrtek",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Podlehnik",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Podvelka",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Poljčane",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Polzela",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Postojna",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Prebold",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Preddvor",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Prevalje",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Ptuj",
+      "type": "urban municipality",
+      "capital": null
+    },
+    {
+      "name": "Puconci",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Rače–Fram",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Radeče",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Radenci",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Radlje ob Dravi",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Radovljica",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Ravne na Koroškem",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Razkrižje",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Rečica ob Savinji",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Renče–Vogrsko",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Ribnica",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Ribnica na Pohorju",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Rogaška Slatina",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Rogašovci",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Rogatec",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Ruše",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Šalovci",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Selnica ob Dravi",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Semič",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Šempeter–Vrtojba",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Šenčur",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Šentilj",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Šentjernej",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Šentjur",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Šentrupert",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Sevnica",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Sežana",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Škocjan",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Škofja Loka",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Škofljica",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Slovenj Gradec",
+      "type": "urban municipality",
+      "capital": null
+    },
+    {
+      "name": "Slovenska Bistrica",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Slovenske Konjice",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Šmarje pri Jelšah",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Šmarješke Toplice",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Šmartno ob Paki",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Šmartno pri Litiji",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Sodražica",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Solčava",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Šoštanj",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Središče ob Dravi",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Starše",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Štore",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Straža",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Sveta Ana",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Sveta Trojica v Slovenskih Goricah",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Sveti Andraž v Slovenskih Goricah",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Sveti Jurij ob Ščavnici",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Sveti Jurij v Slovenskih Goricah",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Sveti Tomaž",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Tabor",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Tišina",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Tolmin",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Trbovlje",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Trebnje",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Trnovska Vas",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Tržič",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Trzin",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Turnišče",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Velenje",
+      "type": "urban municipality",
+      "capital": null
+    },
+    {
+      "name": "Velika Polana",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Velike Lašče",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Veržej",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Videm",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Vipava",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Vitanje",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Vodice",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Vojnik",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Vransko",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Vrhnika",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Vuzenica",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Zagorje ob Savi",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Žalec",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Zavrč",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Železniki",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Žetale",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Žiri",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Žirovnica",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Zreče",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Žužemberk",
+      "type": "municipality",
+      "capital": null
+    }
+  ]
+}

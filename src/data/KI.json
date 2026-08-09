@@ -1,0 +1,27 @@
+{
+  "isoCode": "KI",
+  "iso3Code": "KIR",
+  "name": "Kiribati",
+  "officialName": "Kiribati",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Gilbert",
+      "type": "island",
+      "capital": null
+    },
+    {
+      "name": "Line",
+      "type": "island",
+      "capital": null
+    },
+    {
+      "name": "Phoenix",
+      "type": "island",
+      "capital": null
+    }
+  ]
+}

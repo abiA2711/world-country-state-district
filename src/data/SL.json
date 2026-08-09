@@ -1,0 +1,37 @@
+{
+  "isoCode": "SL",
+  "iso3Code": "SLE",
+  "name": "Sierra Leone",
+  "officialName": "Sierra Leone",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Eastern",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "North Western",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Northern",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Southern",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Western",
+      "type": "area",
+      "capital": null
+    }
+  ]
+}

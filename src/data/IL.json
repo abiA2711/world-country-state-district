@@ -1,0 +1,42 @@
+{
+  "isoCode": "IL",
+  "iso3Code": "ISR",
+  "name": "Israel",
+  "officialName": "Israel",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Central",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Haifa",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Jerusalem",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Northern",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Southern",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Tel Aviv",
+      "type": "district",
+      "capital": null
+    }
+  ]
+}

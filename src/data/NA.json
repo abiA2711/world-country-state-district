@@ -1,0 +1,82 @@
+{
+  "isoCode": "NA",
+  "iso3Code": "NAM",
+  "name": "Namibia",
+  "officialName": "Namibia",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Erongo",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Hardap",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Karas",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Kavango East",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Kavango West",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Khomas",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Kunene",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Ohangwena",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Omaheke",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Omusati",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Oshana",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Oshikoto",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Otjozondjupa",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Zambezi",
+      "type": "region",
+      "capital": null
+    }
+  ]
+}

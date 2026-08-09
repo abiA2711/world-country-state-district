@@ -1,0 +1,427 @@
+{
+  "isoCode": "RU",
+  "iso3Code": "RUS",
+  "name": "Russia",
+  "officialName": "Russia",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Adygea",
+      "type": "republic",
+      "capital": null
+    },
+    {
+      "name": "Altai (Administrative territory)",
+      "type": "administrative territory",
+      "capital": null
+    },
+    {
+      "name": "Altai (Republic)",
+      "type": "republic",
+      "capital": null
+    },
+    {
+      "name": "Amur",
+      "type": "administrative region",
+      "capital": null
+    },
+    {
+      "name": "Arkhangelsk",
+      "type": "administrative region",
+      "capital": null
+    },
+    {
+      "name": "Astrakhan",
+      "type": "administrative region",
+      "capital": null
+    },
+    {
+      "name": "Bashkortostan",
+      "type": "republic",
+      "capital": null
+    },
+    {
+      "name": "Belgorod",
+      "type": "administrative region",
+      "capital": null
+    },
+    {
+      "name": "Bryansk",
+      "type": "administrative region",
+      "capital": null
+    },
+    {
+      "name": "Buryatia",
+      "type": "republic",
+      "capital": null
+    },
+    {
+      "name": "Chechen",
+      "type": "republic",
+      "capital": null
+    },
+    {
+      "name": "Chelyabinsk",
+      "type": "administrative region",
+      "capital": null
+    },
+    {
+      "name": "Chukotka",
+      "type": "autonomous district",
+      "capital": null
+    },
+    {
+      "name": "Chuvash",
+      "type": "republic",
+      "capital": null
+    },
+    {
+      "name": "Dagestan",
+      "type": "republic",
+      "capital": null
+    },
+    {
+      "name": "Ingushetia",
+      "type": "republic",
+      "capital": null
+    },
+    {
+      "name": "Irkutsk",
+      "type": "administrative region",
+      "capital": null
+    },
+    {
+      "name": "Ivanovo",
+      "type": "administrative region",
+      "capital": null
+    },
+    {
+      "name": "Jewish",
+      "type": "autonomous region",
+      "capital": null
+    },
+    {
+      "name": "Kabardino-Balkar",
+      "type": "republic",
+      "capital": null
+    },
+    {
+      "name": "Kaliningrad",
+      "type": "administrative region",
+      "capital": null
+    },
+    {
+      "name": "Kalmykia",
+      "type": "republic",
+      "capital": null
+    },
+    {
+      "name": "Kaluga",
+      "type": "administrative region",
+      "capital": null
+    },
+    {
+      "name": "Kamchatka",
+      "type": "administrative territory",
+      "capital": null
+    },
+    {
+      "name": "Karachay-Cherkess",
+      "type": "republic",
+      "capital": null
+    },
+    {
+      "name": "Karelia",
+      "type": "republic",
+      "capital": null
+    },
+    {
+      "name": "Kemerovo",
+      "type": "administrative region",
+      "capital": null
+    },
+    {
+      "name": "Khabarovsk",
+      "type": "administrative territory",
+      "capital": null
+    },
+    {
+      "name": "Khakassia",
+      "type": "republic",
+      "capital": null
+    },
+    {
+      "name": "Khanty-Mansi",
+      "type": "autonomous district",
+      "capital": null
+    },
+    {
+      "name": "Kirov",
+      "type": "administrative region",
+      "capital": null
+    },
+    {
+      "name": "Komi",
+      "type": "republic",
+      "capital": null
+    },
+    {
+      "name": "Kostroma",
+      "type": "administrative region",
+      "capital": null
+    },
+    {
+      "name": "Krasnodar",
+      "type": "administrative territory",
+      "capital": null
+    },
+    {
+      "name": "Krasnoyarsk",
+      "type": "administrative territory",
+      "capital": null
+    },
+    {
+      "name": "Kurgan",
+      "type": "administrative region",
+      "capital": null
+    },
+    {
+      "name": "Kursk",
+      "type": "administrative region",
+      "capital": null
+    },
+    {
+      "name": "Leningrad",
+      "type": "administrative region",
+      "capital": null
+    },
+    {
+      "name": "Lipetsk",
+      "type": "administrative region",
+      "capital": null
+    },
+    {
+      "name": "Magadan",
+      "type": "administrative region",
+      "capital": null
+    },
+    {
+      "name": "Mari El",
+      "type": "republic",
+      "capital": null
+    },
+    {
+      "name": "Mordovia",
+      "type": "republic",
+      "capital": null
+    },
+    {
+      "name": "Moscow (Administrative region)",
+      "type": "administrative region",
+      "capital": null
+    },
+    {
+      "name": "Moscow (Autonomous city)",
+      "type": "autonomous city",
+      "capital": null
+    },
+    {
+      "name": "Murmansk",
+      "type": "administrative region",
+      "capital": null
+    },
+    {
+      "name": "Nenets",
+      "type": "autonomous city",
+      "capital": null
+    },
+    {
+      "name": "Nizhny Novgorod",
+      "type": "administrative region",
+      "capital": null
+    },
+    {
+      "name": "North Ossetia-Alania",
+      "type": "republic",
+      "capital": null
+    },
+    {
+      "name": "Novgorod",
+      "type": "administrative region",
+      "capital": null
+    },
+    {
+      "name": "Novosibirsk",
+      "type": "administrative region",
+      "capital": null
+    },
+    {
+      "name": "Omsk",
+      "type": "administrative region",
+      "capital": null
+    },
+    {
+      "name": "Orenburg",
+      "type": "administrative region",
+      "capital": null
+    },
+    {
+      "name": "Oryol",
+      "type": "administrative region",
+      "capital": null
+    },
+    {
+      "name": "Penza",
+      "type": "administrative region",
+      "capital": null
+    },
+    {
+      "name": "Perm",
+      "type": "administrative territory",
+      "capital": null
+    },
+    {
+      "name": "Primorsky",
+      "type": "administrative territory",
+      "capital": null
+    },
+    {
+      "name": "Pskov",
+      "type": "administrative region",
+      "capital": null
+    },
+    {
+      "name": "Rostov",
+      "type": "administrative region",
+      "capital": null
+    },
+    {
+      "name": "Ryazan",
+      "type": "administrative region",
+      "capital": null
+    },
+    {
+      "name": "Saint Petersburg",
+      "type": "autonomous city",
+      "capital": null
+    },
+    {
+      "name": "Sakha",
+      "type": "republic",
+      "capital": null
+    },
+    {
+      "name": "Sakhalin",
+      "type": "administrative region",
+      "capital": null
+    },
+    {
+      "name": "Samara",
+      "type": "administrative region",
+      "capital": null
+    },
+    {
+      "name": "Saratov",
+      "type": "administrative region",
+      "capital": null
+    },
+    {
+      "name": "Smolensk",
+      "type": "administrative region",
+      "capital": null
+    },
+    {
+      "name": "Stavropol",
+      "type": "administrative territory",
+      "capital": null
+    },
+    {
+      "name": "Sverdlovsk",
+      "type": "administrative region",
+      "capital": null
+    },
+    {
+      "name": "Tambov",
+      "type": "administrative region",
+      "capital": null
+    },
+    {
+      "name": "Tatarstan",
+      "type": "republic",
+      "capital": null
+    },
+    {
+      "name": "Tomsk",
+      "type": "administrative region",
+      "capital": null
+    },
+    {
+      "name": "Tula",
+      "type": "administrative region",
+      "capital": null
+    },
+    {
+      "name": "Tuva",
+      "type": "republic",
+      "capital": null
+    },
+    {
+      "name": "Tver",
+      "type": "administrative region",
+      "capital": null
+    },
+    {
+      "name": "Tyumen",
+      "type": "administrative region",
+      "capital": null
+    },
+    {
+      "name": "Udmurt",
+      "type": "republic",
+      "capital": null
+    },
+    {
+      "name": "Ulyanovsk",
+      "type": "administrative region",
+      "capital": null
+    },
+    {
+      "name": "Vladimir",
+      "type": "administrative region",
+      "capital": null
+    },
+    {
+      "name": "Volgograd Oblast",
+      "type": "administrative region",
+      "capital": null
+    },
+    {
+      "name": "Vologda",
+      "type": "administrative region",
+      "capital": null
+    },
+    {
+      "name": "Voronezh",
+      "type": "administrative region",
+      "capital": null
+    },
+    {
+      "name": "Yamalo-Nenets",
+      "type": "autonomous district",
+      "capital": null
+    },
+    {
+      "name": "Yaroslavl",
+      "type": "administrative region",
+      "capital": null
+    },
+    {
+      "name": "Zabaykalsky",
+      "type": "administrative territory",
+      "capital": null
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "isoCode": "AU",
+  "iso3Code": "AUS",
+  "name": "Australia",
+  "officialName": "Commonwealth of Australia",
+  "adminLevels": ["state"],
+  "source": "https://www.australia.gov.au",
+  "subdivisions": [
+    { "isoCode": "AU-NSW", "name": "New South Wales", "type": "state", "capital": "Sydney" },
+    { "isoCode": "AU-VIC", "name": "Victoria", "type": "state", "capital": "Melbourne" },
+    { "isoCode": "AU-QLD", "name": "Queensland", "type": "state", "capital": "Brisbane" },
+    { "isoCode": "AU-WA", "name": "Western Australia", "type": "state", "capital": "Perth" },
+    { "isoCode": "AU-SA", "name": "South Australia", "type": "state", "capital": "Adelaide" },
+    { "isoCode": "AU-TAS", "name": "Tasmania", "type": "state", "capital": "Hobart" },
+    { "isoCode": "AU-ACT", "name": "Australian Capital Territory", "type": "territory", "capital": "Canberra" },
+    { "isoCode": "AU-NT", "name": "Northern Territory", "type": "territory", "capital": "Darwin" }
+  ]
+}

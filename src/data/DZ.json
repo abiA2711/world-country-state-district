@@ -1,0 +1,302 @@
+{
+  "isoCode": "DZ",
+  "iso3Code": "DZA",
+  "name": "Algeria",
+  "officialName": "Algeria",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Adrar",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Aïn Defla",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Aïn Témouchent",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Algiers",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Annaba",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Batna",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Béchar",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Béjaïa",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Béni Abbès",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Biskra",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Blida",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Bordj Baji Mokhtar",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Bordj Bou Arréridj",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Bouïra",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Boumerdès",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Chlef",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Constantine",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Djanet",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Djelfa",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "El Bayadh",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "El M'ghair",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "El Menia",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "El Oued",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "El Tarf",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Ghardaïa",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Guelma",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Illizi",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "In Guezzam",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "In Salah",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Jijel",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Khenchela",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Laghouat",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "M'Sila",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Mascara",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Médéa",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Mila",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Mostaganem",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Naama",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Oran",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Ouargla",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Ouled Djellal",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Oum El Bouaghi",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Relizane",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Saïda",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Sétif",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Sidi Bel Abbès",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Skikda",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Souk Ahras",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Tamanghasset",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Tébessa",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Tiaret",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Timimoun",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Tindouf",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Tipasa",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Tissemsilt",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Tizi Ouzou",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Tlemcen",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Touggourt",
+      "type": "province",
+      "capital": null
+    }
+  ]
+}

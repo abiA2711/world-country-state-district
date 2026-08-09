@@ -1,0 +1,82 @@
+{
+  "isoCode": "CI",
+  "iso3Code": "CIV",
+  "name": "Ivory Coast",
+  "officialName": "Ivory Coast",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Abidjan",
+      "type": "autonomous district",
+      "capital": null
+    },
+    {
+      "name": "Bas-Sassandra",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Comoé",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Denguélé",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Gôh-Djiboua",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Lacs",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Lagunes",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Montagnes",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Sassandra-Marahoué",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Savanes",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Vallée du Bandama",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Woroba",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Yamoussoukro",
+      "type": "autonomous district",
+      "capital": null
+    },
+    {
+      "name": "Zanzan",
+      "type": "district",
+      "capital": null
+    }
+  ]
+}

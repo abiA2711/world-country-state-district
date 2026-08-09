@@ -1,0 +1,57 @@
+{
+  "isoCode": "AT",
+  "iso3Code": "AUT",
+  "name": "Austria",
+  "officialName": "Austria",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Burgenland",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Carinthia",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Lower Austria",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Salzburg",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Styria",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Tyrol",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Upper Austria",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Vienna",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Vorarlberg",
+      "type": "state",
+      "capital": null
+    }
+  ]
+}

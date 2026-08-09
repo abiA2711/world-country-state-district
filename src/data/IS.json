@@ -1,0 +1,372 @@
+{
+  "isoCode": "IS",
+  "iso3Code": "ISL",
+  "name": "Iceland",
+  "officialName": "Iceland",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Akranes",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Akureyri",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Árborg",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Árneshreppur",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Ásahreppur",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Bláskógabyggð",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Bolungarvík",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Borgarbyggð",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Capital",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Dalabyggð",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Dalvíkurbyggð",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Eastern",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Eyja- og Miklaholtshreppur",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Eyjafjarðarsveit",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Fjallabyggð",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Fjarðabyggð",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Fljótsdalshreppur",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Flóahreppur",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Garðabær",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Grímsnes- og Grafningshreppur",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Grindavík",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Grundarfjörður",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Grýtubakkahreppur",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Hafnarfjörður",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Hörðarsveit",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Hornafjörður",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Hrunamannahreppur",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Húnabyggð",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Húnaþing vestra",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Hvalfjarðarsveit",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Hveragerði",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Ísafjörður",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Kaldrananeshreppur",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Kjósarhreppur",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Kópavogur",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Langanesbyggð",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Mosfellsbær",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Múlaþing",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Mýrdalshreppur",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Norðurþing",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Northeastern",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Northwestern",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Ölfus",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Rangárþing eystra",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Rangárþing ytra",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Reykhólahreppur",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Reykjanesbær",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Reykjavík",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Seltjarnarnes",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Skaftárhreppur",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Skagabyggð",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Skagafjörður",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Skagaströnd",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Skeiða- og Gnúpverjahreppur",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Skorradalshreppur",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Snæfellsbær",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Southern",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Southern Peninsula",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Strandabyggð",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Stykkishólmur",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Súðavík",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Suðurnesjabær",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Svalbardsstrandarhreppur",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Tálknafjarðarhreppur",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Tjörneshreppur",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Vestmannaeyjar",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Vesturbyggð",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Vogar",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Vopnafjarðarhreppur",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Western",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Westfjords",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Þingeyjarsveit",
+      "type": "municipality",
+      "capital": null
+    }
+  ]
+}

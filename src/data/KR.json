@@ -1,0 +1,97 @@
+{
+  "isoCode": "KR",
+  "iso3Code": "KOR",
+  "name": "South Korea",
+  "officialName": "South Korea",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Busan",
+      "type": "metropolitan city",
+      "capital": null
+    },
+    {
+      "name": "Daegu",
+      "type": "metropolitan city",
+      "capital": null
+    },
+    {
+      "name": "Daejeon",
+      "type": "metropolitan city",
+      "capital": null
+    },
+    {
+      "name": "Gangwon",
+      "type": "special self-governing province",
+      "capital": null
+    },
+    {
+      "name": "Gwangju",
+      "type": "metropolitan city",
+      "capital": null
+    },
+    {
+      "name": "Gyeonggi",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Incheon",
+      "type": "metropolitan city",
+      "capital": null
+    },
+    {
+      "name": "Jeju",
+      "type": "special self-governing province",
+      "capital": null
+    },
+    {
+      "name": "North Chungcheong",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "North Gyeongsang",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "North Jeolla",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Sejong City",
+      "type": "special self-governing city",
+      "capital": null
+    },
+    {
+      "name": "Seoul",
+      "type": "special city",
+      "capital": null
+    },
+    {
+      "name": "South Chungcheong",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "South Gyeongsang",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "South Jeolla",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Ulsan",
+      "type": "metropolitan city",
+      "capital": null
+    }
+  ]
+}

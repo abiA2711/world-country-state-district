@@ -1,0 +1,482 @@
+{
+  "isoCode": "EE",
+  "iso3Code": "EST",
+  "name": "Estonia",
+  "officialName": "Estonia",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Alutaguse",
+      "type": "rural municipality",
+      "capital": null
+    },
+    {
+      "name": "Anija",
+      "type": "rural municipality",
+      "capital": null
+    },
+    {
+      "name": "Antsla",
+      "type": "rural municipality",
+      "capital": null
+    },
+    {
+      "name": "Elva",
+      "type": "rural municipality",
+      "capital": null
+    },
+    {
+      "name": "Häädemeeste",
+      "type": "rural municipality",
+      "capital": null
+    },
+    {
+      "name": "Haapsalu",
+      "type": "urban municipality",
+      "capital": null
+    },
+    {
+      "name": "Haljala",
+      "type": "rural municipality",
+      "capital": null
+    },
+    {
+      "name": "Harju",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Harku",
+      "type": "rural municipality",
+      "capital": null
+    },
+    {
+      "name": "Hiiu",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Hiiumaa",
+      "type": "rural municipality",
+      "capital": null
+    },
+    {
+      "name": "Ida-Viru",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Järva (County)",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Järva (Rural municipality)",
+      "type": "rural municipality",
+      "capital": null
+    },
+    {
+      "name": "Joelähtme",
+      "type": "rural municipality",
+      "capital": null
+    },
+    {
+      "name": "Jõgeva (County)",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Jõgeva (Rural municipality)",
+      "type": "rural municipality",
+      "capital": null
+    },
+    {
+      "name": "Jõhvi",
+      "type": "rural municipality",
+      "capital": null
+    },
+    {
+      "name": "Kadrina",
+      "type": "rural municipality",
+      "capital": null
+    },
+    {
+      "name": "Kambja",
+      "type": "rural municipality",
+      "capital": null
+    },
+    {
+      "name": "Kanepi",
+      "type": "rural municipality",
+      "capital": null
+    },
+    {
+      "name": "Kastre",
+      "type": "rural municipality",
+      "capital": null
+    },
+    {
+      "name": "Kehtna",
+      "type": "rural municipality",
+      "capital": null
+    },
+    {
+      "name": "Keila",
+      "type": "urban municipality",
+      "capital": null
+    },
+    {
+      "name": "Kihnu",
+      "type": "rural municipality",
+      "capital": null
+    },
+    {
+      "name": "Kiili",
+      "type": "rural municipality",
+      "capital": null
+    },
+    {
+      "name": "Kohila",
+      "type": "rural municipality",
+      "capital": null
+    },
+    {
+      "name": "Kohtla-Järve",
+      "type": "urban municipality",
+      "capital": null
+    },
+    {
+      "name": "Kose",
+      "type": "rural municipality",
+      "capital": null
+    },
+    {
+      "name": "Kuusalu",
+      "type": "rural municipality",
+      "capital": null
+    },
+    {
+      "name": "Lääne",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Lääne-Harju",
+      "type": "rural municipality",
+      "capital": null
+    },
+    {
+      "name": "Lääne-Nigula",
+      "type": "rural municipality",
+      "capital": null
+    },
+    {
+      "name": "Lääne-Viru",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Lääneranna",
+      "type": "rural municipality",
+      "capital": null
+    },
+    {
+      "name": "Loksa",
+      "type": "urban municipality",
+      "capital": null
+    },
+    {
+      "name": "Lüganuse",
+      "type": "rural municipality",
+      "capital": null
+    },
+    {
+      "name": "Luunja",
+      "type": "rural municipality",
+      "capital": null
+    },
+    {
+      "name": "Maardu",
+      "type": "urban municipality",
+      "capital": null
+    },
+    {
+      "name": "Märjamaa",
+      "type": "rural municipality",
+      "capital": null
+    },
+    {
+      "name": "Muhu",
+      "type": "rural municipality",
+      "capital": null
+    },
+    {
+      "name": "Mulgi",
+      "type": "rural municipality",
+      "capital": null
+    },
+    {
+      "name": "Mustvee",
+      "type": "rural municipality",
+      "capital": null
+    },
+    {
+      "name": "Narva",
+      "type": "urban municipality",
+      "capital": null
+    },
+    {
+      "name": "Narva-Jõesuu",
+      "type": "urban municipality",
+      "capital": null
+    },
+    {
+      "name": "Noo",
+      "type": "rural municipality",
+      "capital": null
+    },
+    {
+      "name": "Otepää",
+      "type": "rural municipality",
+      "capital": null
+    },
+    {
+      "name": "Paide",
+      "type": "urban municipality",
+      "capital": null
+    },
+    {
+      "name": "Pärnu (County)",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Pärnu (Urban municipality)",
+      "type": "urban municipality",
+      "capital": null
+    },
+    {
+      "name": "Peipsiääre",
+      "type": "rural municipality",
+      "capital": null
+    },
+    {
+      "name": "Põhja-Pärnu",
+      "type": "rural municipality",
+      "capital": null
+    },
+    {
+      "name": "Põhja-Sakala",
+      "type": "rural municipality",
+      "capital": null
+    },
+    {
+      "name": "Poltsamaa",
+      "type": "rural municipality",
+      "capital": null
+    },
+    {
+      "name": "Põlva (Rural municipality)",
+      "type": "rural municipality",
+      "capital": null
+    },
+    {
+      "name": "Põlva (County)",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Raasiku",
+      "type": "rural municipality",
+      "capital": null
+    },
+    {
+      "name": "Rae",
+      "type": "rural municipality",
+      "capital": null
+    },
+    {
+      "name": "Rakvere (Urban municipality)",
+      "type": "urban municipality",
+      "capital": null
+    },
+    {
+      "name": "Rakvere (Rural municipality)",
+      "type": "rural municipality",
+      "capital": null
+    },
+    {
+      "name": "Räpina",
+      "type": "rural municipality",
+      "capital": null
+    },
+    {
+      "name": "Rapla (Rural municipality)",
+      "type": "rural municipality",
+      "capital": null
+    },
+    {
+      "name": "Rapla (County)",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Rõuge",
+      "type": "rural municipality",
+      "capital": null
+    },
+    {
+      "name": "Ruhnu",
+      "type": "rural municipality",
+      "capital": null
+    },
+    {
+      "name": "Saarde",
+      "type": "rural municipality",
+      "capital": null
+    },
+    {
+      "name": "Saare",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Saaremaa",
+      "type": "rural municipality",
+      "capital": null
+    },
+    {
+      "name": "Saku",
+      "type": "rural municipality",
+      "capital": null
+    },
+    {
+      "name": "Saue",
+      "type": "rural municipality",
+      "capital": null
+    },
+    {
+      "name": "Setomaa",
+      "type": "rural municipality",
+      "capital": null
+    },
+    {
+      "name": "Sillamäe",
+      "type": "urban municipality",
+      "capital": null
+    },
+    {
+      "name": "Tallinn",
+      "type": "urban municipality",
+      "capital": null
+    },
+    {
+      "name": "Tapa",
+      "type": "rural municipality",
+      "capital": null
+    },
+    {
+      "name": "Tartu (Urban municipality)",
+      "type": "urban municipality",
+      "capital": null
+    },
+    {
+      "name": "Tartu (County)",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Tartu (Rural municipality)",
+      "type": "rural municipality",
+      "capital": null
+    },
+    {
+      "name": "Toila",
+      "type": "rural municipality",
+      "capital": null
+    },
+    {
+      "name": "Tori",
+      "type": "rural municipality",
+      "capital": null
+    },
+    {
+      "name": "Tõrva",
+      "type": "rural municipality",
+      "capital": null
+    },
+    {
+      "name": "Türi",
+      "type": "rural municipality",
+      "capital": null
+    },
+    {
+      "name": "Väike-Maarja",
+      "type": "rural municipality",
+      "capital": null
+    },
+    {
+      "name": "Valga (Rural municipality)",
+      "type": "rural municipality",
+      "capital": null
+    },
+    {
+      "name": "Valga (County)",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Viimsi",
+      "type": "rural municipality",
+      "capital": null
+    },
+    {
+      "name": "Viljandi (Urban municipality)",
+      "type": "urban municipality",
+      "capital": null
+    },
+    {
+      "name": "Viljandi (County)",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Viljandi (Rural municipality)",
+      "type": "rural municipality",
+      "capital": null
+    },
+    {
+      "name": "Vinni",
+      "type": "rural municipality",
+      "capital": null
+    },
+    {
+      "name": "Viru-Nigula",
+      "type": "rural municipality",
+      "capital": null
+    },
+    {
+      "name": "Vormsi",
+      "type": "rural municipality",
+      "capital": null
+    },
+    {
+      "name": "Võru (Rural municipality)",
+      "type": "rural municipality",
+      "capital": null
+    },
+    {
+      "name": "Võru (County)",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Võru (Urban municipality)",
+      "type": "urban municipality",
+      "capital": null
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "isoCode": "CL",
+  "iso3Code": "CHL",
+  "name": "Chile",
+  "officialName": "Chile",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Aisén del General Carlos Ibañez del Campo",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Antofagasta",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Arica y Parinacota",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Atacama",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Biobío",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Coquimbo",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "La Araucanía",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Libertador General Bernardo O'Higgins",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Los Lagos",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Los Ríos",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Magallanes y de la Antártica Chilena",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Maule",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Ñuble",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Región Metropolitana de Santiago",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Tarapacá",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Valparaíso",
+      "type": "region",
+      "capital": null
+    }
+  ]
+}

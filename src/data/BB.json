@@ -1,0 +1,67 @@
+{
+  "isoCode": "BB",
+  "iso3Code": "BRB",
+  "name": "Barbados",
+  "officialName": "Barbados",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Christ Church",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "Saint Andrew",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "Saint George",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "Saint James",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "Saint John",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "Saint Joseph",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "Saint Lucy",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "Saint Michael",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "Saint Peter",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "Saint Philip",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "Saint Thomas",
+      "type": "parish",
+      "capital": null
+    }
+  ]
+}

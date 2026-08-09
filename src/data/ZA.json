@@ -1,0 +1,57 @@
+{
+  "isoCode": "ZA",
+  "iso3Code": "ZAF",
+  "name": "South Africa",
+  "officialName": "South Africa",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Eastern Cape",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Free State",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Gauteng",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "KwaZulu-Natal",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Limpopo",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Mpumalanga",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "North West",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Northern Cape",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Western Cape",
+      "type": "province",
+      "capital": null
+    }
+  ]
+}

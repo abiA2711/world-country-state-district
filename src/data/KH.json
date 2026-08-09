@@ -1,0 +1,137 @@
+{
+  "isoCode": "KH",
+  "iso3Code": "KHM",
+  "name": "Cambodia",
+  "officialName": "Cambodia",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Banteay Meanchey",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Battambang",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Kampong Cham",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Kampong Chhnang",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Kampong Speu",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Kampong Thom",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Kampot",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Kandal",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Kep",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Koh Kong",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Kratie",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Mondulkiri",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Oddar Meanchey",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Pailin",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Phnom Penh",
+      "type": "autonomous municipality",
+      "capital": null
+    },
+    {
+      "name": "Preah Vihear",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Prey Veng",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Pursat",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Ratanakiri",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Siem Reap",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Sihanoukville",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Stung Treng",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Svay Rieng",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Takeo",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Tboung Khmum",
+      "type": "province",
+      "capital": null
+    }
+  ]
+}

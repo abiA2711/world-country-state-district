@@ -1,0 +1,131 @@
+{
+  "isoCode": "BD",
+  "iso3Code": "BGD",
+  "name": "Bangladesh",
+  "officialName": "People's Republic of Bangladesh",
+  "adminLevels": ["division", "district"],
+  "source": "https://www.bangladesh.gov.bd",
+  "subdivisions": [
+    {
+      "isoCode": "BD-A",
+      "name": "Barisal Division",
+      "type": "division",
+      "children": [
+        { "name": "Barguna", "type": "district" },
+        { "name": "Barisal", "type": "district" },
+        { "name": "Bhola", "type": "district" },
+        { "name": "Jhalokati", "type": "district" },
+        { "name": "Patuakhali", "type": "district" },
+        { "name": "Pirojpur", "type": "district" }
+      ]
+    },
+    {
+      "isoCode": "BD-B",
+      "name": "Chittagong Division",
+      "type": "division",
+      "children": [
+        { "name": "Bandarban", "type": "district" },
+        { "name": "Brahmanbaria", "type": "district" },
+        { "name": "Chandpur", "type": "district" },
+        { "name": "Chittagong", "type": "district" },
+        { "name": "Comilla", "type": "district" },
+        { "name": "Cox's Bazar", "type": "district" },
+        { "name": "Feni", "type": "district" },
+        { "name": "Khagrachari", "type": "district" },
+        { "name": "Lakshmipur", "type": "district" },
+        { "name": "Noakhali", "type": "district" },
+        { "name": "Rangamati", "type": "district" }
+      ]
+    },
+    {
+      "isoCode": "BD-C",
+      "name": "Dhaka Division",
+      "type": "division",
+      "children": [
+        { "name": "Dhaka", "type": "district" },
+        { "name": "Faridpur", "type": "district" },
+        { "name": "Gazipur", "type": "district" },
+        { "name": "Gopalganj", "type": "district" },
+        { "name": "Kishoreganj", "type": "district" },
+        { "name": "Madaripur", "type": "district" },
+        { "name": "Manikganj", "type": "district" },
+        { "name": "Munshiganj", "type": "district" },
+        { "name": "Narayanganj", "type": "district" },
+        { "name": "Narsingdi", "type": "district" },
+        { "name": "Rajbari", "type": "district" },
+        { "name": "Shariatpur", "type": "district" },
+        { "name": "Tangail", "type": "district" }
+      ]
+    },
+    {
+      "isoCode": "BD-D",
+      "name": "Khulna Division",
+      "type": "division",
+      "children": [
+        { "name": "Bagerhat", "type": "district" },
+        { "name": "Chuadanga", "type": "district" },
+        { "name": "Jessore", "type": "district" },
+        { "name": "Jhenaidah", "type": "district" },
+        { "name": "Khulna", "type": "district" },
+        { "name": "Kushtia", "type": "district" },
+        { "name": "Magura", "type": "district" },
+        { "name": "Meherpur", "type": "district" },
+        { "name": "Narail", "type": "district" },
+        { "name": "Satkhira", "type": "district" }
+      ]
+    },
+    {
+      "isoCode": "BD-H",
+      "name": "Mymensingh Division",
+      "type": "division",
+      "children": [
+        { "name": "Jamalpur", "type": "district" },
+        { "name": "Mymensingh", "type": "district" },
+        { "name": "Netrokona", "type": "district" },
+        { "name": "Sherpur", "type": "district" }
+      ]
+    },
+    {
+      "isoCode": "BD-E",
+      "name": "Rajshahi Division",
+      "type": "division",
+      "children": [
+        { "name": "Bogra", "type": "district" },
+        { "name": "Chapainawabganj", "type": "district" },
+        { "name": "Joypurhat", "type": "district" },
+        { "name": "Naogaon", "type": "district" },
+        { "name": "Natore", "type": "district" },
+        { "name": "Nawabganj", "type": "district" },
+        { "name": "Pabna", "type": "district" },
+        { "name": "Rajshahi", "type": "district" },
+        { "name": "Sirajganj", "type": "district" }
+      ]
+    },
+    {
+      "isoCode": "BD-F",
+      "name": "Rangpur Division",
+      "type": "division",
+      "children": [
+        { "name": "Dinajpur", "type": "district" },
+        { "name": "Gaibandha", "type": "district" },
+        { "name": "Kurigram", "type": "district" },
+        { "name": "Lalmonirhat", "type": "district" },
+        { "name": "Nilphamari", "type": "district" },
+        { "name": "Panchagarh", "type": "district" },
+        { "name": "Rangpur", "type": "district" },
+        { "name": "Thakurgaon", "type": "district" }
+      ]
+    },
+    {
+      "isoCode": "BD-G",
+      "name": "Sylhet Division",
+      "type": "division",
+      "children": [
+        { "name": "Habiganj", "type": "district" },
+        { "name": "Moulvibazar", "type": "district" },
+        { "name": "Sunamganj", "type": "district" },
+        { "name": "Sylhet", "type": "district" }
+      ]
+    }
+  ]
+}

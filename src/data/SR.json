@@ -1,0 +1,62 @@
+{
+  "isoCode": "SR",
+  "iso3Code": "SUR",
+  "name": "Suriname",
+  "officialName": "Suriname",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Brokopondo",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Commewijne",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Coronie",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Marowijne",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Nickerie",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Para",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Paramaribo",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Saramacca",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Sipaliwini",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Wanica",
+      "type": "district",
+      "capital": null
+    }
+  ]
+}

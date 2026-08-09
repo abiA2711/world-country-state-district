@@ -1,0 +1,112 @@
+{
+  "isoCode": "KZ",
+  "iso3Code": "KAZ",
+  "name": "Kazakhstan",
+  "officialName": "Kazakhstan",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Abai",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Akmola",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Aktobe",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Almaty (Region)",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Almaty (City)",
+      "type": "city",
+      "capital": null
+    },
+    {
+      "name": "Astana",
+      "type": "city",
+      "capital": null
+    },
+    {
+      "name": "Atyrau",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "East Kazakhstan",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Jambyl",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Jetisu",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Karaganda",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Kostanay",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Kyzylorda",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Mangystau",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "North Kazakhstan",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Pavlodar",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Shymkent",
+      "type": "city",
+      "capital": null
+    },
+    {
+      "name": "Turkistan",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Ulytau",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "West Kazakhstan",
+      "type": "region",
+      "capital": null
+    }
+  ]
+}

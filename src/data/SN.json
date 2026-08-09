@@ -1,0 +1,82 @@
+{
+  "isoCode": "SN",
+  "iso3Code": "SEN",
+  "name": "Senegal",
+  "officialName": "Senegal",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Dakar",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Diourbel Region",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Fatick",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Kaffrine",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Kaolack",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Kédougou",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Kolda",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Louga",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Matam",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Saint-Louis",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Sédhiou",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Tambacounda Region",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Thiès Region",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Ziguinchor",
+      "type": "region",
+      "capital": null
+    }
+  ]
+}

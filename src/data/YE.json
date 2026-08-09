@@ -1,0 +1,122 @@
+{
+  "isoCode": "YE",
+  "iso3Code": "YEM",
+  "name": "Yemen",
+  "officialName": "Yemen",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Abyan",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Ad Dali'",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Adan",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Al Bayda'",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Al Hudaydah",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Al Jawf",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Al Mahrah",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Al Mahwit",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Amanat Al Asimah",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Amran",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Dhamar",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Hadhramaut",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Hajjah",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Ibb",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Lahij",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Ma'rib",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Raymah",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Saada",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Sana'a",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Shabwah",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Socotra",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Ta'izz",
+      "type": "governorate",
+      "capital": null
+    }
+  ]
+}

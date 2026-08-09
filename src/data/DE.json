@@ -1,0 +1,92 @@
+{
+  "isoCode": "DE",
+  "iso3Code": "DEU",
+  "name": "Germany",
+  "officialName": "Germany",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Baden-Württemberg",
+      "type": "land",
+      "capital": null
+    },
+    {
+      "name": "Bavaria",
+      "type": "land",
+      "capital": null
+    },
+    {
+      "name": "Berlin",
+      "type": "land",
+      "capital": null
+    },
+    {
+      "name": "Brandenburg",
+      "type": "land",
+      "capital": null
+    },
+    {
+      "name": "Bremen",
+      "type": "land",
+      "capital": null
+    },
+    {
+      "name": "Hamburg",
+      "type": "land",
+      "capital": null
+    },
+    {
+      "name": "Hessen",
+      "type": "land",
+      "capital": null
+    },
+    {
+      "name": "Lower Saxony",
+      "type": "land",
+      "capital": null
+    },
+    {
+      "name": "Mecklenburg-Vorpommern",
+      "type": "land",
+      "capital": null
+    },
+    {
+      "name": "North Rhine-Westphalia",
+      "type": "land",
+      "capital": null
+    },
+    {
+      "name": "Rhineland-Palatinate",
+      "type": "land",
+      "capital": null
+    },
+    {
+      "name": "Saarland",
+      "type": "land",
+      "capital": null
+    },
+    {
+      "name": "Saxony",
+      "type": "land",
+      "capital": null
+    },
+    {
+      "name": "Saxony-Anhalt",
+      "type": "land",
+      "capital": null
+    },
+    {
+      "name": "Schleswig-Holstein",
+      "type": "land",
+      "capital": null
+    },
+    {
+      "name": "Thuringia",
+      "type": "land",
+      "capital": null
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "isoCode": "EG",
+  "iso3Code": "EGY",
+  "name": "Egypt",
+  "officialName": "Egypt",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Alexandria",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Aswan",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Asyut",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Beheira",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Beni Suef",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Cairo",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Dakahlia",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Damietta",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Faiyum",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Gharbia",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Giza",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Ismailia",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Kafr El-Sheikh",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Luxor",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Matrouh",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Minya",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Monufia",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "New Valley",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "North Sinai",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Port Said",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Qalyubia",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Qena",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Red Sea",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Sharqia",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Sohag",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "South Sinai",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Suez",
+      "type": "governorate",
+      "capital": null
+    }
+  ]
+}

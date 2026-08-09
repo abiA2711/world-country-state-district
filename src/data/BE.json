@@ -1,0 +1,77 @@
+{
+  "isoCode": "BE",
+  "iso3Code": "BEL",
+  "name": "Belgium",
+  "officialName": "Belgium",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Antwerp",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Brussels-Capital ",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "East Flanders",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Flanders",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Flemish Brabant",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Hainaut",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Liège",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Limburg",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Luxembourg",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Namur",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Wallonia",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Walloon Brabant",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "West Flanders",
+      "type": "province",
+      "capital": null
+    }
+  ]
+}

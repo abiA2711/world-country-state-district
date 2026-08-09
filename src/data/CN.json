@@ -1,0 +1,182 @@
+{
+  "isoCode": "CN",
+  "iso3Code": "CHN",
+  "name": "China",
+  "officialName": "China",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Anhui",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Beijing",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Chongqing",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Fujian",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Gansu",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Guangdong",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Guangxi",
+      "type": "autonomous region",
+      "capital": null
+    },
+    {
+      "name": "Guizhou",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Hainan",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Hebei",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Heilongjiang",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Henan",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Hong Kong SAR",
+      "type": "special administrative region",
+      "capital": null
+    },
+    {
+      "name": "Hubei",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Hunan",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Inner Mongolia",
+      "type": "autonomous region",
+      "capital": null
+    },
+    {
+      "name": "Jiangsu",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Jiangxi",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Jilin",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Liaoning",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Macau SAR",
+      "type": "special administrative region",
+      "capital": null
+    },
+    {
+      "name": "Ningxia",
+      "type": "autonomous region",
+      "capital": null
+    },
+    {
+      "name": "Qinghai",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Shaanxi",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Shandong",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Shanghai",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Shanxi",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Sichuan",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Taiwan",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Tianjin",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Tibet",
+      "type": "autonomous region",
+      "capital": null
+    },
+    {
+      "name": "Xinjiang",
+      "type": "autonomous region",
+      "capital": null
+    },
+    {
+      "name": "Yunnan",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Zhejiang",
+      "type": "province",
+      "capital": null
+    }
+  ]
+}

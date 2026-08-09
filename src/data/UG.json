@@ -1,0 +1,707 @@
+{
+  "isoCode": "UG",
+  "iso3Code": "UGA",
+  "name": "Uganda",
+  "officialName": "Uganda",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Abim",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Adjumani",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Agago",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Alebtong",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Amolatar",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Amudat",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Amuria",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Amuru",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Apac",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Arua",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Budaka",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Bududa",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Bugiri",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Bugweri",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Buhweju",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Buikwe",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Bukedea",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Bukomansimbi",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Bukwo",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Bulambuli",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Buliisa",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Bundibugyo",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Bunyangabu",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Bushenyi",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Busia",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Butaleja",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Butambala",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Butebo",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Buvuma",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Buyende",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Central",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Dokolo",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Eastern",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Gomba",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Gulu",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Hoima",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Ibanda",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Iganga",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Isingiro",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Jinja",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Kaabong",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Kabale",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Kabarole",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Kaberamaido",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Kagadi",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Kakumiro",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Kalaki",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Kalangala",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Kaliro",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Kalungu",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Kampala",
+      "type": "city",
+      "capital": null
+    },
+    {
+      "name": "Kamuli",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Kamwenge",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Kanungu",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Kapchorwa",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Kapelebyong",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Karenga",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Kasanda",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Kasese",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Katakwi",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Kayunga",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Kazo",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Kibaale",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Kiboga",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Kibuku",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Kikuube",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Kiruhura",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Kiryandongo",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Kisoro",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Kitagwenda",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Kitgum",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Koboko",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Kole",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Kotido",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Kumi",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Kwania",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Kween",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Kyankwanzi",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Kyegegwa",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Kyenjojo",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Kyotera",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Lamwo",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Lira",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Luuka",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Luwero",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Lwengo",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Lyantonde",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Madi-Okollo",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Manafwa",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Maracha",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Masaka",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Masindi",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Mayuge",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Mbale",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Mbarara",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Mitooma",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Mityana",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Moroto",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Moyo",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Mpigi",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Mubende",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Mukono",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Nabilatuk",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Nakapiripirit",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Nakaseke",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Nakasongola",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Namayingo",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Namisindwa",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Namutumba",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Napak",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Nebbi",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Ngora",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Northern",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Ntoroko",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Ntungamo",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Nwoya",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Obongi",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Omoro",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Otuke",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Oyam",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Pader",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Pakwach",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Pallisa",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Rakai",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Rubanda",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Rubirizi",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Rukiga",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Rukungiri",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Rwampara",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Sembabule",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Serere",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Sheema",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Sironko",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Soroti",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Tororo",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Wakiso",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Western",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Yumbe",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Zombo",
+      "type": "district",
+      "capital": null
+    }
+  ]
+}

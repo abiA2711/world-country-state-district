@@ -1,0 +1,197 @@
+{
+  "isoCode": "MD",
+  "iso3Code": "MDA",
+  "name": "Moldova",
+  "officialName": "Moldova",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Anenii Noi",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Bălți",
+      "type": "city",
+      "capital": null
+    },
+    {
+      "name": "Basarabeasca",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Bender",
+      "type": "city",
+      "capital": null
+    },
+    {
+      "name": "Briceni",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Cahul",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Călărași",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Cantemir",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Căușeni",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Chișinău",
+      "type": "city",
+      "capital": null
+    },
+    {
+      "name": "Cimișlia",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Criuleni",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Dondușeni",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Drochia",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Dubăsari",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Edineț",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Fălești",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Florești",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Gagauzia",
+      "type": "autonomous territorial unit",
+      "capital": null
+    },
+    {
+      "name": "Glodeni",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Hîncești",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Ialoveni",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Leova",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Nisporeni",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Ocnița",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Orhei",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Rezina",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Rîșcani",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Sîngerei",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Șoldănești",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Soroca",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Ștefan Vodă",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Strășeni",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Taraclia",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Telenești",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Transnistria",
+      "type": "territorial unit",
+      "capital": null
+    },
+    {
+      "name": "Ungheni",
+      "type": "district",
+      "capital": null
+    }
+  ]
+}

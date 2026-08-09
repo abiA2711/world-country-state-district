@@ -1,0 +1,402 @@
+{
+  "isoCode": "PR",
+  "iso3Code": "PRI",
+  "name": "Puerto Rico",
+  "officialName": "Puerto Rico",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Adjuntas",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Aguada",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Aguadilla",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Aguas Buenas",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Aibonito",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Añasco",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Arecibo",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Arroyo",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Barceloneta",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Barranquitas",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Bayamon",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Cabo Rojo",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Caguas",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Camuy",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Canóvanas",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Carolina",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Cataño",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Cayey",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Ceiba",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Ciales",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Cidra",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Coamo",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Comerío",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Corozal",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Culebra",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Dorado",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Fajardo",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Florida",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Guánica",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Guayama",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Guayanilla",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Guaynabo",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Gurabo",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Hatillo",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Hormigueros",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Humacao",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Isabela",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Jayuya",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Juana Díaz",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Juncos",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Lajas",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Lares",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Las Marías",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Las Piedras",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Loíza",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Luquillo",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Manatí",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Maricao",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Maunabo",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Mayagüez",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Moca",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Morovis",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Naguabo",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Naranjito",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Orocovis",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Patillas",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Peñuelas",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Ponce",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Quebradillas",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Rincón",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Río Grande",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Sabana Grande",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Salinas",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "San Germán",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "San Juan",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "San Lorenzo",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "San Sebastián",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Santa Isabel",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Toa Alta",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Toa Baja",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Trujillo Alto",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Utuado",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Vega Alta",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Vega Baja",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Vieques",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Villalba",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Yabucoa",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Yauco",
+      "type": "municipality",
+      "capital": null
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "isoCode": "NI",
+  "iso3Code": "NIC",
+  "name": "Nicaragua",
+  "officialName": "Nicaragua",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Boaco",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Carazo",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Chinandega",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Chontales",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Estelí",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Granada",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Jinotega",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "León",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Madriz",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Managua",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Masaya",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Matagalpa",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "North Caribbean Coast",
+      "type": "autonomous region",
+      "capital": null
+    },
+    {
+      "name": "Nueva Segovia",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Río San Juan",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Rivas",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "South Caribbean Coast",
+      "type": "autonomous region",
+      "capital": null
+    }
+  ]
+}

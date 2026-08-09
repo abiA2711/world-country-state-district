@@ -1,0 +1,82 @@
+{
+  "isoCode": "SV",
+  "iso3Code": "SLV",
+  "name": "El Salvador",
+  "officialName": "El Salvador",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Ahuachapán",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Cabañas",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Chalatenango",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Cuscatlán",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "La Libertad",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "La Paz",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "La Unión ",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Morazán",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "San Miguel",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "San Salvador",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "San Vicente",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Santa Ana",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Sonsonate",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Usulután",
+      "type": "department",
+      "capital": null
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "isoCode": "BA",
+  "iso3Code": "BIH",
+  "name": "Bosnia and Herzegovina",
+  "officialName": "Bosnia and Herzegovina",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Brčko",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Federation of Bosnia and Herzegovina",
+      "type": "entity",
+      "capital": null
+    },
+    {
+      "name": "Republika Srpska",
+      "type": "entity",
+      "capital": null
+    }
+  ]
+}

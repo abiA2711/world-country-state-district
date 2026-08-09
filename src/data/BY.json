@@ -1,0 +1,47 @@
+{
+  "isoCode": "BY",
+  "iso3Code": "BLR",
+  "name": "Belarus",
+  "officialName": "Belarus",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Brest",
+      "type": "oblast",
+      "capital": null
+    },
+    {
+      "name": "Gomel",
+      "type": "oblast",
+      "capital": null
+    },
+    {
+      "name": "Grodno",
+      "type": "oblast",
+      "capital": null
+    },
+    {
+      "name": "Minsk (Oblast)",
+      "type": "oblast",
+      "capital": null
+    },
+    {
+      "name": "Minsk (City)",
+      "type": "city",
+      "capital": null
+    },
+    {
+      "name": "Mogilev",
+      "type": "oblast",
+      "capital": null
+    },
+    {
+      "name": "Vitebsk",
+      "type": "oblast",
+      "capital": null
+    }
+  ]
+}

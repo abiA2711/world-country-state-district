@@ -1,0 +1,167 @@
+{
+  "isoCode": "MW",
+  "iso3Code": "MWI",
+  "name": "Malawi",
+  "officialName": "Malawi",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Balaka",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Blantyre",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Central",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Chikwawa",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Chiradzulu",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Chitipa",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Dedza",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Dowa",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Karonga",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Kasungu",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Likoma",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Lilongwe",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Machinga",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Mangochi",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Mchinji",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Mulanje",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Mwanza",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Mzimba",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Neno",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Nkhata Bay",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Nkhotakota",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Northern",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Nsanje",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Ntcheu",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Ntchisi",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Phalombe",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Rumphi",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Salima",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Southern",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Thyolo",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Zomba",
+      "type": "district",
+      "capital": null
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "isoCode": "CA",
+  "iso3Code": "CAN",
+  "name": "Canada",
+  "officialName": "Canada",
+  "adminLevels": ["province"],
+  "source": "https://www.canada.ca",
+  "subdivisions": [
+    { "isoCode": "CA-AB", "name": "Alberta", "type": "province", "capital": "Edmonton" },
+    { "isoCode": "CA-BC", "name": "British Columbia", "type": "province", "capital": "Victoria" },
+    { "isoCode": "CA-MB", "name": "Manitoba", "type": "province", "capital": "Winnipeg" },
+    { "isoCode": "CA-NB", "name": "New Brunswick", "type": "province", "capital": "Fredericton" },
+    { "isoCode": "CA-NL", "name": "Newfoundland and Labrador", "type": "province", "capital": "St. John's" },
+    { "isoCode": "CA-NS", "name": "Nova Scotia", "type": "province", "capital": "Halifax" },
+    { "isoCode": "CA-ON", "name": "Ontario", "type": "province", "capital": "Toronto" },
+    { "isoCode": "CA-PE", "name": "Prince Edward Island", "type": "province", "capital": "Charlottetown" },
+    { "isoCode": "CA-QC", "name": "Quebec", "type": "province", "capital": "Quebec City" },
+    { "isoCode": "CA-SK", "name": "Saskatchewan", "type": "province", "capital": "Regina" },
+    { "isoCode": "CA-NT", "name": "Northwest Territories", "type": "territory", "capital": "Yellowknife" },
+    { "isoCode": "CA-NU", "name": "Nunavut", "type": "territory", "capital": "Iqaluit" },
+    { "isoCode": "CA-YT", "name": "Yukon", "type": "territory", "capital": "Whitehorse" }
+  ]
+}

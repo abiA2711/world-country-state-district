@@ -1,0 +1,72 @@
+{
+  "isoCode": "LU",
+  "iso3Code": "LUX",
+  "name": "Luxembourg",
+  "officialName": "Luxembourg",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Capellen",
+      "type": "canton",
+      "capital": null
+    },
+    {
+      "name": "Clervaux",
+      "type": "canton",
+      "capital": null
+    },
+    {
+      "name": "Diekirch",
+      "type": "canton",
+      "capital": null
+    },
+    {
+      "name": "Echternach",
+      "type": "canton",
+      "capital": null
+    },
+    {
+      "name": "Esch-sur-Alzette",
+      "type": "canton",
+      "capital": null
+    },
+    {
+      "name": "Grevenmacher",
+      "type": "canton",
+      "capital": null
+    },
+    {
+      "name": "Luxembourg ",
+      "type": "canton",
+      "capital": null
+    },
+    {
+      "name": "Mersch",
+      "type": "canton",
+      "capital": null
+    },
+    {
+      "name": "Redange",
+      "type": "canton",
+      "capital": null
+    },
+    {
+      "name": "Remich",
+      "type": "canton",
+      "capital": null
+    },
+    {
+      "name": "Vianden",
+      "type": "canton",
+      "capital": null
+    },
+    {
+      "name": "Wiltz",
+      "type": "canton",
+      "capital": null
+    }
+  ]
+}

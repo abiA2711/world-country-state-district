@@ -1,0 +1,32 @@
+{
+  "isoCode": "BH",
+  "iso3Code": "BHR",
+  "name": "Bahrain",
+  "officialName": "Bahrain",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Capital",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Muharraq",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Northern",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Southern",
+      "type": "governorate",
+      "capital": null
+    }
+  ]
+}

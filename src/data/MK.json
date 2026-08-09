@@ -1,0 +1,412 @@
+{
+  "isoCode": "MK",
+  "iso3Code": "MKD",
+  "name": "North Macedonia",
+  "officialName": "North Macedonia",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Aerodrom",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Aračinovo",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Berovo",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Bitola",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Bogdanci",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Bogovinje",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Bosilovo",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Brvenica",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Butel",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Čair",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Čaška",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Centar",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Centar Župa",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Češinovo-Obleševo",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Čučer-Sandevo",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Debar",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Debarca",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Delčevo",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Demir Hisar",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Demir Kapija",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Dojran",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Dolneni",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Gazi Baba",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Gevgelija",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Gjorče Petrov",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Gostivar",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Gradsko",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Ilinden",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Jegunovce",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Karbinci",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Karpoš",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Kavadarci",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Kičevo",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Kisela Voda",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Kočani",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Konče",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Kratovo",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Kriva Palanka",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Krivogaštani",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Kruševo",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Kumanovo",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Lipkovo",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Lozovo",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Makedonska Kamenica",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Makedonski Brod",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Mavrovo and Rostuša",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Mogila",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Negotino",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Novaci",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Novo Selo",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Ohrid",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Pehčevo",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Petrovec",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Plasnica",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Prilep",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Probištip",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Radoviš",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Rankovce",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Resen",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Rosoman",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Saraj",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Sopište",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Staro Nagoričane",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Štip",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Struga",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Strumica",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Studeničani",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Šuto Orizari",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Sveti Nikole",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Tearce",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Tetovo",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Valandovo",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Vasilevo",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Veles",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Vevčani",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Vinica",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Vrapčište",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Zelenikovo",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Želino",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Zrnovci",
+      "type": "municipality",
+      "capital": null
+    }
+  ]
+}

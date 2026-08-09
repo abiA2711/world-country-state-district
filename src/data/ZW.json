@@ -1,0 +1,62 @@
+{
+  "isoCode": "ZW",
+  "iso3Code": "ZWE",
+  "name": "Zimbabwe",
+  "officialName": "Zimbabwe",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Bulawayo",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Harare",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Manicaland",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Mashonaland Central",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Mashonaland East",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Mashonaland West",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Masvingo",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Matabeleland North",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Matabeleland South",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Midlands",
+      "type": "province",
+      "capital": null
+    }
+  ]
+}

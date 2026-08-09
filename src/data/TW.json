@@ -1,0 +1,122 @@
+{
+  "isoCode": "TW",
+  "iso3Code": "TWN",
+  "name": "Taiwan",
+  "officialName": "Taiwan",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Changhua",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Chiayi",
+      "type": "city",
+      "capital": null
+    },
+    {
+      "name": "Chiayi County",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Hsinchu",
+      "type": "city",
+      "capital": null
+    },
+    {
+      "name": "Hsinchu County",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Hualien",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Kaohsiung",
+      "type": "special municipality",
+      "capital": null
+    },
+    {
+      "name": "Keelung",
+      "type": "city",
+      "capital": null
+    },
+    {
+      "name": "Kinmen",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Lienchiang",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Miaoli",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Nantou",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "New Taipei",
+      "type": "special municipality",
+      "capital": null
+    },
+    {
+      "name": "Penghu",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Pingtung",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Taichung",
+      "type": "special municipality",
+      "capital": null
+    },
+    {
+      "name": "Tainan",
+      "type": "special municipality",
+      "capital": null
+    },
+    {
+      "name": "Taipei",
+      "type": "special municipality",
+      "capital": null
+    },
+    {
+      "name": "Taitung",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Taoyuan",
+      "type": "special municipality",
+      "capital": null
+    },
+    {
+      "name": "Yilan",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Yunlin",
+      "type": "county",
+      "capital": null
+    }
+  ]
+}

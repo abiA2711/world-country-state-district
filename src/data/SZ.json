@@ -1,0 +1,32 @@
+{
+  "isoCode": "SZ",
+  "iso3Code": "SWZ",
+  "name": "Eswatini",
+  "officialName": "Eswatini",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Hhohho",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Lubombo",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Manzini",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Shiselweni",
+      "type": "region",
+      "capital": null
+    }
+  ]
+}

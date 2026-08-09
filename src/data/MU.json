@@ -1,0 +1,72 @@
+{
+  "isoCode": "MU",
+  "iso3Code": "MUS",
+  "name": "Mauritius",
+  "officialName": "Mauritius",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Agalega Islands",
+      "type": "dependency",
+      "capital": null
+    },
+    {
+      "name": "Black River",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Flacq",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Grand Port",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Moka",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Pamplemousses",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Plaines Wilhems",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Port Louis",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Rivière du Rempart",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Rodrigues Island",
+      "type": "dependency",
+      "capital": null
+    },
+    {
+      "name": "Saint Brandon Islands",
+      "type": "dependency",
+      "capital": null
+    },
+    {
+      "name": "Savanne",
+      "type": "district",
+      "capital": null
+    }
+  ]
+}

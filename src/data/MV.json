@@ -1,0 +1,117 @@
+{
+  "isoCode": "MV",
+  "iso3Code": "MDV",
+  "name": "Maldives",
+  "officialName": "Maldives",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Addu",
+      "type": "city",
+      "capital": null
+    },
+    {
+      "name": "Alif Alif",
+      "type": "administrative atoll",
+      "capital": null
+    },
+    {
+      "name": "Alif Dhaal",
+      "type": "administrative atoll",
+      "capital": null
+    },
+    {
+      "name": "Baa",
+      "type": "administrative atoll",
+      "capital": null
+    },
+    {
+      "name": "Dhaalu",
+      "type": "administrative atoll",
+      "capital": null
+    },
+    {
+      "name": "Faafu",
+      "type": "administrative atoll",
+      "capital": null
+    },
+    {
+      "name": "Gaafu Alif",
+      "type": "administrative atoll",
+      "capital": null
+    },
+    {
+      "name": "Gaafu Dhaalu",
+      "type": "administrative atoll",
+      "capital": null
+    },
+    {
+      "name": "Gnaviyani",
+      "type": "administrative atoll",
+      "capital": null
+    },
+    {
+      "name": "Haa Alif",
+      "type": "administrative atoll",
+      "capital": null
+    },
+    {
+      "name": "Haa Dhaalu",
+      "type": "administrative atoll",
+      "capital": null
+    },
+    {
+      "name": "Kaafu",
+      "type": "administrative atoll",
+      "capital": null
+    },
+    {
+      "name": "Laamu",
+      "type": "administrative atoll",
+      "capital": null
+    },
+    {
+      "name": "Lhaviyani",
+      "type": "administrative atoll",
+      "capital": null
+    },
+    {
+      "name": "Malé",
+      "type": "administrative atoll",
+      "capital": null
+    },
+    {
+      "name": "Meemu",
+      "type": "administrative atoll",
+      "capital": null
+    },
+    {
+      "name": "Noonu",
+      "type": "administrative atoll",
+      "capital": null
+    },
+    {
+      "name": "Raa",
+      "type": "administrative atoll",
+      "capital": null
+    },
+    {
+      "name": "Shaviyani",
+      "type": "administrative atoll",
+      "capital": null
+    },
+    {
+      "name": "Thaa",
+      "type": "administrative atoll",
+      "capital": null
+    },
+    {
+      "name": "Vaavu",
+      "type": "administrative atoll",
+      "capital": null
+    }
+  ]
+}

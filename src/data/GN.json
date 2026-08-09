@@ -1,0 +1,217 @@
+{
+  "isoCode": "GN",
+  "iso3Code": "GIN",
+  "name": "Guinea",
+  "officialName": "Guinea",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Beyla",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Boffa",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Boké (Administrative region)",
+      "type": "administrative region",
+      "capital": null
+    },
+    {
+      "name": "Boké (Prefecture)",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Conakry",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Coyah",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Dabola",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Dalaba",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Dinguiraye",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Dubréka",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Faranah (Administrative region)",
+      "type": "administrative region",
+      "capital": null
+    },
+    {
+      "name": "Faranah (Prefecture)",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Forécariah",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Fria",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Gaoual",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Guéckédou",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Kankan (Prefecture)",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Kankan (Administrative region)",
+      "type": "administrative region",
+      "capital": null
+    },
+    {
+      "name": "Kérouané",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Kindia (Administrative region)",
+      "type": "administrative region",
+      "capital": null
+    },
+    {
+      "name": "Kindia (Prefecture)",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Kissidougou",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Koubia",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Koundara",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Kouroussa",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Labé (Prefecture)",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Labé (Administrative region)",
+      "type": "administrative region",
+      "capital": null
+    },
+    {
+      "name": "Lélouma",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Lola",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Macenta",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Mali",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Mamou (Administrative region)",
+      "type": "administrative region",
+      "capital": null
+    },
+    {
+      "name": "Mamou (Prefecture)",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Mandiana",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Nzérékoré (Administrative region)",
+      "type": "administrative region",
+      "capital": null
+    },
+    {
+      "name": "Nzérékoré (Prefecture)",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Pita",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Siguiri",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Télimélé",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Tougué",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Yomou",
+      "type": "prefecture",
+      "capital": null
+    }
+  ]
+}

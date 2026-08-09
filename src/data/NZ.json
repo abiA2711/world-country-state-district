@@ -1,0 +1,97 @@
+{
+  "isoCode": "NZ",
+  "iso3Code": "NZL",
+  "name": "New Zealand",
+  "officialName": "New Zealand",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Auckland",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Bay of Plenty",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Canterbury",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Chatham Islands",
+      "type": "special island authority",
+      "capital": null
+    },
+    {
+      "name": "Gisborne",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Hawke's Bay",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Manawatu-Whanganui",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Marlborough",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Nelson",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Northland",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Otago",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Southland",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Taranaki",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Tasman",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Waikato",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Wellington",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "West Coast",
+      "type": "region",
+      "capital": null
+    }
+  ]
+}

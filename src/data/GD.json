@@ -1,0 +1,47 @@
+{
+  "isoCode": "GD",
+  "iso3Code": "GRD",
+  "name": "Grenada",
+  "officialName": "Grenada",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Carriacou",
+      "type": "dependency",
+      "capital": null
+    },
+    {
+      "name": "Saint Andrew",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "Saint David",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "Saint George",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "Saint John",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "Saint Mark",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "Saint Patrick",
+      "type": "parish",
+      "capital": null
+    }
+  ]
+}

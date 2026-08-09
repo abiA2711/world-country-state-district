@@ -1,0 +1,52 @@
+{
+  "isoCode": "QA",
+  "iso3Code": "QAT",
+  "name": "Qatar",
+  "officialName": "Qatar",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Al Daayen",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Al Khor",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Al Rayyan",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Al Wakrah",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Al-Shahaniya",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Doha",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Madinat ash Shamal",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Umm Salal",
+      "type": "municipality",
+      "capital": null
+    }
+  ]
+}

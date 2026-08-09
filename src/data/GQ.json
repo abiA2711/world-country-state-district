@@ -1,0 +1,62 @@
+{
+  "isoCode": "GQ",
+  "iso3Code": "GNQ",
+  "name": "Equatorial Guinea",
+  "officialName": "Equatorial Guinea",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Annobón",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Bioko Norte",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Bioko Sur",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Centro Sur",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Djibloho",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Insular",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Kié-Ntem",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Litoral",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Río Muni",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Wele-Nzas",
+      "type": "province",
+      "capital": null
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "isoCode": "AD",
+  "iso3Code": "AND",
+  "name": "Andorra",
+  "officialName": "Andorra",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Andorra la Vella",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "Canillo",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "Encamp",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "Escaldes-Engordany",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "La Massana",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "Ordino",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "Sant Julià de Lòria",
+      "type": "parish",
+      "capital": null
+    }
+  ]
+}

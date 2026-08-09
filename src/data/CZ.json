@@ -1,0 +1,462 @@
+{
+  "isoCode": "CZ",
+  "iso3Code": "CZE",
+  "name": "Czech Republic",
+  "officialName": "Czech Republic",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Benešov",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Beroun",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Blansko",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Břeclav",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Brno-město",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Brno-venkov",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Bruntál",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Česká Lípa",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "České Budějovice",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Český Krumlov",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Cheb",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Chomutov",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Chrudim",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Děčín",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Domažlice",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Frýdek-Místek",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Havlíčkův Brod",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Hodonín",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Hradec Králové",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Jablonec nad Nisou",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Jeseník",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Jičín",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Jihlava",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Jihočeský kraj",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Jihomoravský kraj",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Jindřichův Hradec",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Karlovarský kraj",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Karlovy Vary",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Karviná",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Kladno",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Klatovy",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Kolín",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Kraj Vysočina",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Královéhradecký kraj",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Kroměříž",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Kutná Hora",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Liberec",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Liberecký kraj",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Litoměřice",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Louny",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Mělník",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Mladá Boleslav",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Moravskoslezský kraj",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Most",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Náchod",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Nový Jičín",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Nymburk",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Olomouc",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Olomoucký kraj",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Opava",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Ostrava-město",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Pardubice",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Pardubický kraj",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Pelhřimov",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Písek",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Plzeň-jih",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Plzeň-město",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Plzeň-sever",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Plzeňský kraj",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Prachatice",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Praha-východ",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Praha-západ",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Praha, Hlavní město",
+      "type": "capital city",
+      "capital": null
+    },
+    {
+      "name": "Přerov",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Příbram",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Prostějov",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Rakovník",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Rokycany",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Rychnov nad Kněžnou",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Semily",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Sokolov",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Strakonice",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Středočeský kraj",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Šumperk",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Svitavy",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Tábor",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Tachov",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Teplice",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Třebíč",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Trutnov",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Uherské Hradiště",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Ústecký kraj",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Ústí nad Labem",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Ústí nad Orlicí",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Vsetín",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Vyškov",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Žďár nad Sázavou",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Zlín",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Zlínský kraj",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Znojmo",
+      "type": "district",
+      "capital": null
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "isoCode": "TD",
+  "iso3Code": "TCD",
+  "name": "Chad",
+  "officialName": "Chad",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Bahr el Gazel",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Batha",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Borkou",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Chari-Baguirmi",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Ennedi-Est",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Ennedi-Ouest",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Guéra",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Hadjer-Lamis",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Kanem",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Lac",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Logone Occidental",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Logone Oriental",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Mandoul",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Mayo-Kebbi Est",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Mayo-Kebbi Ouest",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Moyen-Chari",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "N'Djamena",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Ouaddaï",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Salamat",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Sila",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Tandjilé",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Tibesti",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Wadi Fira",
+      "type": "province",
+      "capital": null
+    }
+  ]
+}

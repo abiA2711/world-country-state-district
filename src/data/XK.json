@@ -1,0 +1,47 @@
+{
+  "isoCode": "XK",
+  "iso3Code": "XKX",
+  "name": "Kosovo",
+  "officialName": "Kosovo",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Ferizaj",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Gjakove",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Gjilan",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Mitrovica",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Peja",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Pristina",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Prizren",
+      "type": "district",
+      "capital": null
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "isoCode": "GH",
+  "iso3Code": "GHA",
+  "name": "Ghana",
+  "officialName": "Ghana",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Ahafo",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Ashanti",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Bono",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Bono East",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Central",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Eastern",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Greater Accra",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "North East",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Northern",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Oti",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Savannah",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Upper East",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Upper West",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Volta",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Western",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Western North",
+      "type": "region",
+      "capital": null
+    }
+  ]
+}

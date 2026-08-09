@@ -1,0 +1,42 @@
+{
+  "isoCode": "MG",
+  "iso3Code": "MDG",
+  "name": "Madagascar",
+  "officialName": "Madagascar",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Antananarivo",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Antsiranana",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Fianarantsoa",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Mahajanga",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Toamasina",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Toliara",
+      "type": "province",
+      "capital": null
+    }
+  ]
+}

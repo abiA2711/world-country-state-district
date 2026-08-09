@@ -1,0 +1,54 @@
+{
+  "name": "world-country-state-district",
+  "version": "1.0.0",
+  "description": "Accurate, ISO 3166 compliant country → state/province → district/city data. Verified against official government sources. Lightweight, on-demand loading.",
+  "main": "src/index.js",
+  "files": [
+    "src/",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "jest --verbose",
+    "test:coverage": "jest --coverage",
+    "validate": "node scripts/validate-data.js"
+  },
+  "keywords": [
+    "country",
+    "state",
+    "district",
+    "province",
+    "city",
+    "subdivision",
+    "iso-3166",
+    "iso-3166-2",
+    "geography",
+    "location",
+    "admin-divisions",
+    "countries",
+    "states",
+    "districts",
+    "provinces",
+    "sri-lanka",
+    "india",
+    "usa",
+    "geo",
+    "geodata"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "bugs": {
+    "url": ""
+  },
+  "homepage": "",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}

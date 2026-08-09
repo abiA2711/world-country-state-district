@@ -1,0 +1,137 @@
+{
+  "isoCode": "VE",
+  "iso3Code": "VEN",
+  "name": "Venezuela",
+  "officialName": "Venezuela",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Amazonas",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Anzoátegui",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Apure",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Aragua",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Barinas",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Bolívar",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Carabobo",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Cojedes",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Delta Amacuro",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Distrito Capital",
+      "type": "capital district",
+      "capital": null
+    },
+    {
+      "name": "Falcón",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Guárico",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "La Guaira",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Lara",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Mérida",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Miranda",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Monagas",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Nueva Esparta",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Portuguesa",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Sucre",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Táchira",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Trujillo",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Venezuela",
+      "type": "federal dependency",
+      "capital": null
+    },
+    {
+      "name": "Yaracuy",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Zulia",
+      "type": "state",
+      "capital": null
+    }
+  ]
+}

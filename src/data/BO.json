@@ -1,0 +1,57 @@
+{
+  "isoCode": "BO",
+  "iso3Code": "BOL",
+  "name": "Bolivia",
+  "officialName": "Bolivia",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Beni",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Chuquisaca",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Cochabamba",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "La Paz",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Oruro",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Pando",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Potosí",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Santa Cruz",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Tarija",
+      "type": "department",
+      "capital": null
+    }
+  ]
+}

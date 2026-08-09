@@ -1,0 +1,142 @@
+{
+  "isoCode": "CH",
+  "iso3Code": "CHE",
+  "name": "Switzerland",
+  "officialName": "Switzerland",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Aargau",
+      "type": "canton",
+      "capital": null
+    },
+    {
+      "name": "Appenzell Ausserrhoden",
+      "type": "canton",
+      "capital": null
+    },
+    {
+      "name": "Appenzell Innerrhoden",
+      "type": "canton",
+      "capital": null
+    },
+    {
+      "name": "Basel-Land",
+      "type": "canton",
+      "capital": null
+    },
+    {
+      "name": "Basel-Stadt",
+      "type": "canton",
+      "capital": null
+    },
+    {
+      "name": "Bern",
+      "type": "canton",
+      "capital": null
+    },
+    {
+      "name": "Fribourg",
+      "type": "canton",
+      "capital": null
+    },
+    {
+      "name": "Geneva",
+      "type": "canton",
+      "capital": null
+    },
+    {
+      "name": "Glarus",
+      "type": "canton",
+      "capital": null
+    },
+    {
+      "name": "Graubünden",
+      "type": "canton",
+      "capital": null
+    },
+    {
+      "name": "Jura",
+      "type": "canton",
+      "capital": null
+    },
+    {
+      "name": "Lucerne",
+      "type": "canton",
+      "capital": null
+    },
+    {
+      "name": "Neuchâtel",
+      "type": "canton",
+      "capital": null
+    },
+    {
+      "name": "Nidwalden",
+      "type": "canton",
+      "capital": null
+    },
+    {
+      "name": "Obwalden",
+      "type": "canton",
+      "capital": null
+    },
+    {
+      "name": "Schaffhausen",
+      "type": "canton",
+      "capital": null
+    },
+    {
+      "name": "Schwyz",
+      "type": "canton",
+      "capital": null
+    },
+    {
+      "name": "Solothurn",
+      "type": "canton",
+      "capital": null
+    },
+    {
+      "name": "St. Gallen",
+      "type": "canton",
+      "capital": null
+    },
+    {
+      "name": "Thurgau",
+      "type": "canton",
+      "capital": null
+    },
+    {
+      "name": "Ticino",
+      "type": "canton",
+      "capital": null
+    },
+    {
+      "name": "Uri",
+      "type": "canton",
+      "capital": null
+    },
+    {
+      "name": "Valais",
+      "type": "canton",
+      "capital": null
+    },
+    {
+      "name": "Vaud",
+      "type": "canton",
+      "capital": null
+    },
+    {
+      "name": "Zug",
+      "type": "canton",
+      "capital": null
+    },
+    {
+      "name": "Zürich",
+      "type": "canton",
+      "capital": null
+    }
+  ]
+}

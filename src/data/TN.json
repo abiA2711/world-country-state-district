@@ -1,0 +1,132 @@
+{
+  "isoCode": "TN",
+  "iso3Code": "TUN",
+  "name": "Tunisia",
+  "officialName": "Tunisia",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Ariana",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Béja",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Ben Arous",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Bizerte",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Gabès",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Gafsa",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Jendouba",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Kairouan",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Kasserine",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Kebili",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Kef",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Mahdia",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Manouba",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Medenine",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Monastir",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Nabeul",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Sfax",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Sidi Bouzid",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Siliana",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Sousse",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Tataouine",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Tozeur",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Tunis",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Zaghouan",
+      "type": "governorate",
+      "capital": null
+    }
+  ]
+}

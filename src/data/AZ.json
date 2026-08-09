@@ -1,0 +1,402 @@
+{
+  "isoCode": "AZ",
+  "iso3Code": "AZE",
+  "name": "Azerbaijan",
+  "officialName": "Azerbaijan",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Absheron",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Agdam",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Agdash",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Aghjabadi",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Agstafa",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Agsu",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Astara",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Babek",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Baku",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Balakan",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Barda",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Beylagan",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Bilasuvar",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Dashkasan",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Fizuli",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Ganja",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Gədəbəy",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Gobustan",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Goranboy",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Goychay",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Goygol",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Hajigabul",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Imishli",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Ismailli",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Jabrayil",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Jalilabad",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Julfa",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Kalbajar",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Kangarli",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Khachmaz",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Khankendi",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Khizi",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Khojali",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Kurdamir",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Lachin",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Lankaran (Municipality)",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Lankaran (District)",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Lerik",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Martuni",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Masally",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Mingachevir",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Naftalan",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Nakhchivan (Municipality)",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Nakhchivan (Autonomous republic)",
+      "type": "autonomous republic",
+      "capital": null
+    },
+    {
+      "name": "Neftchala",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Oghuz",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Ordubad",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Qabala",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Qakh",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Qazakh",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Quba",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Qubadli",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Qusar",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Saatly",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Sabirabad",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Sadarak",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Salyan",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Samukh",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Shabran",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Shahbuz",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Shaki (Municipality)",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Shaki (District)",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Shamakhi",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Shamkir",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Sharur",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Shirvan",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Shusha",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Siazan",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Sumqayit",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Tartar",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Tovuz",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Ujar",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Yardymli",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Yevlakh (District)",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Yevlakh (Municipality)",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Zangilan",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Zaqatala",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Zardab",
+      "type": "district",
+      "capital": null
+    }
+  ]
+}

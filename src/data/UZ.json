@@ -1,0 +1,82 @@
+{
+  "isoCode": "UZ",
+  "iso3Code": "UZB",
+  "name": "Uzbekistan",
+  "officialName": "Uzbekistan",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Andijan",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Bukhara",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Fergana",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Jizzakh",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Karakalpakstan",
+      "type": "republic",
+      "capital": null
+    },
+    {
+      "name": "Namangan",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Navoiy",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Qashqadaryo",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Samarqand",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Sirdaryo",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Surxondaryo",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Tashkent (City)",
+      "type": "city",
+      "capital": null
+    },
+    {
+      "name": "Tashkent (Region)",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Xorazm",
+      "type": "region",
+      "capital": null
+    }
+  ]
+}

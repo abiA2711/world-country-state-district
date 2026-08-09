@@ -1,0 +1,132 @@
+{
+  "isoCode": "AR",
+  "iso3Code": "ARG",
+  "name": "Argentina",
+  "officialName": "Argentina",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Autonomous City of Buenos Aires",
+      "type": "city",
+      "capital": null
+    },
+    {
+      "name": "Buenos Aires",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Catamarca",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Chaco",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Chubut",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Córdoba",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Corrientes",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Entre Ríos",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Formosa",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Jujuy",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "La Pampa",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "La Rioja",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Mendoza",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Misiones",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Neuquén",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Río Negro",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Salta",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "San Juan",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "San Luis",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Santa Cruz",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Santa Fe",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Santiago del Estero",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Tierra del Fuego",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Tucumán",
+      "type": "province",
+      "capital": null
+    }
+  ]
+}

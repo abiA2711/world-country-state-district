@@ -1,0 +1,32 @@
+{
+  "isoCode": "FM",
+  "iso3Code": "FSM",
+  "name": "Micronesia",
+  "officialName": "Micronesia",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Chuuk",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Kosrae",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Pohnpei",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Yap",
+      "type": "state",
+      "capital": null
+    }
+  ]
+}

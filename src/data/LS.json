@@ -1,0 +1,62 @@
+{
+  "isoCode": "LS",
+  "iso3Code": "LSO",
+  "name": "Lesotho",
+  "officialName": "Lesotho",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Berea",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Butha-Buthe",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Leribe",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Mafeteng",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Maseru",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Mohale's Hoek",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Mokhotlong",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Qacha's Nek",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Quthing",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Thaba-Tseka",
+      "type": "district",
+      "capital": null
+    }
+  ]
+}

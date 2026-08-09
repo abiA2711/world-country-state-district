@@ -1,0 +1,227 @@
+{
+  "isoCode": "LV",
+  "iso3Code": "LVA",
+  "name": "Latvia",
+  "officialName": "Latvia",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Ādaži",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Aizkraukle",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Alūksne",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Augšdaugava",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Balvi",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Bauska",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Cēsis",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Daugavpils",
+      "type": "state city",
+      "capital": null
+    },
+    {
+      "name": "Dienvidkurzemes",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Dobele",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Gulbene",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Jēkabpils",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Jelgava (Municipality)",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Jelgava (State city)",
+      "type": "state city",
+      "capital": null
+    },
+    {
+      "name": "Jūrmala",
+      "type": "state city",
+      "capital": null
+    },
+    {
+      "name": "Ķekava",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Krāslava",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Kuldīga",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Liepāja",
+      "type": "state city",
+      "capital": null
+    },
+    {
+      "name": "Limbaži",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Līvāni",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Ludza",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Madona",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Mārupe",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Ogre",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Olaine",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Preiļi",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Rēzekne (State city)",
+      "type": "state city",
+      "capital": null
+    },
+    {
+      "name": "Rēzekne (Municipality)",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Riga",
+      "type": "state city",
+      "capital": null
+    },
+    {
+      "name": "Ropaži",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Salaspils",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Saldus",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Saulkrasti",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Sigulda",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Smiltene",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Talsi",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Tukums",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Valka",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Valmiera",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Varakļāni",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Ventspils (State city)",
+      "type": "state city",
+      "capital": null
+    },
+    {
+      "name": "Ventspils (Municipality)",
+      "type": "municipality",
+      "capital": null
+    }
+  ]
+}

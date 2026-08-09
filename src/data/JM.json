@@ -1,0 +1,82 @@
+{
+  "isoCode": "JM",
+  "iso3Code": "JAM",
+  "name": "Jamaica",
+  "officialName": "Jamaica",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Clarendon",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "Hanover",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "Kingston",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "Manchester",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "Portland",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "Saint Andrew",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "Saint Ann",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "Saint Catherine",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "Saint Elizabeth",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "Saint James",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "Saint Mary",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "Saint Thomas",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "Trelawny",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "Westmoreland",
+      "type": "parish",
+      "capital": null
+    }
+  ]
+}

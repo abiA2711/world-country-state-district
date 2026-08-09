@@ -1,0 +1,82 @@
+{
+  "isoCode": "PA",
+  "iso3Code": "PAN",
+  "name": "Panama",
+  "officialName": "Panama",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Bocas del Toro",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Chiriquí Province",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Coclé",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Colón",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Darién",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Emberá-Wounaan Comarca",
+      "type": "indigenous region",
+      "capital": null
+    },
+    {
+      "name": "Guna",
+      "type": "indigenous region",
+      "capital": null
+    },
+    {
+      "name": "Herrera",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Los Santos",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Naso Tjër Di",
+      "type": "indigenous region",
+      "capital": null
+    },
+    {
+      "name": "Ngöbe-Buglé Comarca",
+      "type": "indigenous region",
+      "capital": null
+    },
+    {
+      "name": "Panamá",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Panamá Oeste",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Veraguas",
+      "type": "province",
+      "capital": null
+    }
+  ]
+}

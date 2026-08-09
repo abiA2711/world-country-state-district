@@ -1,0 +1,67 @@
+{
+  "isoCode": "MZ",
+  "iso3Code": "MOZ",
+  "name": "Mozambique",
+  "officialName": "Mozambique",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Cabo Delgado",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Gaza",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Inhambane",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Manica",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Maputo (Province)",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Maputo (City)",
+      "type": "city",
+      "capital": null
+    },
+    {
+      "name": "Nampula",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Niassa",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Sofala",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Tete",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Zambezia",
+      "type": "province",
+      "capital": null
+    }
+  ]
+}

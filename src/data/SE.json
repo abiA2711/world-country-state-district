@@ -1,0 +1,117 @@
+{
+  "isoCode": "SE",
+  "iso3Code": "SWE",
+  "name": "Sweden",
+  "officialName": "Sweden",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Blekinge",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Dalarna",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Gävleborg",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Gotland",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Halland",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Jämtland",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Jönköping",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Kalmar",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Kronoberg",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Norrbotten",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Örebro",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Östergötland",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Skåne",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Södermanland",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Stockholm",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Uppsala",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Värmland",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Västerbotten",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Västernorrland",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Västmanland",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Västra Götaland",
+      "type": "county",
+      "capital": null
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "isoCode": "JO",
+  "iso3Code": "JOR",
+  "name": "Jordan",
+  "officialName": "Jordan",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Ajloun",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Amman",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Aqaba",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Balqa",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Irbid",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Jerash",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Karak",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Ma'an",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Madaba",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Mafraq",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Tafilah",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Zarqa",
+      "type": "governorate",
+      "capital": null
+    }
+  ]
+}

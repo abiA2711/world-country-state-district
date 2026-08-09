@@ -1,0 +1,52 @@
+{
+  "isoCode": "LB",
+  "iso3Code": "LBN",
+  "name": "Lebanon",
+  "officialName": "Lebanon",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Akkar",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Baalbek-Hermel",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Beirut",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Beqaa",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Mount Lebanon",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Nabatieh",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "North",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "South",
+      "type": "governorate",
+      "capital": null
+    }
+  ]
+}

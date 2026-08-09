@@ -1,0 +1,92 @@
+{
+  "isoCode": "PW",
+  "iso3Code": "PLW",
+  "name": "Palau",
+  "officialName": "Palau",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Aimeliik",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Airai",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Angaur",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Hatohobei",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Kayangel",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Koror",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Melekeok",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Ngaraard",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Ngarchelong",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Ngardmau",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Ngatpang",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Ngchesar",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Ngeremlengui",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Ngiwal",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Peleliu",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Sonsorol",
+      "type": "state",
+      "capital": null
+    }
+  ]
+}

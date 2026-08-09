@@ -1,0 +1,112 @@
+{
+  "isoCode": "HR",
+  "iso3Code": "HRV",
+  "name": "Croatia",
+  "officialName": "Croatia",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Bjelovar-Bilogora",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Brod-Posavina",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Dubrovnik-Neretva",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Istria",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Karlovac",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Koprivnica-Križevci",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Krapina-Zagorje",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Lika-Senj",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Međimurje",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Osijek-Baranja",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Požega-Slavonia",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Primorje-Gorski Kotar",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Šibenik-Knin",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Sisak-Moslavina",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Split-Dalmatia",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Varaždin",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Virovitica-Podravina",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Vukovar-Syrmia",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Zadar",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Zagreb",
+      "type": "county",
+      "capital": null
+    }
+  ]
+}

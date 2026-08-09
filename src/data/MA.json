@@ -1,0 +1,447 @@
+{
+  "isoCode": "MA",
+  "iso3Code": "MAR",
+  "name": "Morocco",
+  "officialName": "Morocco",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Agadir-Ida-Ou-Tanane",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Al Haouz",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Al Hoceïma",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Aousserd (EH)",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Assa-Zag (EH-partial)",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Azilal",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Béni Mellal",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Béni Mellal-Khénifra",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Benslimane",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Berkane",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Berrechid",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Boujdour (EH)",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Boulemane",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Casablanca",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Casablanca-Settat",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Chefchaouen",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Chichaoua",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Chtouka-Ait Baha",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Dakhla-Oued Ed-Dahab (EH)",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Drâa-Tafilalet",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Driouch",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "El Hajeb",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "El Jadida",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "El Kelâa des Sraghna",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Errachidia",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Es-Semara (EH-partial)",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Essaouira",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Fahs-Anjra",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Fès",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Fès-Meknès",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Figuig",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Fquih Ben Salah",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Guelmim",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Guelmim-Oued Noun (EH-partial)",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Guercif",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Ifrane",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Inezgane-Ait Melloul",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Jerada",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Kénitra",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Khémisset",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Khénifra",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Khouribga",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "L'Oriental",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Laâyoune (EH)",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Laâyoune-Sakia El Hamra (EH-partial)",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Larache",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "M’diq-Fnideq",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Marrakech",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Marrakesh-Safi",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Médiouna",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Meknès",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Midelt",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Mohammadia",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Moulay Yacoub",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Nador",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Nouaceur",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Ouarzazate",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Oued Ed-Dahab (EH)",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Ouezzane",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Oujda-Angad",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Rabat",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Rabat-Salé-Kénitra",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Rehamna",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Safi",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Salé",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Sefrou",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Settat",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Sidi Bennour",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Sidi Ifni",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Sidi Kacem",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Sidi Slimane",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Skhirate-Témara",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Souss-Massa",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Tan-Tan (EH-partial)",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Tanger-Assilah",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Tanger-Tétouan-Al Hoceïma",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Taounate",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Taourirt",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Tarfaya (EH-partial)",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Taroudannt",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Tata",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Taza",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Tétouan",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Tinghir",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Tiznit",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Youssoufia",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Zagora",
+      "type": "province",
+      "capital": null
+    }
+  ]
+}

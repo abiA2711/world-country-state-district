@@ -1,0 +1,122 @@
+{
+  "isoCode": "MN",
+  "iso3Code": "MNG",
+  "name": "Mongolia",
+  "officialName": "Mongolia",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Arkhangai",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Bayan-Ölgii",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Bayankhongor",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Bulgan",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Darkhan-Uul",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Dornod",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Dornogovi",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Dundgovi",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Govi-Altai",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Govisümber",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Khentii",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Khovd",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Khövsgöl",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Ömnögovi",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Orkhon",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Övörkhangai",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Selenge",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Sükhbaatar",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Töv",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Ulaanbaatar",
+      "type": "capital city",
+      "capital": null
+    },
+    {
+      "name": "Uvs",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Zavkhan",
+      "type": "province",
+      "capital": null
+    }
+  ]
+}

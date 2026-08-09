@@ -1,0 +1,27 @@
+{
+  "isoCode": "KM",
+  "iso3Code": "COM",
+  "name": "Comoros",
+  "officialName": "Comoros",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Anjouan",
+      "type": "island",
+      "capital": null
+    },
+    {
+      "name": "Grande Comore",
+      "type": "island",
+      "capital": null
+    },
+    {
+      "name": "Mohéli",
+      "type": "island",
+      "capital": null
+    }
+  ]
+}

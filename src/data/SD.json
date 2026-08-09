@@ -1,0 +1,102 @@
+{
+  "isoCode": "SD",
+  "iso3Code": "SDN",
+  "name": "Sudan",
+  "officialName": "Sudan",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Al Jazirah",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Al Qadarif",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Blue Nile",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Central Darfur",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "East Darfur",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Kassala",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Khartoum",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "North Darfur",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "North Kordofan",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Northern",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Red Sea",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "River Nile",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Sennar",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "South Darfur",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "South Kordofan",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "West Darfur",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "West Kordofan",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "White Nile",
+      "type": "state",
+      "capital": null
+    }
+  ]
+}

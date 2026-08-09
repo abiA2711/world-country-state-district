@@ -1,0 +1,32 @@
+{
+  "isoCode": "BN",
+  "iso3Code": "BRN",
+  "name": "Brunei",
+  "officialName": "Brunei",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Belait",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Brunei-Muara",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Temburong",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Tutong",
+      "type": "district",
+      "capital": null
+    }
+  ]
+}

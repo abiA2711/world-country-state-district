@@ -1,0 +1,172 @@
+{
+  "isoCode": "BS",
+  "iso3Code": "BHS",
+  "name": "Bahamas",
+  "officialName": "Bahamas",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Acklins",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Berry Islands",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Bimini",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Black Point",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Cat Island",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Central Abaco",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Central Andros",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Central Eleuthera",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Crooked Island",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "East Grand Bahama",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Exuma",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Freeport",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Grand Cay",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Harbour Island",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Hope Town",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Inagua",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Long Island",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Mangrove Cay",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Mayaguana",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Moore's Island",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "New Providence",
+      "type": "island",
+      "capital": null
+    },
+    {
+      "name": "North Abaco",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "North Andros",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "North Eleuthera",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Ragged Island",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Rum Cay",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "San Salvador Island",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "South Abaco",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "South Andros",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "South Eleuthera",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Spanish Wells",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "West Grand Bahama",
+      "type": "district",
+      "capital": null
+    }
+  ]
+}

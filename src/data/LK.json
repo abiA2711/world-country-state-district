@@ -1,0 +1,107 @@
+{
+  "isoCode": "LK",
+  "iso3Code": "LKA",
+  "name": "Sri Lanka",
+  "officialName": "Democratic Socialist Republic of Sri Lanka",
+  "adminLevels": ["province", "district"],
+  "source": "https://www.gov.lk",
+  "subdivisions": [
+    {
+      "isoCode": "LK-1",
+      "name": "Western Province",
+      "type": "province",
+      "capital": "Colombo",
+      "children": [
+        { "name": "Colombo", "type": "district" },
+        { "name": "Gampaha", "type": "district" },
+        { "name": "Kalutara", "type": "district" }
+      ]
+    },
+    {
+      "isoCode": "LK-2",
+      "name": "Central Province",
+      "type": "province",
+      "capital": "Kandy",
+      "children": [
+        { "name": "Kandy", "type": "district" },
+        { "name": "Matale", "type": "district" },
+        { "name": "Nuwara Eliya", "type": "district" }
+      ]
+    },
+    {
+      "isoCode": "LK-3",
+      "name": "Southern Province",
+      "type": "province",
+      "capital": "Galle",
+      "children": [
+        { "name": "Galle", "type": "district" },
+        { "name": "Matara", "type": "district" },
+        { "name": "Hambantota", "type": "district" }
+      ]
+    },
+    {
+      "isoCode": "LK-4",
+      "name": "Northern Province",
+      "type": "province",
+      "capital": "Jaffna",
+      "children": [
+        { "name": "Jaffna", "type": "district" },
+        { "name": "Kilinochchi", "type": "district" },
+        { "name": "Mannar", "type": "district" },
+        { "name": "Vavuniya", "type": "district" },
+        { "name": "Mullaitivu", "type": "district" }
+      ]
+    },
+    {
+      "isoCode": "LK-5",
+      "name": "Eastern Province",
+      "type": "province",
+      "capital": "Trincomalee",
+      "children": [
+        { "name": "Trincomalee", "type": "district" },
+        { "name": "Batticaloa", "type": "district" },
+        { "name": "Ampara", "type": "district" }
+      ]
+    },
+    {
+      "isoCode": "LK-6",
+      "name": "North Western Province",
+      "type": "province",
+      "capital": "Kurunegala",
+      "children": [
+        { "name": "Kurunegala", "type": "district" },
+        { "name": "Puttalam", "type": "district" }
+      ]
+    },
+    {
+      "isoCode": "LK-7",
+      "name": "North Central Province",
+      "type": "province",
+      "capital": "Anuradhapura",
+      "children": [
+        { "name": "Anuradhapura", "type": "district" },
+        { "name": "Polonnaruwa", "type": "district" }
+      ]
+    },
+    {
+      "isoCode": "LK-8",
+      "name": "Uva Province",
+      "type": "province",
+      "capital": "Badulla",
+      "children": [
+        { "name": "Badulla", "type": "district" },
+        { "name": "Monaragala", "type": "district" }
+      ]
+    },
+    {
+      "isoCode": "LK-9",
+      "name": "Sabaragamuwa Province",
+      "type": "province",
+      "capital": "Ratnapura",
+      "children": [
+        { "name": "Ratnapura", "type": "district" },
+        { "name": "Kegalle", "type": "district" }
+      ]
+    }
+  ]
+}

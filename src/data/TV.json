@@ -1,0 +1,52 @@
+{
+  "isoCode": "TV",
+  "iso3Code": "TUV",
+  "name": "Tuvalu",
+  "officialName": "Tuvalu",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Funafuti",
+      "type": "town council",
+      "capital": null
+    },
+    {
+      "name": "Nanumanga",
+      "type": "island council",
+      "capital": null
+    },
+    {
+      "name": "Nanumea",
+      "type": "island council",
+      "capital": null
+    },
+    {
+      "name": "Niutao Island Council",
+      "type": "island council",
+      "capital": null
+    },
+    {
+      "name": "Nui",
+      "type": "island council",
+      "capital": null
+    },
+    {
+      "name": "Nukufetau",
+      "type": "island council",
+      "capital": null
+    },
+    {
+      "name": "Nukulaelae",
+      "type": "island council",
+      "capital": null
+    },
+    {
+      "name": "Vaitupu",
+      "type": "island council",
+      "capital": null
+    }
+  ]
+}

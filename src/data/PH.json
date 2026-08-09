@@ -1,0 +1,507 @@
+{
+  "isoCode": "PH",
+  "iso3Code": "PHL",
+  "name": "Philippines",
+  "officialName": "Philippines",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Abra",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Agusan del Norte",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Agusan del Sur",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Aklan",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Albay",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Antique",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Apayao",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Aurora",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Autonomous Region in Muslim Mindanao",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Basilan",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Bataan",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Batanes",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Batangas",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Benguet",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Bicol",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Biliran",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Bohol",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Bukidnon",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Bulacan",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Cagayan",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Cagayan Valley",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Calabarzon",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Camarines Norte",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Camarines Sur",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Camiguin",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Capiz",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Caraga",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Catanduanes",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Cavite",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Cebu",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Central Luzon",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Central Visayas",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Cordillera Administrative",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Cotabato",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Davao",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Davao de Oro",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Davao del Norte",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Davao del Sur",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Davao Occidental",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Davao Oriental",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Dinagat Islands",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Eastern Samar",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Eastern Visayas",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Guimaras",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Ifugao",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Ilocos",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Ilocos Norte",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Ilocos Sur",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Iloilo",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Isabela",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Kalinga",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "La Union",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Laguna",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Lanao del Norte",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Lanao del Sur",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Leyte",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Maguindanao del Norte",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Maguindanao del Sur",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Marinduque",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Masbate",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Mimaropa",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Misamis Occidental",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Misamis Oriental",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Mountain Province",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "National Capital Region (Metro Manila)",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Negros Occidental",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Negros Oriental",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Northern Mindanao",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Northern Samar",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Nueva Ecija",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Nueva Vizcaya",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Occidental Mindoro",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Oriental Mindoro",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Palawan",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Pampanga",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Pangasinan",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Quezon",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Quirino",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Rizal",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Romblon",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Sarangani",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Siquijor",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Soccsksargen",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Sorsogon",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "South Cotabato",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Southern Leyte",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Sultan Kudarat",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Sulu",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Surigao del Norte",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Surigao del Sur",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Tarlac",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Tawi-Tawi",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Western Samar",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Western Visayas",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Zambales",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Zamboanga del Norte",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Zamboanga del Sur",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Zamboanga Peninsula",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Zamboanga Sibugay",
+      "type": "province",
+      "capital": null
+    }
+  ]
+}

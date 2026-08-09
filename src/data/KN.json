@@ -1,0 +1,92 @@
+{
+  "isoCode": "KN",
+  "iso3Code": "KNA",
+  "name": "Saint Kitts and Nevis",
+  "officialName": "Saint Kitts and Nevis",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Christ Church Nichola Town",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "Nevis",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Saint Anne Sandy Point",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "Saint George Basseterre",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "Saint George Gingerland",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "Saint James Windward",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "Saint John Capisterre",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "Saint John Figtree",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "Saint Kitts",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Saint Mary Cayon",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "Saint Paul Capisterre",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "Saint Paul Charlestown",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "Saint Peter Basseterre",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "Saint Thomas Lowland",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "Saint Thomas Middle Island",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "Trinity Palmetto Point",
+      "type": "parish",
+      "capital": null
+    }
+  ]
+}

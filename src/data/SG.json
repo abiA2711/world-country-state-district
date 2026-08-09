@@ -1,0 +1,37 @@
+{
+  "isoCode": "SG",
+  "iso3Code": "SGP",
+  "name": "Singapore",
+  "officialName": "Singapore",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Central Singapore",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "North East",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "North West",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "South East",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "South West",
+      "type": "district",
+      "capital": null
+    }
+  ]
+}

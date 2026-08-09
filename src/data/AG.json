@@ -1,0 +1,52 @@
+{
+  "isoCode": "AG",
+  "iso3Code": "ATG",
+  "name": "Antigua and Barbuda",
+  "officialName": "Antigua and Barbuda",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Barbuda",
+      "type": "dependency",
+      "capital": null
+    },
+    {
+      "name": "Redonda",
+      "type": "dependency",
+      "capital": null
+    },
+    {
+      "name": "Saint George",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "Saint John",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "Saint Mary",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "Saint Paul",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "Saint Peter",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "Saint Philip",
+      "type": "parish",
+      "capital": null
+    }
+  ]
+}

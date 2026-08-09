@@ -1,0 +1,47 @@
+{
+  "isoCode": "ST",
+  "iso3Code": "STP",
+  "name": "Sao Tome and Principe",
+  "officialName": "Sao Tome and Principe",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Água Grande",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Cantagalo",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Caué",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Lemba",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Lobata",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Mé-Zóchi",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Príncipe",
+      "type": "autonomous region",
+      "capital": null
+    }
+  ]
+}

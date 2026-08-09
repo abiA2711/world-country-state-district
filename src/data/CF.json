@@ -1,0 +1,97 @@
+{
+  "isoCode": "CF",
+  "iso3Code": "CAF",
+  "name": "Central African Republic",
+  "officialName": "Central African Republic",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Bamingui-Bangoran",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Bangui",
+      "type": "commune",
+      "capital": null
+    },
+    {
+      "name": "Basse-Kotto",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Haut-Mbomou",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Haute-Kotto",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Kémo",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Lobaye",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Mambéré-Kadéï",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Mbomou",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Nana-Grébizi",
+      "type": "economic prefecture",
+      "capital": null
+    },
+    {
+      "name": "Nana-Mambéré",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Ombella-M'Poko",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Ouaka",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Ouham",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Ouham-Pendé",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Sangha-Mbaéré",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Vakaga",
+      "type": "prefecture",
+      "capital": null
+    }
+  ]
+}

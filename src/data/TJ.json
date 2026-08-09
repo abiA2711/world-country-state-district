@@ -1,0 +1,37 @@
+{
+  "isoCode": "TJ",
+  "iso3Code": "TJK",
+  "name": "Tajikistan",
+  "officialName": "Tajikistan",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Dushanbe",
+      "type": "capital territory",
+      "capital": null
+    },
+    {
+      "name": "Gorno-Badakhshan",
+      "type": "autonomous region",
+      "capital": null
+    },
+    {
+      "name": "Khatlon",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Nohiyahoi Tobei Jumhurí ",
+      "type": "districts under republic administration",
+      "capital": null
+    },
+    {
+      "name": "Sughd ",
+      "type": "region",
+      "capital": null
+    }
+  ]
+}

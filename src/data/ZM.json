@@ -1,0 +1,62 @@
+{
+  "isoCode": "ZM",
+  "iso3Code": "ZMB",
+  "name": "Zambia",
+  "officialName": "Zambia",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Central",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Copperbelt",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Eastern",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Luapula",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Lusaka",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Muchinga",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Northern",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Northwestern",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Southern",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Western",
+      "type": "province",
+      "capital": null
+    }
+  ]
+}

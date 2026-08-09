@@ -1,0 +1,62 @@
+{
+  "isoCode": "HT",
+  "iso3Code": "HTI",
+  "name": "Haiti",
+  "officialName": "Haiti",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Artibonite",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Centre",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Grand'Anse",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Nippes",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Nord",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Nord-Est",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Nord-Ouest",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Ouest",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Sud",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Sud-Est",
+      "type": "department",
+      "capital": null
+    }
+  ]
+}

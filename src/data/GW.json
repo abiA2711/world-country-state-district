@@ -1,0 +1,72 @@
+{
+  "isoCode": "GW",
+  "iso3Code": "GNB",
+  "name": "Guinea-Bissau",
+  "officialName": "Guinea-Bissau",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Bafatá",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Biombo",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Bissau",
+      "type": "autonomous sector",
+      "capital": null
+    },
+    {
+      "name": "Bolama",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Cacheu",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Gabú",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Leste",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Norte",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Oio",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Quinara",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Sul",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Tombali",
+      "type": "region",
+      "capital": null
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "isoCode": "DM",
+  "iso3Code": "DMA",
+  "name": "Dominica",
+  "officialName": "Dominica",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Saint Andrew",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "Saint David",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "Saint George",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "Saint John",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "Saint Joseph",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "Saint Luke",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "Saint Mark",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "Saint Patrick",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "Saint Paul",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "Saint Peter",
+      "type": "parish",
+      "capital": null
+    }
+  ]
+}

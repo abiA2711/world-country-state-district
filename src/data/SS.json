@@ -1,0 +1,62 @@
+{
+  "isoCode": "SS",
+  "iso3Code": "SSD",
+  "name": "South Sudan",
+  "officialName": "South Sudan",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Central Equatoria",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Eastern Equatoria",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Jonglei State",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Lakes",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Northern Bahr el Ghazal",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Unity",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Upper Nile",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Warrap",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Western Bahr el Ghazal",
+      "type": "state",
+      "capital": null
+    },
+    {
+      "name": "Western Equatoria",
+      "type": "state",
+      "capital": null
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "isoCode": "VN",
+  "iso3Code": "VNM",
+  "name": "Vietnam",
+  "officialName": "Vietnam",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "An Giang",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Bắc Ninh",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Cà Mau",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Cần Thơ",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Cao Bằng",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Đà Nẵng",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Đắk Lắk",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Điện Biên",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Đồng Nai",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Đồng Tháp",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Gia Lai",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Hà Nội",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Hà Tĩnh",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Hải Phòng",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Hồ Chí Minh",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Hưng Yên",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Khánh Hòa",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Lai Châu",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Lâm Đồng",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Lạng Sơn",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Lào Cai",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Nghệ An",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Ninh Bình",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Phú Thọ",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Quảng Ngãi",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Quảng Ninh",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Quảng Trị",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Sơn La",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Tây Ninh",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Thái Nguyên",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Thanh Hóa",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Thừa Thiên-Huế",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Tuyên Quang",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Vĩnh Long",
+      "type": "province",
+      "capital": null
+    }
+  ]
+}

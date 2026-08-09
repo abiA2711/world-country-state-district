@@ -1,0 +1,97 @@
+{
+  "isoCode": "TT",
+  "iso3Code": "TTO",
+  "name": "Trinidad and Tobago",
+  "officialName": "Trinidad and Tobago",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Arima",
+      "type": "borough",
+      "capital": null
+    },
+    {
+      "name": "Chaguanas",
+      "type": "borough",
+      "capital": null
+    },
+    {
+      "name": "Couva-Tabaquite-Talparo",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Diego Martin",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Eastern Tobago",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Penal-Debe",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Point Fortin",
+      "type": "borough",
+      "capital": null
+    },
+    {
+      "name": "Port of Spain",
+      "type": "city",
+      "capital": null
+    },
+    {
+      "name": "Princes Town",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Rio Claro-Mayaro",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "San Fernando",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "San Juan-Laventille",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Sangre Grande",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Siparia",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Tobago",
+      "type": "ward",
+      "capital": null
+    },
+    {
+      "name": "Tunapuna-Piarco",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Western Tobago",
+      "type": "region",
+      "capital": null
+    }
+  ]
+}

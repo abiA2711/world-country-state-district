@@ -1,0 +1,47 @@
+{
+  "isoCode": "AE",
+  "iso3Code": "ARE",
+  "name": "United Arab Emirates",
+  "officialName": "United Arab Emirates",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Abu Dhabi",
+      "type": "emirate",
+      "capital": null
+    },
+    {
+      "name": "Ajman",
+      "type": "emirate",
+      "capital": null
+    },
+    {
+      "name": "Dubai",
+      "type": "emirate",
+      "capital": null
+    },
+    {
+      "name": "Fujairah",
+      "type": "emirate",
+      "capital": null
+    },
+    {
+      "name": "Ras Al Khaimah",
+      "type": "emirate",
+      "capital": null
+    },
+    {
+      "name": "Sharjah",
+      "type": "emirate",
+      "capital": null
+    },
+    {
+      "name": "Umm Al Quwain",
+      "type": "emirate",
+      "capital": null
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "isoCode": "SY",
+  "iso3Code": "SYR",
+  "name": "Syria",
+  "officialName": "Syria",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Al-Hasakah",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Al-Raqqah",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Aleppo",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "As-Suwayda",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Damascus",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Daraa",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Deir ez-Zor",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Hama",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Homs",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Idlib",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Latakia",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Quneitra",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Rif Dimashq",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Tartus",
+      "type": "province",
+      "capital": null
+    }
+  ]
+}

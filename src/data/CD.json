@@ -1,0 +1,142 @@
+{
+  "isoCode": "CD",
+  "iso3Code": "COD",
+  "name": "Congo (DRC)",
+  "officialName": "Congo (DRC)",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Bas-Uélé",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Équateur",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Haut-Katanga",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Haut-Lomami",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Haut-Uélé",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Ituri",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Kasaï",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Kasaï Central",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Kasaï Oriental",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Kinshasa",
+      "type": "city",
+      "capital": null
+    },
+    {
+      "name": "Kongo Central",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Kwango",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Kwilu",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Lomami",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Lualaba",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Mai-Ndombe",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Maniema",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Mongala",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Nord-Kivu",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Nord-Ubangi",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Sankuru",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Sud-Kivu",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Sud-Ubangi",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Tanganyika",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Tshopo",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Tshuapa",
+      "type": "province",
+      "capital": null
+    }
+  ]
+}

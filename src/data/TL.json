@@ -1,0 +1,77 @@
+{
+  "isoCode": "TL",
+  "iso3Code": "TLS",
+  "name": "Timor-Leste",
+  "officialName": "Timor-Leste",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Aileu",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Ainaro",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Baucau",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Bobonaro",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Cova Lima",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Dili",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Ermera",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Lautém",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Liquiçá",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Manatuto",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Manufahi",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Oecusse",
+      "type": "special administrative region",
+      "capital": null
+    },
+    {
+      "name": "Viqueque",
+      "type": "municipality",
+      "capital": null
+    }
+  ]
+}

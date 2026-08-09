@@ -1,0 +1,302 @@
+{
+  "isoCode": "BF",
+  "iso3Code": "BFA",
+  "name": "Burkina Faso",
+  "officialName": "Burkina Faso",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Balé",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Bam",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Banwa",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Bazèga",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Boucle du Mouhoun",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Bougouriba",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Boulgou",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Boulkiemde",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Cascades",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Centre",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Centre-Est",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Centre-Nord",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Centre-Ouest",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Centre-Sud",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Comoé",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Est",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Ganzourgou",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Gnagna",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Gourma",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Hauts-Bassins",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Houet",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Ioba",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Kadiogo",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Kénédougou",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Komondjari",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Kompienga",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Kossi",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Koulpélogo",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Kouritenga",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Kourwéogo",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Léraba",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Loroum",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Mouhoun",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Nahouri",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Namentenga",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Nayala",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Nord",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Noumbiel",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Oubritenga",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Oudalan",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Passoré",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Plateau-Central",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Poni",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Sahel",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Sanguié",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Sanmatenga",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Séno",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Sissili",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Soum",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Sourou",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Sud-Ouest",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Tapoa",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Tuy",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Yagha",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Yatenga",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Ziro",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Zondoma",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Zoundwéogo",
+      "type": "province",
+      "capital": null
+    }
+  ]
+}

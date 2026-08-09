@@ -1,0 +1,107 @@
+{
+  "isoCode": "FJ",
+  "iso3Code": "FJI",
+  "name": "Fiji",
+  "officialName": "Fiji",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Ba",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Bua",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Cakaudrove",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Central",
+      "type": "division",
+      "capital": null
+    },
+    {
+      "name": "Eastern",
+      "type": "division",
+      "capital": null
+    },
+    {
+      "name": "Kadavu",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Lau",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Lomaiviti",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Macuata",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Nadroga-Navosa",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Naitasiri",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Namosi",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Northern",
+      "type": "division",
+      "capital": null
+    },
+    {
+      "name": "Ra",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Rewa",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Rotuma",
+      "type": "dependency",
+      "capital": null
+    },
+    {
+      "name": "Serua",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Tailevu",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Western",
+      "type": "division",
+      "capital": null
+    }
+  ]
+}

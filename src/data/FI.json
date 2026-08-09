@@ -1,0 +1,102 @@
+{
+  "isoCode": "FI",
+  "iso3Code": "FIN",
+  "name": "Finland",
+  "officialName": "Finland",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Central Finland",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Central Ostrobothnia",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Finland Proper",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Kainuu",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Kymenlaakso",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Lapland",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "North Karelia",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Northern Ostrobothnia",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Northern Savonia",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Ostrobothnia",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Päijänne Tavastia",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Pirkanmaa",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Satakunta",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "South Karelia",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Southern Ostrobothnia",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Southern Savonia",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Tavastia Proper",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Uusimaa",
+      "type": "region",
+      "capital": null
+    }
+  ]
+}

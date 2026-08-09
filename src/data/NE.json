@@ -1,0 +1,52 @@
+{
+  "isoCode": "NE",
+  "iso3Code": "NER",
+  "name": "Niger",
+  "officialName": "Niger",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Agadez",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Diffa",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Dosso",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Maradi",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Niamey",
+      "type": "urban community",
+      "capital": null
+    },
+    {
+      "name": "Tahoua",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Tillabéri",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Zinder",
+      "type": "region",
+      "capital": null
+    }
+  ]
+}

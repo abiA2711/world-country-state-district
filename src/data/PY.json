@@ -1,0 +1,102 @@
+{
+  "isoCode": "PY",
+  "iso3Code": "PRY",
+  "name": "Paraguay",
+  "officialName": "Paraguay",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Alto Paraguay",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Alto Paraná",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Amambay",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Asuncion",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Boquerón",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Caaguazú",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Caazapá",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Canindeyú",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Central",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Concepción",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Cordillera",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Guairá",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Itapúa",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Misiones",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Ñeembucú",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Paraguarí",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Presidente Hayes",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "San Pedro",
+      "type": "department",
+      "capital": null
+    }
+  ]
+}

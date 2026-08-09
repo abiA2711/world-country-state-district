@@ -1,0 +1,77 @@
+{
+  "isoCode": "SA",
+  "iso3Code": "SAU",
+  "name": "Saudi Arabia",
+  "officialName": "Saudi Arabia",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Al Bahah",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Al Jawf",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Al Madinah",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Al-Qassim",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Asir",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Eastern Province",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Ha'il",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Jizan",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Makkah",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Najran",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Northern Borders",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Riyadh",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Tabuk",
+      "type": "region",
+      "capital": null
+    }
+  ]
+}

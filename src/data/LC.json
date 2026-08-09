@@ -1,0 +1,62 @@
+{
+  "isoCode": "LC",
+  "iso3Code": "LCA",
+  "name": "Saint Lucia",
+  "officialName": "Saint Lucia",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Anse la Raye",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Canaries",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Castries",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Choiseul",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Dennery",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Gros Islet",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Laborie",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Micoud",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Soufrière",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Vieux Fort",
+      "type": "district",
+      "capital": null
+    }
+  ]
+}

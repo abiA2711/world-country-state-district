@@ -1,0 +1,107 @@
+{
+  "isoCode": "IQ",
+  "iso3Code": "IRQ",
+  "name": "Iraq",
+  "officialName": "Iraq",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Al Anbar",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Al Muthanna",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Al-Qādisiyyah",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Babylon",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Baghdad",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Basra",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Dhi Qar",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Diyala",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Dohuk",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Erbil",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Iqlim Kurdistan",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Karbala",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Kirkuk",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Maysan",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Najaf",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Nineveh",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Saladin",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Sulaymaniyah",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Wasit",
+      "type": "governorate",
+      "capital": null
+    }
+  ]
+}

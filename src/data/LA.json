@@ -1,0 +1,102 @@
+{
+  "isoCode": "LA",
+  "iso3Code": "LAO",
+  "name": "Laos",
+  "officialName": "Laos",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Attapeu",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Bokeo",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Bolikhamsai",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Champasak",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Houaphanh",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Khammouane",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Luang Namtha",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Luang Prabang",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Oudomxay",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Phongsaly",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Sainyabuli",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Salavan",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Savannakhet",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Sekong",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Vientiane (Province)",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Vientiane (Prefecture)",
+      "type": "prefecture",
+      "capital": null
+    },
+    {
+      "name": "Xaisomboun",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Xiangkhouang",
+      "type": "province",
+      "capital": null
+    }
+  ]
+}

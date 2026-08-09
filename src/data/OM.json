@@ -1,0 +1,67 @@
+{
+  "isoCode": "OM",
+  "iso3Code": "OMN",
+  "name": "Oman",
+  "officialName": "Oman",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Ad Dakhiliyah",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Ad Dhahirah",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Al Batinah North",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Al Batinah South",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Al Buraimi",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Al Wusta",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Ash Sharqiyah North",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Ash Sharqiyah South",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Dhofar",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Musandam",
+      "type": "governorate",
+      "capital": null
+    },
+    {
+      "name": "Muscat",
+      "type": "governorate",
+      "capital": null
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "isoCode": "KG",
+  "iso3Code": "KGZ",
+  "name": "Kyrgyzstan",
+  "officialName": "Kyrgyzstan",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Batken",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Bishkek",
+      "type": "city",
+      "capital": null
+    },
+    {
+      "name": "Chuy",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Issyk-Kul",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Jalal-Abad",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Naryn",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Osh (City)",
+      "type": "city",
+      "capital": null
+    },
+    {
+      "name": "Osh (Region)",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Talas",
+      "type": "region",
+      "capital": null
+    }
+  ]
+}

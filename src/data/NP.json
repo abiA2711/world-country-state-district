@@ -1,0 +1,47 @@
+{
+  "isoCode": "NP",
+  "iso3Code": "NPL",
+  "name": "Nepal",
+  "officialName": "Nepal",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Bagmati",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Gandaki",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Karnali",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Koshi",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Lumbini",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Madhesh",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Sudurpashchim",
+      "type": "province",
+      "capital": null
+    }
+  ]
+}

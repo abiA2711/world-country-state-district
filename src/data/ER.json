@@ -1,0 +1,42 @@
+{
+  "isoCode": "ER",
+  "iso3Code": "ERI",
+  "name": "Eritrea",
+  "officialName": "Eritrea",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Anseba",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Debub",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Gash-Barka",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Maekel",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Northern Red Sea",
+      "type": "region",
+      "capital": null
+    },
+    {
+      "name": "Southern Red Sea",
+      "type": "region",
+      "capital": null
+    }
+  ]
+}

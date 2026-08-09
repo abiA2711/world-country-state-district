@@ -1,0 +1,92 @@
+{
+  "isoCode": "PL",
+  "iso3Code": "POL",
+  "name": "Poland",
+  "officialName": "Poland",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Greater Poland",
+      "type": "voivodship",
+      "capital": null
+    },
+    {
+      "name": "Holy Cross",
+      "type": "voivodship",
+      "capital": null
+    },
+    {
+      "name": "Kuyavia-Pomerania",
+      "type": "voivodship",
+      "capital": null
+    },
+    {
+      "name": "Lesser Poland",
+      "type": "voivodship",
+      "capital": null
+    },
+    {
+      "name": "Lower Silesia",
+      "type": "voivodship",
+      "capital": null
+    },
+    {
+      "name": "Lublin",
+      "type": "voivodship",
+      "capital": null
+    },
+    {
+      "name": "Lubusz",
+      "type": "voivodship",
+      "capital": null
+    },
+    {
+      "name": "Łódź",
+      "type": "voivodship",
+      "capital": null
+    },
+    {
+      "name": "Mazovia",
+      "type": "voivodship",
+      "capital": null
+    },
+    {
+      "name": "Podlaskie",
+      "type": "voivodship",
+      "capital": null
+    },
+    {
+      "name": "Pomerania",
+      "type": "voivodship",
+      "capital": null
+    },
+    {
+      "name": "Silesia",
+      "type": "voivodship",
+      "capital": null
+    },
+    {
+      "name": "Subcarpathia",
+      "type": "voivodship",
+      "capital": null
+    },
+    {
+      "name": "Upper Silesia",
+      "type": "voivodship",
+      "capital": null
+    },
+    {
+      "name": "Warmia-Masuria",
+      "type": "voivodship",
+      "capital": null
+    },
+    {
+      "name": "West Pomerania",
+      "type": "voivodship",
+      "capital": null
+    }
+  ]
+}

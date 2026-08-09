@@ -1,0 +1,102 @@
+{
+  "isoCode": "HN",
+  "iso3Code": "HND",
+  "name": "Honduras",
+  "officialName": "Honduras",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Atlántida",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Bay Islands",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Choluteca",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Colón",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Comayagua",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Copán",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Cortés",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "El Paraíso",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Francisco Morazán",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Gracias a Dios",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Intibucá",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "La Paz",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Lempira",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Ocotepeque",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Olancho",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Santa Bárbara",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Valle",
+      "type": "department",
+      "capital": null
+    },
+    {
+      "name": "Yoro",
+      "type": "department",
+      "capital": null
+    }
+  ]
+}

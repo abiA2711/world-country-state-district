@@ -1,0 +1,362 @@
+{
+  "isoCode": "LT",
+  "iso3Code": "LTU",
+  "name": "Lithuania",
+  "officialName": "Lithuania",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Akmenė",
+      "type": "district municipality",
+      "capital": null
+    },
+    {
+      "name": "Alytus (District municipality)",
+      "type": "district municipality",
+      "capital": null
+    },
+    {
+      "name": "Alytus (District municipality) [undefined]",
+      "type": "district municipality",
+      "capital": null
+    },
+    {
+      "name": "Alytus (County)",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Anykščiai",
+      "type": "district municipality",
+      "capital": null
+    },
+    {
+      "name": "Birštonas",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Biržai",
+      "type": "district municipality",
+      "capital": null
+    },
+    {
+      "name": "Druskininkai",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Elektrėnai",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Ignalina",
+      "type": "district municipality",
+      "capital": null
+    },
+    {
+      "name": "Jonava",
+      "type": "district municipality",
+      "capital": null
+    },
+    {
+      "name": "Joniškis",
+      "type": "district municipality",
+      "capital": null
+    },
+    {
+      "name": "Jurbarkas",
+      "type": "district municipality",
+      "capital": null
+    },
+    {
+      "name": "Kaišiadorys",
+      "type": "district municipality",
+      "capital": null
+    },
+    {
+      "name": "Kalvarija",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Kaunas (County)",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Kaunas (District municipality)",
+      "type": "district municipality",
+      "capital": null
+    },
+    {
+      "name": "Kaunas (District municipality) [undefined]",
+      "type": "district municipality",
+      "capital": null
+    },
+    {
+      "name": "Kazlų Rūda",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Kėdainiai",
+      "type": "district municipality",
+      "capital": null
+    },
+    {
+      "name": "Kelmė",
+      "type": "district municipality",
+      "capital": null
+    },
+    {
+      "name": "Klaipėda (County)",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Klaipėda (District municipality)",
+      "type": "district municipality",
+      "capital": null
+    },
+    {
+      "name": "Klaipėdos miestas",
+      "type": "city municipality",
+      "capital": null
+    },
+    {
+      "name": "Kretinga",
+      "type": "district municipality",
+      "capital": null
+    },
+    {
+      "name": "Kupiškis",
+      "type": "district municipality",
+      "capital": null
+    },
+    {
+      "name": "Lazdijai",
+      "type": "district municipality",
+      "capital": null
+    },
+    {
+      "name": "Marijampolė (District municipality)",
+      "type": "district municipality",
+      "capital": null
+    },
+    {
+      "name": "Marijampolė (County)",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Mažeikiai",
+      "type": "district municipality",
+      "capital": null
+    },
+    {
+      "name": "Molėtai",
+      "type": "district municipality",
+      "capital": null
+    },
+    {
+      "name": "Neringa",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Pagėgiai",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Pakruojis",
+      "type": "district municipality",
+      "capital": null
+    },
+    {
+      "name": "Palanga",
+      "type": "district municipality",
+      "capital": null
+    },
+    {
+      "name": "Panevėžio miestas",
+      "type": "city municipality",
+      "capital": null
+    },
+    {
+      "name": "Panevėžys (District municipality)",
+      "type": "district municipality",
+      "capital": null
+    },
+    {
+      "name": "Panevėžys (County)",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Pasvalys",
+      "type": "district municipality",
+      "capital": null
+    },
+    {
+      "name": "Plungė",
+      "type": "district municipality",
+      "capital": null
+    },
+    {
+      "name": "Prienai",
+      "type": "district municipality",
+      "capital": null
+    },
+    {
+      "name": "Radviliškis",
+      "type": "district municipality",
+      "capital": null
+    },
+    {
+      "name": "Raseiniai",
+      "type": "district municipality",
+      "capital": null
+    },
+    {
+      "name": "Rietavas",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Rokiškis",
+      "type": "district municipality",
+      "capital": null
+    },
+    {
+      "name": "Šakiai",
+      "type": "district municipality",
+      "capital": null
+    },
+    {
+      "name": "Šalčininkai",
+      "type": "district municipality",
+      "capital": null
+    },
+    {
+      "name": "Šiauliai (County)",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Šiauliai (District municipality)",
+      "type": "district municipality",
+      "capital": null
+    },
+    {
+      "name": "Šiauliai (District municipality) [undefined]",
+      "type": "district municipality",
+      "capital": null
+    },
+    {
+      "name": "Šilalė ",
+      "type": "district municipality",
+      "capital": null
+    },
+    {
+      "name": "Šilutė",
+      "type": "district municipality",
+      "capital": null
+    },
+    {
+      "name": "Širvintos",
+      "type": "district municipality",
+      "capital": null
+    },
+    {
+      "name": "Skuodas",
+      "type": "district municipality",
+      "capital": null
+    },
+    {
+      "name": "Švenčionys",
+      "type": "district municipality",
+      "capital": null
+    },
+    {
+      "name": "Tauragė (County)",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Tauragė (District municipality)",
+      "type": "district municipality",
+      "capital": null
+    },
+    {
+      "name": "Telšiai (District municipality)",
+      "type": "district municipality",
+      "capital": null
+    },
+    {
+      "name": "Telšiai (County)",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Trakai",
+      "type": "district municipality",
+      "capital": null
+    },
+    {
+      "name": "Ukmergė",
+      "type": "district municipality",
+      "capital": null
+    },
+    {
+      "name": "Utena (District municipality)",
+      "type": "district municipality",
+      "capital": null
+    },
+    {
+      "name": "Utena (County)",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Varėna",
+      "type": "district municipality",
+      "capital": null
+    },
+    {
+      "name": "Vilkaviškis",
+      "type": "district municipality",
+      "capital": null
+    },
+    {
+      "name": "Vilnius (District municipality)",
+      "type": "district municipality",
+      "capital": null
+    },
+    {
+      "name": "Vilnius (District municipality) [undefined]",
+      "type": "district municipality",
+      "capital": null
+    },
+    {
+      "name": "Vilnius (County)",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Visaginas",
+      "type": "municipality",
+      "capital": null
+    },
+    {
+      "name": "Zarasai",
+      "type": "district municipality",
+      "capital": null
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "isoCode": "LI",
+  "iso3Code": "LIE",
+  "name": "Liechtenstein",
+  "officialName": "Liechtenstein",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Balzers",
+      "type": "commune",
+      "capital": null
+    },
+    {
+      "name": "Eschen",
+      "type": "commune",
+      "capital": null
+    },
+    {
+      "name": "Gamprin",
+      "type": "commune",
+      "capital": null
+    },
+    {
+      "name": "Mauren",
+      "type": "commune",
+      "capital": null
+    },
+    {
+      "name": "Planken",
+      "type": "commune",
+      "capital": null
+    },
+    {
+      "name": "Ruggell",
+      "type": "commune",
+      "capital": null
+    },
+    {
+      "name": "Schaan",
+      "type": "commune",
+      "capital": null
+    },
+    {
+      "name": "Schellenberg",
+      "type": "commune",
+      "capital": null
+    },
+    {
+      "name": "Triesen",
+      "type": "commune",
+      "capital": null
+    },
+    {
+      "name": "Triesenberg",
+      "type": "commune",
+      "capital": null
+    },
+    {
+      "name": "Vaduz",
+      "type": "commune",
+      "capital": null
+    }
+  ]
+}

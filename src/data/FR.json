@@ -1,0 +1,632 @@
+{
+  "isoCode": "FR",
+  "iso3Code": "FRA",
+  "name": "France",
+  "officialName": "France",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Ain",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Aisne",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Allier",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Alpes-de-Haute-Provence",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Alpes-Maritimes",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Alsace",
+      "type": "European collectivity",
+      "capital": null
+    },
+    {
+      "name": "Ardèche",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Ardennes",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Ariège",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Aube",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Aude",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Auvergne-Rhône-Alpes",
+      "type": "metropolitan region",
+      "capital": null
+    },
+    {
+      "name": "Aveyron",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Bas-Rhin",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Bouches-du-Rhône",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Bourgogne-Franche-Comté",
+      "type": "metropolitan region",
+      "capital": null
+    },
+    {
+      "name": "Bretagne",
+      "type": "metropolitan region",
+      "capital": null
+    },
+    {
+      "name": "Calvados",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Cantal",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Centre-Val de Loire",
+      "type": "metropolitan region",
+      "capital": null
+    },
+    {
+      "name": "Charente",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Charente-Maritime",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Cher",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Clipperton",
+      "type": "dependency",
+      "capital": null
+    },
+    {
+      "name": "Corrèze",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Corse",
+      "type": "metropolitan region",
+      "capital": null
+    },
+    {
+      "name": "Corse-du-Sud",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Côte-d'Or",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Côtes-d'Armor",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Creuse",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Deux-Sèvres",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Dordogne",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Doubs",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Drôme",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Essonne",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Eure",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Eure-et-Loir",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Finistère",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "French Guiana",
+      "type": "overseas region",
+      "capital": null
+    },
+    {
+      "name": "French Polynesia",
+      "type": "overseas collectivity",
+      "capital": null
+    },
+    {
+      "name": "French Southern and Antarctic Lands",
+      "type": "overseas territory",
+      "capital": null
+    },
+    {
+      "name": "Gard",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Gers",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Gironde",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Grand-Est",
+      "type": "metropolitan region",
+      "capital": null
+    },
+    {
+      "name": "Guadeloupe",
+      "type": "overseas region",
+      "capital": null
+    },
+    {
+      "name": "Haut-Rhin",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Haute-Corse",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Haute-Garonne",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Haute-Loire",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Haute-Marne",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Haute-Saône",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Haute-Savoie",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Haute-Vienne",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Hautes-Alpes",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Hautes-Pyrénées",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Hauts-de-France",
+      "type": "metropolitan region",
+      "capital": null
+    },
+    {
+      "name": "Hauts-de-Seine",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Hérault",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Île-de-France",
+      "type": "metropolitan region",
+      "capital": null
+    },
+    {
+      "name": "Ille-et-Vilaine",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Indre",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Indre-et-Loire",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Isère",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Jura",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "La Réunion",
+      "type": "overseas region",
+      "capital": null
+    },
+    {
+      "name": "Landes",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Loir-et-Cher",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Loire",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Loire-Atlantique",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Loiret",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Lot",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Lot-et-Garonne",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Lozère",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Maine-et-Loire",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Manche",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Marne",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Martinique",
+      "type": "overseas region",
+      "capital": null
+    },
+    {
+      "name": "Mayenne",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Mayotte",
+      "type": "overseas region",
+      "capital": null
+    },
+    {
+      "name": "Métropole de Lyon",
+      "type": "metropolitan collectivity with special status",
+      "capital": null
+    },
+    {
+      "name": "Meurthe-et-Moselle",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Meuse",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Morbihan",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Moselle",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Nièvre",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Nord",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Normandie",
+      "type": "metropolitan region",
+      "capital": null
+    },
+    {
+      "name": "Nouvelle-Aquitaine",
+      "type": "metropolitan region",
+      "capital": null
+    },
+    {
+      "name": "Nouvelle-Calédonie",
+      "type": "overseas collectivity with special status",
+      "capital": null
+    },
+    {
+      "name": "Occitanie",
+      "type": "metropolitan region",
+      "capital": null
+    },
+    {
+      "name": "Oise",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Orne",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Paris",
+      "type": "metropolitan collectivity with special status",
+      "capital": null
+    },
+    {
+      "name": "Pas-de-Calais",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Pays-de-la-Loire",
+      "type": "metropolitan region",
+      "capital": null
+    },
+    {
+      "name": "Provence-Alpes-Côte-d’Azur",
+      "type": "metropolitan region",
+      "capital": null
+    },
+    {
+      "name": "Puy-de-Dôme",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Pyrénées-Atlantiques",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Pyrénées-Orientales",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Rhône",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Saint Pierre and Miquelon",
+      "type": "overseas collectivity",
+      "capital": null
+    },
+    {
+      "name": "Saint-Barthélemy",
+      "type": "overseas collectivity",
+      "capital": null
+    },
+    {
+      "name": "Saint-Martin",
+      "type": "overseas collectivity",
+      "capital": null
+    },
+    {
+      "name": "Saône-et-Loire",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Sarthe",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Savoie",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Seine-et-Marne",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Seine-Maritime",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Seine-Saint-Denis",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Somme",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Tarn",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Tarn-et-Garonne",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Territoire de Belfort",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Val-d'Oise",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Val-de-Marne",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Var",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Vaucluse",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Vendée",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Vienne",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Vosges",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Wallis and Futuna",
+      "type": "overseas collectivity",
+      "capital": null
+    },
+    {
+      "name": "Yonne",
+      "type": "metropolitan department",
+      "capital": null
+    },
+    {
+      "name": "Yvelines",
+      "type": "metropolitan department",
+      "capital": null
+    }
+  ]
+}

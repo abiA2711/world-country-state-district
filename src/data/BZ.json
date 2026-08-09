@@ -1,0 +1,42 @@
+{
+  "isoCode": "BZ",
+  "iso3Code": "BLZ",
+  "name": "Belize",
+  "officialName": "Belize",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Belize",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Cayo",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Corozal",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Orange Walk",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Stann Creek",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Toledo",
+      "type": "district",
+      "capital": null
+    }
+  ]
+}

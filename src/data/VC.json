@@ -1,0 +1,42 @@
+{
+  "isoCode": "VC",
+  "iso3Code": "VCT",
+  "name": "Saint Vincent and the Grenadines",
+  "officialName": "Saint Vincent and the Grenadines",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Charlotte",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "Grenadines",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "Saint Andrew",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "Saint David",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "Saint George",
+      "type": "parish",
+      "capital": null
+    },
+    {
+      "name": "Saint Patrick",
+      "type": "parish",
+      "capital": null
+    }
+  ]
+}

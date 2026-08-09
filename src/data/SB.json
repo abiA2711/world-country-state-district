@@ -1,0 +1,62 @@
+{
+  "isoCode": "SB",
+  "iso3Code": "SLB",
+  "name": "Solomon Islands",
+  "officialName": "Solomon Islands",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Central",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Choiseul",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Guadalcanal",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Honiara",
+      "type": "capital territory",
+      "capital": null
+    },
+    {
+      "name": "Isabel",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Makira-Ulawa",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Malaita",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Rennell and Bellona",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Temotu",
+      "type": "province",
+      "capital": null
+    },
+    {
+      "name": "Western",
+      "type": "province",
+      "capital": null
+    }
+  ]
+}

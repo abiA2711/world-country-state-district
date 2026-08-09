@@ -1,0 +1,72 @@
+{
+  "isoCode": "AL",
+  "iso3Code": "ALB",
+  "name": "Albania",
+  "officialName": "Albania",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Berat",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Dibër",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Durrës",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Elbasan",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Fier",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Gjirokastër",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Korçë",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Kukës",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Lezhë",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Shkodër",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Tirana",
+      "type": "county",
+      "capital": null
+    },
+    {
+      "name": "Vlorë",
+      "type": "county",
+      "capital": null
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "isoCode": "GM",
+  "iso3Code": "GMB",
+  "name": "Gambia",
+  "officialName": "Gambia",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "Banjul",
+      "type": "city",
+      "capital": null
+    },
+    {
+      "name": "Central River",
+      "type": "division",
+      "capital": null
+    },
+    {
+      "name": "Lower River",
+      "type": "division",
+      "capital": null
+    },
+    {
+      "name": "North Bank",
+      "type": "division",
+      "capital": null
+    },
+    {
+      "name": "Upper River",
+      "type": "division",
+      "capital": null
+    },
+    {
+      "name": "West Coast",
+      "type": "division",
+      "capital": null
+    }
+  ]
+}

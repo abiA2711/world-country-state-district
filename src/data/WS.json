@@ -1,0 +1,67 @@
+{
+  "isoCode": "WS",
+  "iso3Code": "WSM",
+  "name": "Samoa",
+  "officialName": "Samoa",
+  "adminLevels": [
+    "state"
+  ],
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "subdivisions": [
+    {
+      "name": "A'ana",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Aiga-i-le-Tai",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Atua",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Fa'asaleleaga",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Gaga'emauga",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Gaga'ifomauga",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Palauli",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Satupa'itea",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Tuamasaga",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Va'a-o-Fonoti",
+      "type": "district",
+      "capital": null
+    },
+    {
+      "name": "Vaisigano",
+      "type": "district",
+      "capital": null
+    }
+  ]
+}
